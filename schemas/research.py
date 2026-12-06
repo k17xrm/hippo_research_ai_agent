@@ -10,6 +10,11 @@ class ResearchTask(BaseModel):
     title: str = Field(min_length=1)
     objective: str = Field(min_length=1)
 
+    # 대응되는 요구사항 id 추가하기
+    requirement_ids: list[str] = Field(
+        default_factory = list
+    )
+
     @field_validator("id", "title", "objective")
     @classmethod
     def reject_blank_text(cls, value: str) -> str:
@@ -17,6 +22,12 @@ class ResearchTask(BaseModel):
             raise ValueError("must not be blank")
         return value
 
+# 별도 필수 조사 항목 스키마 정의하기
+class ResearchRequirement(BaseModel):
+    id: str
+    name: str
+    description: str
+    acceptance_criteria: list[str] # 어떤 내용이 조사계획에 포함돼야 해당 요구사항을 충족한 것으로 판단할 지 정의하는 항목
 
 class ResearchPlan(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
