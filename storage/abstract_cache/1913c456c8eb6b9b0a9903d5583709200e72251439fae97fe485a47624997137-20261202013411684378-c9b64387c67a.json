@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013528700004619",
+  "method": "exact_doi",
+  "doi": "10.5220/0013528700004619",
+  "title": "Gold Price Relative Return Prediction with Machine Learning Models",
+  "text": "Gold is a safe haven asset during the crisis; it can help investors to hedge against inflation and economic uncertainty. Thus, predicting gold return is essential for financial institutions and individual investors. This paper uses Extreme Gradient Boosting (XGBoost), Support Vector Regression (SVR) and Random Forest (RF) model to predict gold return—dataset sources from Yahoo Finance. Features of oil price, volatility index, S&P 500 index, and USD index are add-ed for better prediction. Technical features such as MACD difference, RSI, and Bollinger%B are applied for better accuracy. To find the best parameters, grid search is conducted. To eval-uate the model's performance, mean square error, root mean square error, mean absolute error, R-squared (R2) value, and trend accuracy are calculated and compared among models. RF and SVR give an R2 value of 0.79, and XGBoost gives an R2 value of 0.72. The overall perfor-mance of the SVR and RF models is nearly the same, but the RF model has higher trend accu-racy and better prediction fitness. The SVR model performs much better in predicting extreme values than RF.",
+  "sha256": "c9b64387c67a2f9b26876ad319fc4e9d544f338d2418e50c863191d7ff4af4f1",
+  "fetched_at": "2026-12-02T01:34:11.684378Z"
+}

@@ -1,0 +1,171 @@
+{
+  "task_id": "task1",
+  "query": "Vision Transformer medical image classification recent research trends",
+  "queries": [
+    "Vision Transformer medical image classification recent research trends",
+    "Application of Vision Transformer in medical image classification studies"
+  ],
+  "papers": [
+    {
+      "source": "arxiv",
+      "source_id": "2403.03849v5",
+      "title": "MedMamba: Vision Mamba for Medical Image Classification",
+      "abstract": "Since the era of deep learning, convolutional neural networks (CNNs) and vision transformers (ViTs) have been extensively studied and widely used in medical image classification tasks. Unfortunately, CNN's limitations in modeling long-range dependencies result in poor classification performances. In contrast, ViTs are hampered by the quadratic computational complexity of their self-attention mechanism, making them difficult to deploy in real-world settings with limited computational resources. Recent studies have shown that state space models (SSMs) represented by Mamba can effectively model long-range dependencies while maintaining linear computational complexity. Inspired by it, we proposed MedMamba, the first Vision Mamba for generalized medical image classification. Concretely, we introduced a novel hybrid basic block named SS-Conv-SSM, which purely integrates the convolutional layers for extracting local features with the abilities of SSM to capture long-range dependencies, aiming to model medical images from different image modalities efficiently. By employing the grouped convolution strategy and channel-shuffle operation, MedMamba successfully provides fewer model parameters and a lower computational burden for efficient applications without sacrificing accuracy. We thoroughly evaluated MedMamba using 16 datasets containing ten imaging modalities and 411,007 images. Experimental results show that MedMamba demonstrates competitive performance on most tasks compared with the state-of-the-art methods. This work aims to explore the potential of Vision Mamba and establish a new baseline for medical image classification, thereby providing valuable insights for developing more powerful Mamba-based artificial intelligence algorithms and applications in medicine. The source codes and all pre-trained weights of MedMamba are available at https://github.com/YubiaoYue/MedMamba.",
+      "authors": [
+        "Yubiao Yue",
+        "Zhenzhang Li"
+      ],
+      "year": 2024,
+      "venue": null,
+      "doi": null,
+      "arxiv_id": "2403.03849v5",
+      "url": "http://arxiv.org/abs/2403.03849v5",
+      "citation_count": null,
+      "search_query": "Application of Vision Transformer in medical image classification studies",
+      "provenance": [
+        {
+          "source": "arxiv",
+          "source_id": "2403.03849v5",
+          "url": "http://arxiv.org/abs/2403.03849v5",
+          "search_query": "Application of Vision Transformer in medical image classification studies"
+        }
+      ],
+      "matched_task_ids": [
+        "task1"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "source_id": "2302.06378v1",
+      "title": "Semantic Image Segmentation: Two Decades of Research",
+      "abstract": "Semantic image segmentation (SiS) plays a fundamental role in a broad variety of computer vision applications, providing key information for the global understanding of an image. This survey is an effort to summarize two decades of research in the field of SiS, where we propose a literature review of solutions starting from early historical methods followed by an overview of more recent deep learning methods including the latest trend of using transformers. We complement the review by discussing particular cases of the weak supervision and side machine learning techniques that can be used to improve the semantic segmentation such as curriculum, incremental or self-supervised learning. State-of-the-art SiS models rely on a large amount of annotated samples, which are more expensive to obtain than labels for tasks such as image classification. Since unlabeled data is instead significantly cheaper to obtain, it is not surprising that Unsupervised Domain Adaptation (UDA) reached a broad success within the semantic segmentation community. Therefore, a second core contribution of this book is to summarize five years of a rapidly growing field, Domain Adaptation for Semantic Image Segmentation (DASiS) which embraces the importance of semantic segmentation itself and a critical need of adapting segmentation models to new environments. In addition to providing a comprehensive survey on DASiS techniques, we unveil also newer trends such as multi-domain learning, domain generalization, domain incremental learning, test-time adaptation and source-free domain adaptation. Finally, we conclude this survey by describing datasets and benchmarks most widely used in SiS and DASiS and briefly discuss related tasks such as instance and panoptic image segmentation, as well as applications such as medical image segmentation.",
+      "authors": [
+        "Gabriela Csurka",
+        "Riccardo Volpi",
+        "Boris Chidlovskii"
+      ],
+      "year": 2023,
+      "venue": null,
+      "doi": null,
+      "arxiv_id": "2302.06378v1",
+      "url": "http://arxiv.org/abs/2302.06378v1",
+      "citation_count": null,
+      "search_query": "Vision Transformer medical image classification recent research trends",
+      "provenance": [
+        {
+          "source": "arxiv",
+          "source_id": "2302.06378v1",
+          "url": "http://arxiv.org/abs/2302.06378v1",
+          "search_query": "Vision Transformer medical image classification recent research trends"
+        }
+      ],
+      "matched_task_ids": [
+        "task1"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "source_id": "2201.09873v1",
+      "title": "Transformers in Medical Imaging: A Survey",
+      "abstract": "Following unprecedented success on the natural language tasks, Transformers have been successfully applied to several computer vision problems, achieving state-of-the-art results and prompting researchers to reconsider the supremacy of convolutional neural networks (CNNs) as {de facto} operators. Capitalizing on these advances in computer vision, the medical imaging field has also witnessed growing interest for Transformers that can capture global context compared to CNNs with local receptive fields. Inspired from this transition, in this survey, we attempt to provide a comprehensive review of the applications of Transformers in medical imaging covering various aspects, ranging from recently proposed architectural designs to unsolved issues. Specifically, we survey the use of Transformers in medical image segmentation, detection, classification, reconstruction, synthesis, registration, clinical report generation, and other tasks. In particular, for each of these applications, we develop taxonomy, identify application-specific challenges as well as provide insights to solve them, and highlight recent trends. Further, we provide a critical discussion of the field's current state as a whole, including the identification of key challenges, open problems, and outlining promising future directions. We hope this survey will ignite further interest in the community and provide researchers with an up-to-date reference regarding applications of Transformer models in medical imaging. Finally, to cope with the rapid development in this field, we intend to regularly update the relevant latest papers and their open-source implementations at \\url{https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging}.",
+      "authors": [
+        "Fahad Shamshad",
+        "Salman Khan",
+        "Syed Waqas Zamir",
+        "Muhammad Haris Khan",
+        "Munawar Hayat",
+        "Fahad Shahbaz Khan",
+        "Huazhu Fu"
+      ],
+      "year": 2022,
+      "venue": null,
+      "doi": null,
+      "arxiv_id": "2201.09873v1",
+      "url": "http://arxiv.org/abs/2201.09873v1",
+      "citation_count": null,
+      "search_query": "Vision Transformer medical image classification recent research trends",
+      "provenance": [
+        {
+          "source": "arxiv",
+          "source_id": "2201.09873v1",
+          "url": "http://arxiv.org/abs/2201.09873v1",
+          "search_query": "Vision Transformer medical image classification recent research trends"
+        }
+      ],
+      "matched_task_ids": [
+        "task1"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "source_id": "2208.06034v1",
+      "title": "Shifted Windows Transformers for Medical Image Quality Assessment",
+      "abstract": "To maintain a standard in a medical imaging study, images should have necessary image quality for potential diagnostic use. Although CNN-based approaches are used to assess the image quality, their performance can still be improved in terms of accuracy. In this work, we approach this problem by using Swin Transformer, which improves the poor-quality image classification performance that causes the degradation in medical image quality. We test our approach on Foreign Object Classification problem on Chest X-Rays (Object-CXR) and Left Ventricular Outflow Tract Classification problem on Cardiac MRI with a four-chamber view (LVOT). While we obtain a classification accuracy of 87.1% and 95.48% on the Object-CXR and LVOT datasets, our experimental results suggest that the use of Swin Transformer improves the Object-CXR classification performance while obtaining a comparable performance for the LVOT dataset. To the best of our knowledge, our study is the first vision transformer application for medical image quality assessment.",
+      "authors": [
+        "Caner Ozer",
+        "Arda Guler",
+        "Aysel Turkvatan Cansever",
+        "Deniz Alis",
+        "Ercan Karaarslan",
+        "Ilkay Oksuz"
+      ],
+      "year": 2022,
+      "venue": null,
+      "doi": null,
+      "arxiv_id": "2208.06034v1",
+      "url": "http://arxiv.org/abs/2208.06034v1",
+      "citation_count": null,
+      "search_query": "Application of Vision Transformer in medical image classification studies",
+      "provenance": [
+        {
+          "source": "arxiv",
+          "source_id": "2208.06034v1",
+          "url": "http://arxiv.org/abs/2208.06034v1",
+          "search_query": "Application of Vision Transformer in medical image classification studies"
+        }
+      ],
+      "matched_task_ids": [
+        "task1"
+      ]
+    }
+  ],
+  "source_failures": {
+    "semantic_scholar: Vision Transformer medical image classification recent research trends": "semantic_scholar HTTP 429",
+    "semantic_scholar: Application of Vision Transformer in medical image classification studies": "semantic_scholar HTTP 429"
+  },
+  "attempts": [
+    {
+      "source": "semantic_scholar",
+      "query": "Vision Transformer medical image classification recent research trends",
+      "result_count": 0,
+      "error": "semantic_scholar HTTP 429",
+      "elapsed_ms": 3035.2694579632953,
+      "completed_at": "2026-11-17T14:11:37.442004Z"
+    },
+    {
+      "source": "semantic_scholar",
+      "query": "Application of Vision Transformer in medical image classification studies",
+      "result_count": 0,
+      "error": "semantic_scholar HTTP 429",
+      "elapsed_ms": 3425.75570801273,
+      "completed_at": "2026-11-17T14:11:40.867818Z"
+    },
+    {
+      "source": "arxiv",
+      "query": "Vision Transformer medical image classification recent research trends",
+      "result_count": 2,
+      "error": null,
+      "elapsed_ms": 1046.0810409858823,
+      "completed_at": "2026-11-17T14:11:35.452831Z"
+    },
+    {
+      "source": "arxiv",
+      "query": "Application of Vision Transformer in medical image classification studies",
+      "result_count": 2,
+      "error": null,
+      "elapsed_ms": 2659.976583090611,
+      "completed_at": "2026-11-17T14:11:38.112829Z"
+    }
+  ],
+  "status": "partial"
+}

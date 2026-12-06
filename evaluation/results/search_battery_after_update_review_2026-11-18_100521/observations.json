@@ -1,0 +1,29 @@
+{
+  "origin": "Transcribed from the existing VS Code TUI through Computer Use; not a complete exported session",
+  "completed_at_displayed": "2026-11-18T10:05:21+09:00",
+  "research_goal": "배터리 열폭주를 조기 예측할 수 있는 모델 설계를 위한 관련 논문들을 조사하고, 이를 기반으로 모델 설계 전략을 정리합니다.",
+  "planner_task_titles": ["열화상 이미지 기반 배터리 상태 예측 연구 조사", "센서 데이터 기반 배터리 상태 예측 연구 조사", "다중 모달 데이터 통합 모델 설계 연구 조사", "열폭주 예측 모델의 성능 평가 기준 조사", "배터리 상태 예측 모델의 데이터 전처리 기법 조사"],
+  "planner_task_objectives": ["열화상 이미지 데이터를 활용한 배터리 상태 예측에 대한 학술 논문들을 조사하여, 이미지 처리 기법과 상태 예측 모델의 구조를 파악합니다.", "센서 데이터를 활용한 배터리 상태 예측에 대한 학술 논문들을 조사하여, 시계열 데이터 분석 및 상태 예측 모델의 구조를 파악합니다.", "열화상 이미지와 센서 데이터를 통합하여 배터리 상태를 예측하는 다중 모달 모델에 대한 연구 논문들을 조사하여, 통합 모델 설계 전략을 파악합니다.", "열폭주 예측 모델의 성능 평가 방법과 지표에 대한 논문들을 조사하여, 모델 평가 기준을 정의하고 설계에 반영합니다.", "열화상 이미지와 센서 데이터를 전처리하여 모델 입력으로 사용할 수 있도록 하는 기법에 대한 논문들을 조사하여, 데이터 전처리 전략을 정리합니다."],
+  "paper_count": 23,
+  "application_labels": {"direct": 6, "background": 0, "unassessed": 17, "excluded": 0},
+  "source_warning_count": 20,
+  "source_availability": {
+    "semantic_scholar": {"requests": 2, "successes": 0, "failures": 2, "empty_responses": 0, "skipped": 8, "error_counts": {"rate_limited": 2}},
+    "arxiv": {"requests": 14, "successes": 14, "failures": 0, "empty_responses": 14, "skipped": 0, "error_counts": {}},
+    "openalex": {"requests": 2, "successes": 0, "failures": 2, "empty_responses": 0, "skipped": 8, "error_counts": {"rate_limited": 2}},
+    "crossref": {"requests": 10, "successes": 10, "failures": 0, "empty_responses": 0, "skipped": 0, "error_counts": {}}
+  },
+  "task5_candidate_count": 8,
+  "all_five_tasks_have_candidates": true,
+  "coverage_evidence": "The observed papers at ranks 6 and 8 each list task1 through task5 in their retrieval provenance. Exact counts for tasks1-4 were not observed.",
+  "sampled_displayed_papers": [
+    {"rank": 6, "title": "Big-Data-Based Thermal Runaway Prognosis of Battery Systems for Electric Vehicles", "doi": "10.20944/preprints201705.0116.v1", "year": 2017, "source": "crossref", "venue_displayed": null, "task_labels": {"task1":"direct","task2":"direct","task3":"direct","task4":"direct","task5":"direct"}, "app_explanations": {"task1":"열화상 이미지와 센서 데이터를 활용한 배터리 열폭주 예측에 대한 연구를 다루고 있음", "task2":"열화상 이미지와 센서 데이터 기반의 배터리 열폭주 예측 모델 설계에 대한 직접적인 지원", "task3":"열화상 이미지와 센서 데이터 통합을 위한 다중 모달 모델 설계에 대한 연구를 다루고 있음", "task4":"열폭주 예측 모델의 성능 평가 기준을 다룹니다.", "task5":"열화상 이미지와 센서 데이터를 전처리하여 모델 입력으로 사용할 수 있는 기법을 다룹니다."}},
+    {"rank": 7, "title": "Thermal runaway feature extraction and risk prediction in electric vehicle battery packs under high-temperature", "doi": "10.1016/j.psep.2026.108782", "source":"crossref", "venue":"Process Safety and Environmental Protection", "task_labels":{"task5":"unassessed"}, "reason":"초록이 없어 과제와의 관련성을 검토하지 못했습니다."},
+    {"rank": 8, "title": "Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules", "doi": "10.1038/s41597-026-07857-1", "source":"crossref", "venue":"Scientific Data", "task_labels":{"task1":"unassessed","task2":"unassessed","task3":"unassessed","task4":"unassessed","task5":"unassessed"}, "reason":"초록이 없어 과제와의 관련성을 검토하지 못했습니다."},
+    {"rank": 9, "title": "Cost-Aware Multi-Modal Multi-Fidelity Gaussian Process Fusion for Lithium-Ion Battery Pack Crash Damage Prediction", "doi":"10.3390/math14091539", "source":"crossref", "venue":"Mathematics", "task_labels":{"task3":"unassessed"}, "reason":"관련성 판정이나 근거 ID가 유효하지 않아 미검토로 보존했습니다."},
+    {"rank": 10, "title":"Battery state-of-health estimation using CNNs with transfer learning and multi-modal fusion of partial voltage profiles and histogram data", "doi":"10.1016/j.apenergy.2025.125923", "source":"crossref", "venue":"Applied Energy", "task_labels":{"task1":"unassessed"}, "reason":"초록이 없어 과제와의 관련성을 검토하지 못했습니다."},
+    {"rank":11, "title":"Prediction of Vehicle Battery Thermal Runaway Events", "doi":"10.1109/etfa65518.2025.11205613", "source":"crossref", "venue":"2025 IEEE 30th International Conference on Emerging Technologies and Factory Automation (ETFA)", "task_labels":{"task1":"unassessed","task4":"unassessed"}, "reason":"초록이 없어 과제와의 관련성을 검토하지 못했습니다."},
+    {"rank":12, "title":"Direct Multi-Step Temperature Prediction and Thermal Runaway Diagnosis in Battery Systems Using an Lstm-Enhanced Dlinear Framework", "doi":"10.2139/ssrn.5187551", "source":"crossref", "task_labels":{"task1":"unassessed","task2":"unassessed","task4":"unassessed"}, "reason":"초록이 없어 과제와의 관련성을 검토하지 못했습니다."}
+  ],
+  "not_observed": ["complete original user input", "original session JSON", "ranks 1-5 complete contents", "ranks 13-23 complete contents", "per-call timing and token records", "actual LLM input/output/evidence ID for this session", "exact task1-4 candidate counts"]
+}

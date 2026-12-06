@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.3850/esrel2026061419_esrel26-p26365-cd",
+  "method": "exact_doi",
+  "doi": "10.3850/esrel2026061419_esrel26-p26365-cd",
+  "title": "Probabilistic Risk Assessment Of Bird-Turbine Collisions Using Flight Path Models",
+  "text": "A hybrid probabilistic framework was developed to assess bird collision risk using stochastic flight path models based on Brownian motion and Brownian bridge processes. Species-specific flight parameters for itinerant and nesting birds were derived from field surveys and radar data collected in a remote outback region of Australia. Simulations were conducted to estimate the probability of birds entering the rotor-swept area of turbines and the expected number of collisions, accounting for turbine characteristics and flight variability. The results indicate that higher expected collision numbers were generally observed for itinerant birds than for nesting birds under similar avoidance rates. For nesting birds, collision estimates obtained from the Brownian bridge model were comparable to those from the Brownian motion model but corresponded to longer flight durations.",
+  "sha256": "b69079774fb2464ee35cd673f7abe3a7f070297d601d7ac94b3fddb6962e9cd6",
+  "fetched_at": "2026-12-02T01:32:58.430697Z"
+}

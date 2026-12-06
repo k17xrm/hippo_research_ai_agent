@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.3997/2214-4609-pdb.195.1726_evt_6year_2009",
+  "method": "exact_doi",
+  "doi": "10.3997/2214-4609-pdb.195.1726_evt_6year_2009",
+  "title": "Migration Velocity Analysis By Double Path-Integral Migration",
+  "text": "The idea of path-integral imaging is to sum over the migrated images obtained for a set of migration velocity models. Those velocities where common-image gathers align horizontally are stationary, thus favoring these images in the overall stack. In this way, the overall image forms with no knowledge of the true velocity model. However, the velocity information associated with the final image can be determined in the process. By executing the path-integral imaging twice, weighting one of the stacks with the velocity value, the stationary velocities that produce the final image can then be extracted by a division of the two images. A numerical example demonstrates that quantitative information about the migration velocity model can be determined by double path-integral migration.",
+  "sha256": "d5d58e062bd8a358317855877f8a0db863d33816ee465d987171d203b48e39fd",
+  "fetched_at": "2026-12-02T01:30:41.055314Z"
+}

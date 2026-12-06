@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/03078698.2001.9674265",
+  "method": "exact_doi",
+  "doi": "10.1080/03078698.2001.9674265",
+  "title": "Evening mist‐net closure: Implications for data collection and bird welfare",
+  "text": "Wild birds captured with mist‐nets for study purposes should be released and returned to the wild as soon as possible to reduce the stress of being handled. Studies of migratory birds involving mist‐netting for 24h/day may result in diurnal birds being caught late in the day and kept overnight. This may be particularly detrimental to migrants stressed by migratory flight and to sedentary birds during reproduction. The closure of mist‐nets in the evening may avoid these problems, but is believed to severely reduce the amount of data collected. In this study we show that the evening closure of mist‐nets does not translate into a significant reduction in captures of migrants because the number of migrants captured in the evening is low, and the reopening of mist‐nests before sunrise does not reduce the captures in the following diurnal hours. The evening closure of mist‐nets reduced disturbance because it avoided keeping both, nocturnal migrants (including those which were about to leave the study area) and sedentary birds overnight. Therefore, mist‐nets may be closed in the evening without jeopardising the success of a study. The loss of data caused by the evening closure of mist‐nets may however be significant for the few species with partially or completely crepuscular activity such as the Nightingale, Luscinia megarynchos.",
+  "sha256": "10218a7a1f0377154363d436a01bdc34dae6970b48051b118c7552516c7048ff",
+  "fetched_at": "2026-12-02T01:31:01.901335Z"
+}

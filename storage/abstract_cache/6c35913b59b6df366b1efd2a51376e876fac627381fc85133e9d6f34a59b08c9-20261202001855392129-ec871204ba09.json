@@ -1,0 +1,10 @@
+{
+  "source": "semantic_scholar",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.apenergy.2020.115007?fields=title%2Cabstract%2CexternalIds",
+  "method": "exact_doi",
+  "doi": "10.1016/j.apenergy.2020.115007",
+  "title": "Rapid prediction method for thermal runaway propagation in battery pack based on lumped thermal resistance network and electric circuit analogy",
+  "text": "High-power lithium-ion batteries (LIBs) suffer from thermal runaway (TR) under unusual forces and misuse. Consequent TR propagation can cause battery pack breakdown and even dangerous fires or explosions. In this study, a four-step TR propagation prediction method is proposed for large-scale battery packs with series and parallel connection. To investigate the TR propagation behavior in battery packs, a lumped thermal resistance network was constructed based on the heat transfer characteristics of LIB packs. The energy balance equation for each cell and heat exchange between cells were solved via electrical circuit analogy. TR propagation features are discussed with different TR trigger locations, and the TR prevention effect of phase change materials (PCMs) is evaluated. The proposed prediction method exhibits high computational efficiency and adequate accuracy in resolving TR propagation. The prediction of battery core temperature and the experimental results are good in agreement. The TR propagation includes three stages: initial stage, rapid expanding stage and burst stage. The TR propagates preferentially along the thermal path with lower thermal resistance. When a PCM is applied to prevent TR, the critical behavior of TR propagation prevention is discovered. If the trigger cell of TR is prevented with the PCM, TR propagation in the entire pack can be avoided. The proposed method fulfils the fast prediction of TR propagation, which can provide insights into the on-board thermal safety design of electric vehicles.",
+  "sha256": "ec871204ba09b5ec235d7cec7a7d8bbb144476bc4f869e241335b108becd005c",
+  "fetched_at": "2026-12-02T00:18:55.392129Z"
+}

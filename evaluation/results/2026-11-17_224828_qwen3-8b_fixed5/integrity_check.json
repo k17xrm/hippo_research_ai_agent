@@ -1,0 +1,27 @@
+{
+  "original_result_files_preserved": {
+    "evaluation/results/live_smoke_runs.jsonl": "42319defd53037e3bb14210ca56c08ec5c773e1a33d1086dd3921a4861afb7f7",
+    "evaluation/results/smoke_runs.jsonl": "41ed6c9e5011faa3ce9aaf0e8e4069a302a627d7fd3d12be4ffdcbd0d9e1d4c0",
+    "evaluation/results/smoke/report.json": "e513d7cb811b81550ce9c1366560b9a6205746417449b12735819787cb4da8be",
+    "evaluation/results/smoke/report.csv": "7cbf7716a132d31ab31f17b98834dcee8466f42373f077b42a9998d497ce32ee",
+    "evaluation/results/smoke/report.md": "fa2d157cb1a3056d10aa3d7c529201fdc06885420430c8e1a96846da619a3921",
+    "evaluation/results/live_smoke_report/report.json": "0cf406204ab32baa47de49bb7eec4599d9ed7e8c7255b05aa65976888db93415",
+    "evaluation/results/live_smoke_report/report.csv": "d4288b4064a3657f5dde0ddffac18e2f100d37dc123b38510ccc33a3cd119ebc",
+    "evaluation/results/live_smoke_report/report.md": "4b40babac0d5630b37bbee5cb7bb6d753b9ec777763bc9fc48e72d16804dd9b2"
+  },
+  "changed_source_files": [
+    "evaluation/README.md",
+    "evaluation/__main__.py",
+    "evaluation/metrics.py",
+    "evaluation/models.py",
+    "evaluation/reporting.py",
+    "evaluation/runner.py",
+    "llm/client.py",
+    "tests/test_evaluation.py",
+    "tests/test_llm_client.py"
+  ],
+  "other_preexisting_files_unchanged": true,
+  "exactly_5_cases_x_3_attempts": true,
+  "actual_request_and_usage_verified": true,
+  "partial_reviews_excluded": true
+}

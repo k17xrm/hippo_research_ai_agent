@@ -1,0 +1,41 @@
+{
+  "scope": "Review of six cached records created during the run, not a complete independently verified 31-paper ranking",
+  "cases": [
+    {
+      "doi": "10.1038/s41597-026-07857-1",
+      "title": "Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules",
+      "assessment": "Useful thermal-runaway sensor dataset/background. Abstract describes temperature, pressure and force, not thermal images. Does not establish image-sensor fusion.",
+      "basis": "Cached Europe PMC abstract, exact DOI; full text not reviewed"
+    },
+    {
+      "doi": "10.1109/icmtim65484.2025.11040430",
+      "title": "Multi-Data Fusion Detection for Lithium Battery Thermal Runaway Based on GRU Neural Network",
+      "assessment": "Useful sensor-fusion detection baseline. Abstract uses Pyrosim-generated CO/H2/VOC/temperature/smoke data, not thermal imagery. Detection accuracy alone does not establish pre-event prediction lead time or performance on the user dataset.",
+      "basis": "Cached OpenAlex abstract, exact DOI; publisher page inaccessible to current web tool"
+    },
+    {
+      "doi": "10.1109/etfa65518.2025.11205613",
+      "title": "Prediction of Vehicle Battery Thermal Runaway Events",
+      "assessment": "Relevant prediction/evaluation reference based on vehicle telemetry. Abstract does not establish thermal-image fusion.",
+      "basis": "Cached OpenAlex abstract, exact DOI; full text not reviewed"
+    },
+    {
+      "doi": "10.1049/icp.2024.3572",
+      "title": "Lithium-ion battery RUL prediction based on multi-modal historical data",
+      "assessment": "Transfer-learning/small-history background for satellite battery RUL. RUL is a different output from thermal-runaway prediction; cannot count as direct solely for multimodal battery keywords.",
+      "basis": "Cached OpenAlex abstract, exact DOI"
+    },
+    {
+      "doi": "10.14293/apmc13-2025-0312",
+      "title": "A Multi-Modal and Correlative Look at Battery Cathodes",
+      "assessment": "Microscopy/material characterization. The abstract does not support a thermal-runaway prediction model; keyword overlap is insufficient.",
+      "basis": "Cached OpenAlex abstract, exact DOI; long abstract and truncation may affect model review"
+    },
+    {
+      "doi": "10.62441/nano-ntp.v20is7.7",
+      "title": "Data-Driven Estimation of Lithium-Ion Battery State-of-Health Prediction Approach Using Machine Learning Algorithm for Enhanced Battery Management Systems",
+      "assessment": "Battery SOH machine-learning background, a different target from thermal-runaway early warning. Does not demonstrate image-sensor fusion. Scientific reliability of reported metrics was not established.",
+      "basis": "Cached OpenAlex abstract, exact DOI"
+    }
+  ]
+}

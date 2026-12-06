@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/iccrtee68719.2026.11566475",
+  "method": "exact_doi",
+  "doi": "10.1109/iccrtee68719.2026.11566475",
+  "title": "Regional Bird Migration Prediction Using Ensemble Machine Learning",
+  "text": "The unpredictable nature of bird migration is one area that affects aviation safety and autonomous environmental monitoring. Conventional radar methods for tracking birds are not only labor-intensive but also lack proactive features to effectively enable the activation of robotic networks for environmental monitoring. Therefore, this study proposes an artificial intelligence-driven evaluation framework for predicting regional bird migrations along the US Pacific Flyway using ensemble machine learning. Our proposed method is a computationally efficient binary trigger for autonomous observation networks and combines eBird Dataset (2015-2025) and NOAA meteorological data. Our proposed method combines a stacking ensemble method comprising Random Forest, XGBoost, and K-Nearest Neighbors and a logistic regression meta-learner. To handle data imbalance and prevent temporal data leakage, our proposed method incorporates algorithmic class weighting and strict chronological data splitting. Our proposed method performed better than individual learners and achieved 92.4% accuracy and 0.918 F1-score. Feature importance analysis showed that our proposed method identified Day of Year and wind vectors as key features. Overall, this study proves that combining environmental parameters and ensemble learning is highly efficient for predicting bird migrations and provides a highly robust predictive trigger for autonomous aerospace and robotic networks.",
+  "sha256": "c0a545baa5fddfb021161abd584a85815a2cf0bb00072a407e1da639a5e34fde",
+  "fetched_at": "2026-12-02T01:32:49.957362Z"
+}

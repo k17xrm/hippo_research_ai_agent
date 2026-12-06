@@ -1,0 +1,21 @@
+{
+  "model": "qwen3:8b",
+  "host": "http://127.0.0.1:11434",
+  "before_candidate_limit": 5,
+  "after_candidate_limit": 12,
+  "sha256_after": {
+    "agents/search.py": "a511491f1846245affa489a30ea48023deecf78d45bc209c178237ddbf4bcd43",
+    "config/settings.py": "c3a978ff3f4a0f410bc012b169c6694978ffa0b9e66abb4599d5fff154ca27da",
+    "llm/search_relevance.py": "8779ce8e4ee37ee87ce69513e9586671a2eb2f81750f1f4118eeeb2018d5c18f",
+    "prompts/search_relevance.md": "299072b995f9d3e193f105abe20ffb3f33c93fded5e71f15bf881af4722e4e1d",
+    "prompts/search_grounding.md": "31cf3c6c20036a2623d3d754a38388fe1c7acbd2ce5f76a7254af4ce39cf9fcc",
+    "evaluation/data/battery_pilot_v1/search_gold.json": "349728ed5401b5a6d2829ca424dd31eb99d6b045f4c0f26d7c422161bb17c03f",
+    "evaluation/data/battery_pilot_v1/inputs/search_corpus.jsonl": "b2a28f68da21a87b6ed0b7cce96bb86329e8c98886a03395e4799f5a39b2de80",
+    "evaluation/results/battery_planner_search_pilot_2026-11-25/search_queries.jsonl": "6792f2be5076f5c2497d6ab994230c43dfa6d0fcb42e0525abd57cb71a14f76b",
+    "evaluation/battery_search.py": "2b13920858e28eb05f6440db10c5c235704e583ea401371d8900cf923f8f299e",
+    "tests/test_search_relevance.py": "7f34e502b0de4718c3335e1ed3607b5c297a868fb9a515ab4d97c5820fca50e9",
+    "tests/test_evaluation.py": "21c8bb78590515a9d7a61c24f0ddcf34b25f2497d3c9f9c464561ae6f0911987"
+  },
+  "ollama_version": "0.40.19",
+  "environment": "local Ollama; fixed corpus provider; temperature=0; num_ctx=4096; think=False"
+}

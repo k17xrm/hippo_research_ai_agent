@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0014379500004918",
+  "method": "exact_doi",
+  "doi": "10.5220/0014379500004918",
+  "title": "Analysis and Comparison of Machine Learning Models for Diabetes Prediction",
+  "text": "With a high incidence worldwide, diabetes is a chronic metabolic disorder. Its essence is abnormally high blood sugar levels, leading to serious complications such as heart disease and stroke, kidney failure, blindness and sores around the lower extremities. Statistics released by the World Health Organization (WHO) in 2012 show that patients with diabetes are increasing year by year worldwide, making this a major public health problem. Thus, how to achieve early prediction and accurate diagnosis of diabetes has become an issue that all of medical research is focusing on. This study investigates how machine learning models can be used for predicting the occurrence of diabetes. Special attention is given to Multi-layer Perceptron (MLP)'s performance. The authors compared MLP with other models, including Logistic Regression, Support Vector Machine (SVM), Random Forest, and XGBoost through the Pima Indians Diabetes dataset. Models were judged by criteria like precision, recall and F1-score. Although it did not capture the best accuracy result, MLP displayed robust performance with respect to precision and recall. This suggests that it could be a practical way to predict diabetes if suitable parameter tuning is done.",
+  "sha256": "2d4ca4e04338a62b205165f81b05e889aa577dc3ca68bb2574d6d487a9497ca3",
+  "fetched_at": "2026-12-02T01:33:20.981754Z"
+}

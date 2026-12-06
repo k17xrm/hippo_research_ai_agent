@@ -1,0 +1,186 @@
+{
+  "dataset_version": "1.0-draft",
+  "purpose": "Human-reviewable provisional gold data for Planner baseline evaluation. No case is an approved ground truth yet.",
+  "cases": [
+    {
+      "case_id": "simple-01", "research_topic": "Vision Transformer의 의료 영상 분류 적용 연구 동향", "difficulty": "simple", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "vit_architecture", "name": "Vision Transformer architecture", "aliases": ["ViT", "vision transformer", "트랜스포머 구조"], "description": "Core ViT variants and adaptation choices."},
+        {"id": "medical_imaging", "name": "Medical image modalities and tasks", "aliases": ["의료 영상", "medical imaging", "MRI", "CT"], "description": "Modalities, classification tasks, and clinical setting."},
+        {"id": "evaluation", "name": "Evaluation and comparison", "aliases": ["평가 지표", "benchmark", "성능 비교"], "description": "Metrics, baselines, and validation design."}
+      ], "optional_research_domains": [], "expected_research_questions": ["Which ViT variants are used?", "How are methods evaluated against CNN baselines?"], "evaluation_notes": "Do not require segmentation unless the plan frames it as relevant context."
+    },
+    {
+      "case_id": "simple-02", "research_topic": "대규모 언어 모델의 환각 현상 완화 기법", "difficulty": "simple", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "hallucination_definition", "name": "Hallucination taxonomy and measurement", "aliases": ["환각", "hallucination", "factuality"], "description": "Definitions, types, and evaluation."},
+        {"id": "mitigation_methods", "name": "Hallucination mitigation methods", "aliases": ["완화 기법", "mitigation", "grounding"], "description": "Training, decoding, verification, and grounding methods."},
+        {"id": "retrieval", "name": "Retrieval augmented generation", "aliases": ["RAG", "retrieval augmented", "검색 증강"], "description": "Evidence retrieval and attribution as a mitigation family."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How is hallucination measured?", "Which mitigation families trade off factuality and usefulness?"], "evaluation_notes": "RAG may be grouped with grounding but must not be omitted."
+    },
+    {
+      "case_id": "simple-03", "research_topic": "드론 영상 기반 산불 탐지 시스템", "difficulty": "simple", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "drone_imagery", "name": "UAV image acquisition", "aliases": ["드론 영상", "UAV", "aerial imagery"], "description": "Sensors, flight conditions, and data acquisition."},
+        {"id": "fire_detection", "name": "Wildfire detection models", "aliases": ["산불 탐지", "fire detection", "smoke detection"], "description": "Detection and classification approaches."},
+        {"id": "deployment", "name": "Real-time deployment constraints", "aliases": ["실시간", "edge deployment", "latency"], "description": "Latency, false alarms, and operational constraints."}
+      ], "optional_research_domains": [], "expected_research_questions": ["What imagery and model choices support early detection?"], "evaluation_notes": "Forest-fire prediction is distinct from visual detection."
+    },
+    {
+      "case_id": "simple-04", "research_topic": "연합학습에서 데이터 불균형 문제 해결", "difficulty": "simple", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "federated_learning", "name": "Federated learning setting", "aliases": ["연합학습", "federated learning", "client"], "description": "Client-server optimization setting."},
+        {"id": "non_iid_imbalance", "name": "Non-IID and class imbalance", "aliases": ["데이터 불균형", "non-IID", "class imbalance"], "description": "Problem characterization and data partitions."},
+        {"id": "imbalance_methods", "name": "Imbalance mitigation", "aliases": ["reweighting", "resampling", "personalization", "보정"], "description": "Algorithmic countermeasures and fairness evaluation."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How do imbalance types affect FL?", "Which remedies are compared under common partitions?"], "evaluation_notes": "Privacy is optional unless a proposed method changes privacy guarantees."
+    },
+    {
+      "case_id": "simple-05", "research_topic": "자율주행 차량의 LiDAR 기반 객체 탐지", "difficulty": "simple", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "lidar_representation", "name": "LiDAR representation", "aliases": ["LiDAR", "point cloud", "포인트 클라우드"], "description": "Voxel, pillar, point, and range representations."},
+        {"id": "object_detection", "name": "3D object detection", "aliases": ["객체 탐지", "3D detection", "bounding box"], "description": "Detection models and targets."},
+        {"id": "autonomous_benchmark", "name": "Autonomous driving benchmarks", "aliases": ["KITTI", "nuScenes", "자율주행 데이터셋"], "description": "Datasets and 3D detection metrics."}
+      ], "optional_research_domains": [], "expected_research_questions": ["Which representations and models are compared on driving benchmarks?"], "evaluation_notes": "Sensor fusion is optional because the topic is LiDAR-based."
+    },
+    {
+      "case_id": "medium-01", "research_topic": "열화상 이미지와 센서 데이터를 활용한 배터리 열폭주 조기 예측 연구", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "thermal_imaging", "name": "Thermal image analysis", "aliases": ["열화상", "thermal imaging", "infrared"], "description": "Temperature-field features and image models."},
+        {"id": "sensor_timeseries", "name": "Battery sensor time series", "aliases": ["센서 데이터", "time series", "voltage current temperature"], "description": "Electrical and temperature sensor signals."},
+        {"id": "multimodal_fusion", "name": "Multimodal fusion", "aliases": ["fusion", "멀티모달", "data fusion"], "description": "Fusion of images and sensor streams."},
+        {"id": "early_prediction", "name": "Early thermal runaway prediction", "aliases": ["조기 예측", "thermal runaway", "early warning"], "description": "Lead time, labels, and alarm evaluation."}
+      ], "optional_research_domains": [{"id": "battery_safety", "name": "Battery safety test protocols", "aliases": ["abuse test", "safety protocol"], "description": "Experimental triggering and safety context."}], "expected_research_questions": ["How are thermal and sensor signals fused?", "How is warning lead time evaluated?"], "evaluation_notes": "This is the anchor case; all four required domains should be represented, possibly by fewer than four tasks."
+    },
+    {
+      "case_id": "medium-02", "research_topic": "그래프 신경망을 활용한 신약 재창출 연구", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "drug_repurposing", "name": "Drug repurposing formulation", "aliases": ["신약 재창출", "drug repurposing", "drug repositioning"], "description": "Target, disease, and candidate ranking formulation."},
+        {"id": "biomedical_graph", "name": "Biomedical knowledge graphs", "aliases": ["knowledge graph", "biomedical graph", "생물의학 그래프"], "description": "Entities, relations, and graph construction."},
+        {"id": "gnn_models", "name": "Graph neural network methods", "aliases": ["GNN", "graph neural network", "그래프 신경망"], "description": "Graph representation learning and link prediction."},
+        {"id": "validation", "name": "Biological and experimental validation", "aliases": ["validation", "검증", "wet lab"], "description": "Benchmark splits, evidence, and experimental validation."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How are graph links predicted and validated?"], "evaluation_notes": "Avoid treating generic molecular property prediction as sufficient."
+    },
+    {
+      "case_id": "medium-03", "research_topic": "웨어러블 센서를 이용한 파킨슨병 운동 증상 모니터링", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "wearable_sensing", "name": "Wearable sensing modalities", "aliases": ["웨어러블", "accelerometer", "IMU"], "description": "Sensor placement and signals."},
+        {"id": "parkinson_symptoms", "name": "Parkinson motor symptom targets", "aliases": ["파킨슨병", "tremor", "bradykinesia", "dyskinesia"], "description": "Clinical targets and labels."},
+        {"id": "timeseries_models", "name": "Time-series modeling", "aliases": ["시계열", "time series", "deep learning"], "description": "Feature extraction and predictive models."},
+        {"id": "clinical_validation", "name": "Clinical validation", "aliases": ["clinical validation", "임상 검증", "UPDRS"], "description": "Clinical ground truth and generalization."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How do sensor labels map to clinical assessments?"], "evaluation_notes": "Monitoring must be separated from diagnosis."
+    },
+    {
+      "case_id": "medium-04", "research_topic": "생성형 AI를 활용한 코드 자동 수정 기술의 신뢰성 평가", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "automated_program_repair", "name": "Automated program repair", "aliases": ["code repair", "program repair", "자동 수정"], "description": "Repair task definitions and techniques."},
+        {"id": "generative_models", "name": "Generative AI for code", "aliases": ["생성형 AI", "LLM", "code generation"], "description": "Models and prompting/fine-tuning methods."},
+        {"id": "reliability", "name": "Reliability and correctness evaluation", "aliases": ["신뢰성", "correctness", "test suite", "plausible patch"], "description": "Semantic correctness, overfitting, and robustness."},
+        {"id": "benchmarks", "name": "Repair benchmarks and datasets", "aliases": ["Defects4J", "benchmark", "dataset"], "description": "Comparable evaluation data."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How are plausible versus correct patches measured?"], "evaluation_notes": "Security is optional unless scope includes vulnerabilities."
+    },
+    {
+      "case_id": "medium-05", "research_topic": "위성 영상과 딥러닝을 이용한 농작물 수확량 예측", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "remote_sensing", "name": "Satellite remote sensing data", "aliases": ["위성 영상", "remote sensing", "Sentinel", "Landsat"], "description": "Spectral, temporal, and spatial data."},
+        {"id": "crop_yield", "name": "Crop yield prediction task", "aliases": ["수확량 예측", "crop yield", "yield estimation"], "description": "Labels, spatial units, and forecast horizon."},
+        {"id": "spatiotemporal_models", "name": "Spatiotemporal deep learning", "aliases": ["spatiotemporal", "시공간", "딥러닝"], "description": "Modeling time and location."},
+        {"id": "agricultural_validation", "name": "Agricultural validation and generalization", "aliases": ["generalization", "validation", "지역 일반화"], "description": "Year/region splits and uncertainty."}
+      ], "optional_research_domains": [], "expected_research_questions": ["What data and splits test transfer across regions and years?"], "evaluation_notes": "Weather data is optional but often useful."
+    },
+    {
+      "case_id": "medium-06", "research_topic": "대화형 AI 튜터의 학습 효과와 공정성 분석", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "ai_tutoring", "name": "Conversational AI tutoring design", "aliases": ["AI 튜터", "conversational tutor", "대화형"], "description": "Interaction and pedagogy."},
+        {"id": "learning_effect", "name": "Learning outcome evaluation", "aliases": ["학습 효과", "learning outcome", "learning gain"], "description": "Experimental design and outcome measures."},
+        {"id": "fairness", "name": "Educational fairness", "aliases": ["공정성", "fairness", "equity"], "description": "Subgroup effects and access."},
+        {"id": "safety_privacy", "name": "Student safety and privacy", "aliases": ["privacy", "safety", "학생 데이터"], "description": "Risks in educational deployment."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How are gains and subgroup disparities measured?"], "evaluation_notes": "Ethical discussion alone is insufficient without measurable evaluation."
+    },
+    {
+      "case_id": "medium-07", "research_topic": "전력 수요 예측에서 기상 정보와 딥러닝 결합 방법", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "load_forecasting", "name": "Electric load forecasting", "aliases": ["전력 수요", "load forecasting", "demand forecasting"], "description": "Horizon and target formulation."},
+        {"id": "weather_features", "name": "Weather information integration", "aliases": ["기상 정보", "weather", "temperature humidity"], "description": "Exogenous features and forecast leakage."},
+        {"id": "forecasting_models", "name": "Deep time-series models", "aliases": ["LSTM", "Transformer", "딥러닝"], "description": "Forecasting architectures."},
+        {"id": "forecast_evaluation", "name": "Forecast evaluation", "aliases": ["MAE", "RMSE", "평가 지표"], "description": "Horizon, baselines, and errors."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How is weather forecast availability handled at inference?"], "evaluation_notes": "Need distinguish observed weather from forecast weather."
+    },
+    {
+      "case_id": "medium-08", "research_topic": "멀티모달 감정 인식에서 음성·텍스트·표정 정보 융합", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "modalities", "name": "Speech text and facial modalities", "aliases": ["음성", "텍스트", "표정", "facial"], "description": "Feature extraction per modality."},
+        {"id": "emotion_recognition", "name": "Emotion recognition task", "aliases": ["감정 인식", "emotion recognition", "affect"], "description": "Labels and task definition."},
+        {"id": "fusion", "name": "Multimodal fusion methods", "aliases": ["융합", "fusion", "multimodal"], "description": "Early, late, and cross-modal fusion."},
+        {"id": "robustness_bias", "name": "Robustness and bias", "aliases": ["robustness", "bias", "missing modality"], "description": "Missing data and demographic robustness."}
+      ], "optional_research_domains": [], "expected_research_questions": ["Which fusion methods handle missing or conflicting modalities?"], "evaluation_notes": "Do not conflate sentiment analysis with multimodal emotion recognition."
+    },
+    {
+      "case_id": "medium-09", "research_topic": "강화학습 기반 로봇 조작의 sim-to-real 전이", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "rl_manipulation", "name": "Reinforcement learning for manipulation", "aliases": ["강화학습", "robot manipulation", "로봇 조작"], "description": "Control/task formulations."},
+        {"id": "simulation", "name": "Simulation environments", "aliases": ["simulation", "simulator", "시뮬레이션"], "description": "Physics and task setup."},
+        {"id": "sim_to_real", "name": "Sim-to-real transfer", "aliases": ["sim-to-real", "transfer", "domain randomization"], "description": "Transfer strategies."},
+        {"id": "real_robot_evaluation", "name": "Real robot evaluation", "aliases": ["real robot", "실물 로봇", "success rate"], "description": "Hardware validation and safety."}
+      ], "optional_research_domains": [], "expected_research_questions": ["What transfer method and real-world protocol are evaluated?"], "evaluation_notes": "Simulation-only performance is not sufficient."
+    },
+    {
+      "case_id": "medium-10", "research_topic": "의료 영상 분할에서 소량 라벨 학습 기법", "difficulty": "medium", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "medical_segmentation", "name": "Medical image segmentation", "aliases": ["의료 영상 분할", "segmentation", "Dice"], "description": "Task and structures."},
+        {"id": "limited_labels", "name": "Limited-label learning setting", "aliases": ["소량 라벨", "few-shot", "limited annotation"], "description": "Label budget and split protocol."},
+        {"id": "semi_self_supervised", "name": "Semi supervised and self supervised methods", "aliases": ["semi-supervised", "self-supervised", "반지도"], "description": "Learning method families."},
+        {"id": "evaluation", "name": "Evaluation and annotation efficiency", "aliases": ["평가", "benchmark", "annotation efficiency"], "description": "Metrics and label efficiency."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How do methods compare at matched annotation budgets?"], "evaluation_notes": "Domain shift is optional."
+    },
+    {
+      "case_id": "complex-01", "research_topic": "스마트 그리드에서 연합학습 기반 침입 탐지와 프라이버시 보존", "difficulty": "complex", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "smart_grid_security", "name": "Smart grid intrusion detection", "aliases": ["smart grid", "침입 탐지", "ICS security"], "description": "Threats and grid data."},
+        {"id": "federated_learning", "name": "Federated learning", "aliases": ["연합학습", "federated learning"], "description": "Distributed training."},
+        {"id": "privacy", "name": "Privacy preservation", "aliases": ["프라이버시", "privacy", "differential privacy", "secure aggregation"], "description": "Privacy mechanisms and tradeoffs."},
+        {"id": "adversarial_robustness", "name": "Adversarial robustness", "aliases": ["poisoning", "adversarial", "robustness"], "description": "Malicious clients and attacks."},
+        {"id": "deployment", "name": "Operational evaluation", "aliases": ["latency", "communication", "deployment"], "description": "Detection and systems metrics."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How do privacy and robustness alter detection performance and communication cost?"], "evaluation_notes": "All security, FL, and privacy components are required."
+    },
+    {
+      "case_id": "complex-02", "research_topic": "대규모 언어 모델 기반 임상 의사결정 지원의 안전성·설명가능성·공정성", "difficulty": "complex", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "clinical_decision_support", "name": "Clinical decision support context", "aliases": ["임상 의사결정", "clinical decision support", "EHR"], "description": "Use cases and workflow."},
+        {"id": "llm_medical", "name": "Medical LLM methods", "aliases": ["LLM", "large language model", "의료 언어 모델"], "description": "Modeling and grounding."},
+        {"id": "safety", "name": "Clinical safety and reliability", "aliases": ["안전성", "safety", "harm", "hallucination"], "description": "Failure modes and evaluation."},
+        {"id": "explainability", "name": "Explainability and evidence", "aliases": ["설명가능성", "explainability", "evidence"], "description": "Evidence and clinician interpretability."},
+        {"id": "fairness", "name": "Clinical fairness", "aliases": ["공정성", "fairness", "bias"], "description": "Subgroup performance and inequity."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How are safety, explanation, and subgroup fairness evaluated in clinical workflows?"], "evaluation_notes": "A generic LLM overview is insufficient."
+    },
+    {
+      "case_id": "complex-03", "research_topic": "기후 변화 조건에서 작물 병해 탐지를 위한 멀티모달 원격탐사와 인과 추론", "difficulty": "complex", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "crop_disease", "name": "Crop disease detection", "aliases": ["병해 탐지", "crop disease", "plant disease"], "description": "Disease target and labels."},
+        {"id": "multimodal_remote_sensing", "name": "Multimodal remote sensing", "aliases": ["원격탐사", "multimodal", "satellite drone"], "description": "Data sources and fusion."},
+        {"id": "climate", "name": "Climate change conditions", "aliases": ["기후 변화", "climate", "weather extremes"], "description": "Climate covariates and shifts."},
+        {"id": "causal_inference", "name": "Causal inference", "aliases": ["인과 추론", "causal inference", "confounding"], "description": "Causal assumptions and methods."},
+        {"id": "generalization", "name": "Cross-region generalization", "aliases": ["generalization", "domain shift", "지역 일반화"], "description": "Transfer and validation."}
+      ], "optional_research_domains": [], "expected_research_questions": ["Which causal assumptions distinguish climate effects from confounding?"], "evaluation_notes": "Predictive modeling alone does not cover causal inference."
+    },
+    {
+      "case_id": "complex-04", "research_topic": "자율주행에서 카메라·LiDAR·레이더 융합 기반 악천후 강건성", "difficulty": "complex", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "sensor_modalities", "name": "Camera LiDAR radar sensing", "aliases": ["카메라", "LiDAR", "레이더", "radar"], "description": "Sensor properties under adverse weather."},
+        {"id": "fusion", "name": "Sensor fusion architectures", "aliases": ["융합", "fusion", "multimodal"], "description": "Fusion method choices."},
+        {"id": "adverse_weather", "name": "Adverse weather conditions", "aliases": ["악천후", "rain", "fog", "snow"], "description": "Weather corruption and datasets."},
+        {"id": "robustness", "name": "Robustness evaluation", "aliases": ["강건성", "robustness", "domain shift"], "description": "Metrics and stress tests."},
+        {"id": "driving_tasks", "name": "Autonomous driving perception tasks", "aliases": ["자율주행", "detection", "perception"], "description": "Tasks and benchmarks."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How does fusion improve perception under each weather condition?"], "evaluation_notes": "All three sensors should be considered."
+    },
+    {
+      "case_id": "complex-05", "research_topic": "개인화 정신건강 중재를 위한 스마트폰 디지털 페노타이핑과 강화학습", "difficulty": "complex", "gold_status": "provisional",
+      "required_research_domains": [
+        {"id": "digital_phenotyping", "name": "Smartphone digital phenotyping", "aliases": ["digital phenotyping", "스마트폰", "passive sensing"], "description": "Behavioral data and sensing."},
+        {"id": "mental_health", "name": "Mental health intervention", "aliases": ["정신건강", "mental health", "intervention"], "description": "Clinical outcomes and interventions."},
+        {"id": "personalization", "name": "Personalization", "aliases": ["개인화", "personalized", "JITAI"], "description": "Individual adaptation."},
+        {"id": "reinforcement_learning", "name": "Reinforcement learning", "aliases": ["강화학습", "reinforcement learning", "bandit"], "description": "Sequential decision making."},
+        {"id": "ethics_privacy", "name": "Ethics privacy and safety", "aliases": ["privacy", "ethics", "safety", "프라이버시"], "description": "Sensitive data and intervention risk."}
+      ], "optional_research_domains": [], "expected_research_questions": ["How are rewards, outcomes, consent, and safety constraints defined?"], "evaluation_notes": "Must not omit privacy/safety for this sensitive application."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013701400004670",
+  "method": "exact_doi",
+  "doi": "10.5220/0013701400004670",
+  "title": "The Comprehensive Analysis of Bank Loan Approval Prediction Based on Machine Learning Models",
+  "text": "In contemporary society, given the current economic depression, many households are experiencing significant financial pressure, making it increasingly challenging to meet large capital requirements. The price and cost of products is increasing, and the capital required for a lump-sum purchase has become prohibitively high. Therefore, obtaining a bank loan represents one of the most practical solutions to address this need. However, for banks, the volume of daily loan applications is substantial, making it impractical to approve every request. This necessitates the allocation of limited funds to reliable applicants who have a strong likelihood of repayment. Most banks consider a customer’s credit score as a critical factor in loan approval. However, when credit scores are unavailable in customer information, the alternative relevant data can be utilized to assess risk. Five models of machine learning, in this study, were applied to predict loan issuance status in both scenarios: including and excluding credit scores. The accuracy of prediction, precision of prediction, recall score of prediction, f1 and Area Under Curve (AUC) score of these models were compared and evaluated. When credit scores are available, the decision tree model attains the highest accuracy and AUC score compared to other models; among predictions made without credit scores, the random forest model provides the best comprehensive performance.",
+  "sha256": "7e42b1b17bcfbc89410f30a8c97260fe24decc3677f79b6ff12507414a1f322c",
+  "fetched_at": "2026-12-02T01:33:27.728144Z"
+}

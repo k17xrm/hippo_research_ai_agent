@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "run_count": 1,
+    "success_count": 0,
+    "failure_count": 1,
+    "success_rate": 0.0,
+    "latency_ms": {
+      "measured_count": 1,
+      "unavailable_count": 0,
+      "mean": 120178.35646099411,
+      "min": 120178.35646099411,
+      "max": 120178.35646099411
+    },
+    "input_tokens": {
+      "measured_count": 0,
+      "unavailable_count": 1,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "output_tokens": {
+      "measured_count": 0,
+      "unavailable_count": 1,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "task_count": {
+      "measured_count": 0,
+      "unavailable_count": 1,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "confirmed_domain_recall": {
+      "measured_count": 0,
+      "unavailable_count": 1,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "failure_categories": {
+      "model_timeout": 1
+    },
+    "dependency_validity": "not_evaluable: current ResearchTask schema has no dependency field.",
+    "gold_notice": "Provisional/unreviewed gold cases are shown as review suggestions, not accuracy scores."
+  },
+  "runs": [
+    {
+      "run": {
+        "run_id": "b6517916-0842-4df0-983e-e28327be75e4",
+        "case_id": "simple-01",
+        "repeat_index": 1,
+        "started_at": "2026-10-28T01:34:39.620969Z",
+        "completed_at": "2026-10-28T01:36:39.799322Z",
+        "success": false,
+        "plan": null,
+        "error_type": "model_timeout",
+        "error_message": "The Ollama request timed out after 120 seconds.",
+        "latency_ms": 120178.35646099411,
+        "input_tokens": null,
+        "output_tokens": null,
+        "retry_count": null,
+        "task_count": null,
+        "model_provider": "ollama",
+        "model_id": "qwen3.6:27b",
+        "model_host": "http://localhost:11434",
+        "timeout_seconds": 120.0,
+        "temperature": 0.0,
+        "prompt_sha256": "d7200f1692ac5c4caec020cc2863efb2c0e33d6f059a4f358537ee62f319b6b0",
+        "prompt_path": "/home/jiwoo/hippo_research_ai_agent/hippo_research_ai_agent/prompts/planner.md"
+      },
+      "output_validity": {
+        "valid": false,
+        "errors": [
+          "model_timeout"
+        ]
+      }
+    }
+  ]
+}

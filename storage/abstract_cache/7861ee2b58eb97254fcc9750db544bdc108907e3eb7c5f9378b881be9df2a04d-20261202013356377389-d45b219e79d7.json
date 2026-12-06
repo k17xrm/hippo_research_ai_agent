@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013509000004619",
+  "method": "exact_doi",
+  "doi": "10.5220/0013509000004619",
+  "title": "Car Price Prediction Based on Multiple Machine Learning Models",
+  "text": "This article takes car price prediction based on three machine learning models as the topic. Cars, especially in recent decades, are becoming increasingly necessary for companies and families around the world. As the demand for cars grows, further concerns about purchasing vehicles emerge. Obviously, car price acts as a key factor in making these decisions. Therefore, car price prediction becomes a meaningful topic to discuss about. In this passage, comparisons between three machine learning models, Linear Regression, Random Forest and XGBoost, are carried out. The three models are applied to a train and a test dataset and the performances are evaluated by Root Mean Squared Error (RMSE) and accuracy. For the train dataset, the RMSE for Linear Regression, Random Forest and XGBoost are 534,865.15, 155,706.68 and 302,861.88 while the accuracy reveals to be 61.64%, 96.75% and 87.70%. For the test dataset, the RMSE for Linear Regression, Random Forest and XGBoost are 555,802.12, 338,065.9 and 337,698.16 while the accuracy is 58.44%, 84.62% and 84.66%. The overall conclusion is that Random Forest learnt slightly faster and better than XGBoost but performed almost the same in predicting car prices. Linear regression performed the worst throughout all datasets.",
+  "sha256": "d45b219e79d7374d25940006562120413770eb11672d78ebea2345a8324d8b56",
+  "fetched_at": "2026-12-02T01:33:56.377389Z"
+}

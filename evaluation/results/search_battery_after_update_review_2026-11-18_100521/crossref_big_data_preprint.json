@@ -1,0 +1,177 @@
+{
+  "url": "https://api.crossref.org/works/10.20944/preprints201705.0116.v1",
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            14
+          ]
+        ],
+        "date-time": "2026-07-14T14:31:35Z",
+        "timestamp": 1784039495173,
+        "version": "3.55.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            16
+          ]
+        ]
+      },
+      "group-title": "ENGINEERING",
+      "reference-count": 0,
+      "publisher": "MDPI AG",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                5,
+                16
+              ]
+            ],
+            "date-time": "2017-05-16T00:00:00Z",
+            "timestamp": 1494892800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [],
+      "accepted": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            15
+          ]
+        ]
+      },
+      "abstract": "<jats:p>This paper presents a thermal runaway prognosis scheme based on the big-data platform and entropy method for battery systems in electric vehicles. It can simultaneously realize the diagnosis and prognosis of thermal runaway caused by the temperature fault through monitoring battery temperature during vehicular operations. A vast quantity of real-time voltage monitoring data was collected in the National Service and Management Center for Electric Vehicles (NSMC-EV) in Beijing to verify the effectiveness of the presented method. The results show that the proposed method can accurately forecast both the time and location of the temperature fault within battery packs. Furthermore, a temperature security management strategy for thermal runaway is proposed on the basis of the Z-score approach and the abnormity coefficient is set to make real-time precaution of temperature abnormity.</jats:p>",
+      "DOI": "10.20944/preprints201705.0116.v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            18
+          ]
+        ],
+        "date-time": "2017-05-18T01:59:49Z",
+        "timestamp": 1495072789000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 16,
+      "title": [
+        "Big-Data-Based Thermal Runaway Prognosis of Battery Systems for Electric Vehicles"
+      ],
+      "prefix": "10.20944",
+      "author": [
+        {
+          "given": "Jichao",
+          "family": "Hong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhenpo",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peng",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "1968",
+      "container-title": [],
+      "original-title": [],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            11,
+            7
+          ]
+        ],
+        "date-time": "2019-11-07T02:04:21Z",
+        "timestamp": 1573092261000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.preprints.org/manuscript/201705.0116/v1"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            16
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.20944/preprints201705.0116.v1",
+      "relation": {
+        "is-preprint-of": [
+          {
+            "id-type": "doi",
+            "id": "10.3390/en10070919",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            16
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.3724/sp.j.1141.2008.00346",
+  "method": "exact_doi",
+  "doi": "10.3724/sp.j.1141.2008.00346",
+  "title": "Review of Satellite Tracking in Bird Migratory Studies",
+  "text": "Satellite tracking, based on the Argos satellite system, has been used in the studies of migratory birds since the 1980's, and ornithologists have learned a lot using this method. But it is not widely used by Chinese ornithologists. We satellite-tracked several wintering Black-necked Cranes in Yunnan Province, in the winter of 2004, to confirm their migratory routes. We were also able to review the utility, advantage and development of this technology. Recent research has focused on discovering migratory routes and important stopover sites, finding new breeding and wintering areas, evaluating habitat quality and habitat use and discussing migration strategies. We hope this review might promote migratory studies and conservation of birds in China.",
+  "sha256": "50df7cf86a9c167e1a47ccc2e117711227a32ce295f0520180e8ca28462423da",
+  "fetched_at": "2026-12-02T00:49:21.611046Z"
+}

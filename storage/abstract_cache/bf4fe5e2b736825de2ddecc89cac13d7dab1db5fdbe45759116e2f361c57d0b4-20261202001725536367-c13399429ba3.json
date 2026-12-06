@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.fraope.2025.100389",
+  "method": "exact_doi",
+  "doi": "10.1016/j.fraope.2025.100389",
+  "title": "Early prediction of battery swelling via delta resistance features and optimized machine learning models to avoid thermal runaway",
+  "text": "Considering recent breakthroughs in safety simulation, accurately forecasting the breakdown of batteries remains a significant difficulty. The study offers a novel machine learning framework for early detection of breakdown precursors by assessing first charging cycles, leveraging multi-scale physical and statistical models. Concentrating on battery swelling as an integral safety indication, we propose a unique ”delta resistance” characteristic that quantitatively captures physical deformation patterns. Augmenting traditional parameters (Resistance, SoC, SoH, Temperature) with delta resistance revealed model-specific limitations. Our comprehensive evaluation assessed four optimized algorithms of which three are single instance prediction models and one is an LSTM for real-time forecasting. Gradient Boosted Decision Trees had the training loss and the validation loss( 0.28 and 0.18), followed by Random Forest’s training loss and validation loss (0.03 and 0.08). Naive Bayes failed due to violated feature independence assumptions, while Logistic Regression showed modest gains (0.39 and 0.41) with residual overfitting. For LSTM, the findings are (0.08 and 0.06). The LSTM classifier shows strong, balanced performance across all battery degradation stages: Normal stage: 0.89 precision for (341 samples), Early stage: 0.88 precision for (336 samples), and Critical stage: 0.91 precision for (323 samples)These findings demonstrate delta resistance’s value while highlighting the need for more robust modeling approaches to leverage this feature for early breakdown detection properly.",
+  "sha256": "c13399429ba33947e071aedb07b5b81b568ba200b892d72d8075b4a5b51f8264",
+  "fetched_at": "2026-12-02T00:17:25.536367Z"
+}

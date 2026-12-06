@@ -1,0 +1,16 @@
+{
+  "purpose": "Local-only query validation and evidence-ID smoke; not a new retrieval or independent quality benchmark.",
+  "source": "evaluation/results/search_quality_2026-11-18_004130/full_run_2026-11-18_012747/session.json",
+  "queries": "existing five-task medical ViT plan",
+  "review_tasks": {
+    "task2": [
+      "2603.27460v2",
+      "e09d853116bfeaaac4fd57a2d577e69e75f9cffd"
+    ],
+    "task3": [
+      "2504.10916v2",
+      "2605.23324v3"
+    ]
+  },
+  "external_paper_api_calls": 0
+}

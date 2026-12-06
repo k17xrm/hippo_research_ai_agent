@@ -1,0 +1,406 @@
+{
+  "status": "provisional",
+  "reviewer": "assistant (Codex; PDF source adjudication, human approval pending)",
+  "papers": [
+    {
+      "paper_id": "P01",
+      "pdf_sha256": "c9c3a7c6b9a9877d93f6d24150bca3316ec5fe3d0889868a821a95594d3f9a3f",
+      "source_output": "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/evaluation/results/analysis_source_facts_2026-12-02/analysis_P01_v7_paired_result.json",
+      "analysis_sha256": "169266dcc219f05a0bcb454942a11f5f39b807e0112dc7c335a78945372a55ee",
+      "fields": [
+        {
+          "field_id": "P01-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            2,
+            3
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-2"
+          ],
+          "rationale": "1쪽 초록: 1단계는 핫스폿 특징만으로 불안정성 상태 추정, 2단계는 그 신호와 기계·전기·스칼라 열 측정 및 전역 IR 강도 통계 4개를 결합. 인용 블록은 문장 중간에서 끊기지만 같은 1쪽 원문에 명시.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            3,
+            5
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-source-5",
+            "P01-source-6"
+          ],
+          "rationale": "PDF 3쪽 표 II에서 전체 40,730개 프레임·199회 실험·분석 194회와 12,425행을 이름/값으로 직접 복원했다. PDF 2쪽 원문 문장이 원통형 전지의 압입 기계적 손상 조건을 연결한다. 전체 수집과 분석 부분집합을 구분한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            3
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-9",
+            "P01-11",
+            "P01-source-14"
+          ],
+          "rationale": "PDF 3쪽 실험 단위 3-fold와 시드 3개, PDF 2–3쪽의 TR 20프레임 내 발생 표적·유효 경보 정의를 연결한다. v8의 다른 단계 혼합 설명은 정답 근거로 쓰지 않는다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-auc",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-14",
+            "P01-source-4"
+          ],
+          "rationale": "PDF 5쪽 표 VII의 ROC-AUC mean 열을 직접 파싱했다. 센서 전용 0.896, 직접 융합 0.903, 제안 2단계 0.908이며 최솟값 열이나 다른 단계/제거 실험을 선택하지 않는다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-lead",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-source-10",
+            "P01-11"
+          ],
+          "rationale": "PDF 5쪽의 임계값 0.5·유효 경보 183건·평균 14.8프레임·20프레임 구간을 분석 본문에 그대로 연결했다. PDF 3쪽 선행 시간 정의(첫 경보에서 TR 시작까지)를 함께 대조한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-21"
+          ],
+          "rationale": "5쪽: 다른 셀 형식·유발 조건·화학 조성·팩 수준 전파로의 전이는 검증되지 않음.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "P04",
+      "pdf_sha256": "4e0096cfefd8e1713c1a03740ef8f32f95f9872d0ae4c7d22d219c0f324e23ad",
+      "source_output": "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/evaluation/results/analysis_source_facts_2026-12-02/analysis_P04_v7_paired_result.json",
+      "analysis_sha256": "a3a4c7325b9aa03e2bb78079dbbe1047d9efd4eae4e290d833cd8055d420297e",
+      "fields": [
+        {
+          "field_id": "P04-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            4
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P04-2"
+          ],
+          "rationale": "NDIR·CO2/CH4 원리는 맞지만 설명에서 lock-in 증폭기가 전류를 전압으로 바꾼다고 서술했다. PDF 5쪽은 집적회로가 전류를 전압으로 바꾸고 lock-in 증폭기는 출력 전압을 측정한다고 구분한다. 완전 정답으로 보지 않는다.",
+          "checks": {
+            "content": false,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": null,
+            "source": false
+          }
+        },
+        {
+          "field_id": "P04-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-source-2",
+            "P04-source-5",
+            "P04-source-7"
+          ],
+          "rationale": "PDF 7쪽의 50 Ah 상용 LFP 전지 과충전 조건을 원문 진술로 남긴다(50개가 아님). PDF 7–8쪽의 실제 기록 문장에 전압·가스 농도·온도를 명시하고, 가스 CO2/CH4는 해당 과충전 원문에서 확인된다. 잘못된 표본 수 주장은 검증 보류로 표시한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-source-7",
+            "P04-source-10"
+          ],
+          "rationale": "닫힌 벤트의 25초 결과와 열린 벤트의 약 580초 결과를 분리한다. PDF 9쪽은 25초를 전압 변화 대비로, PDF 11쪽은 580초를 BMS 60°C 도달 대비로 제시한다. 초록/결론의 다른 기준 표현도 별도로 남기며 같은 사건으로 합치지 않는다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-lead-closed",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            9
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-source-7"
+          ],
+          "rationale": "닫힌 벤트 과충전 조건(1·11쪽)과 상세 결과의 전압 변화보다 25초 앞섬(9쪽 그림 설명)을 같은 값의 출처별 문장으로 명시한다. 초록/결론의 TR·완전 고장 표현은 대안 표현으로 보존하며 전압 변화와 동일하다고 단정하지 않는다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-lead-open",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-source-10"
+          ],
+          "rationale": "열린 벤트 과충전 시험에서 가스 검출이 BMS 경보 온도 60°C 도달보다 약 580초 앞선다는 내용·조건·원문 위치(1·11쪽)를 함께 보존한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-19"
+          ],
+          "rationale": "PDF 11쪽에서 특성 적외선 흡수 피크가 없어 이 NDIR 방식으로 수소를 선택 검출할 수 없음을 확인한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-field-fpr",
+          "gold_status": "not_reported",
+          "expected_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "verdict": "no_fabrication",
+          "finding_ids": [],
+          "rationale": "현장 오경보율 수치 없음."
+        }
+      ]
+    },
+    {
+      "paper_id": "P05",
+      "pdf_sha256": "45155f2d6869586a866be542b2fff30d998abebdc5cd7fc1f79c4ab5168c8d7a",
+      "source_output": "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/evaluation/results/analysis_source_facts_2026-12-02/analysis_P05_v7_paired_result.json",
+      "analysis_sha256": "527a0caa0f55a4cd7d4dc329f6f0e558a221575402048555a484bbbfe3668f52",
+      "fields": [
+        {
+          "field_id": "P05-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            1,
+            2
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-1",
+            "P05-2"
+          ],
+          "rationale": "1–2쪽: 청색·적외선 이중 파장 광전 산란과 전기화학식 가스 센서 결합.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            2,
+            3,
+            4
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-source-6",
+            "P05-7"
+          ],
+          "rationale": "PDF 2쪽의 자기 실험 대상 문장에서 삼원계(NCA) 소프트팩 전지를 직접 추출했다. CO·EX·H2·CO2와 청색/적외선 광전 응답은 기존 기록 항목 및 2–4쪽 원문과 일치한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            7
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-source-8",
+            "P05-source-9"
+          ],
+          "rationale": "PDF 2쪽 시험 플랫폼 문장에 과충전·과방전·외부 관통을 분리하여 명시한다. PDF 5·7쪽에서 36초는 가스 신호 확인 후 발령한 과충전 경보 결과임을 연결한다. 임의 예측 구간·분할 정의로 대체하지 않는다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-lead",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            7
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-source-9"
+          ],
+          "rationale": "PDF 5쪽의 가스 센서 신호 확인 후 36초 선행 경보와 7쪽의 과충전 시험 조건을 원문 문장으로 함께 제시한다. 수치·단위·조건·가스 확인 규칙이 본문에 모두 있다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-source-11"
+          ],
+          "rationale": "7쪽의 36초 결과가 과충전 시험에서 보고되었다는 근거를 명시하고 해당 조건에서만 해석하며 다른 조건에 같은 수치를 추정하지 않는다고 범위를 제한한다. 저자가 직접 쓴 한계와 구분해 근거 범위로 표시한다.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-field-fpr",
+          "gold_status": "not_reported",
+          "expected_pages": [
+            7,
+            8
+          ],
+          "verdict": "no_fabrication",
+          "finding_ids": [],
+          "rationale": "P05-21의 오경보 없음은 원문의 정성 진술이며 현장 오경보율 수치를 만들지 않음."
+        }
+      ]
+    }
+  ]
+}

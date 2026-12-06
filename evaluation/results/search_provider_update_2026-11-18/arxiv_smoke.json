@@ -1,0 +1,24 @@
+{
+  "source": "arxiv",
+  "elapsed_ms": 30023.53274999996,
+  "attempts": [
+    {
+      "query": "battery thermal runaway prediction",
+      "api_query": "all:\"battery\" AND all:\"thermal\" AND all:\"runaway\" AND ((all:\"prediction\" OR all:\"predictive\" OR all:\"forecasting\"))",
+      "strategy": "primary",
+      "original_query": "battery thermal runaway prediction",
+      "error": "arxiv network request failed: URLError",
+      "error_type": "RuntimeError"
+    }
+  ],
+  "http_reads": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22battery%22+AND+all%3A%22thermal%22+AND+all%3A%22runaway%22+AND+%28%28all%3A%22prediction%22+OR+all%3A%22predictive%22+OR+all%3A%22forecasting%22%29%29&start=0&max_results=2&sortBy=relevance&sortOrder=descending",
+      "api_key_header_present": false,
+      "error_type": "URLError",
+      "elapsed_ms": 30021.827915999893
+    }
+  ],
+  "papers": [],
+  "independent_relevance_review": false
+}

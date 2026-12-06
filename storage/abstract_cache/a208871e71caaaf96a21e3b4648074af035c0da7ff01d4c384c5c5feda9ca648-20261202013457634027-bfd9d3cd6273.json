@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0012783300003885",
+  "method": "exact_doi",
+  "doi": "10.5220/0012783300003885",
+  "title": "Exploratory Data Analysis and Machine Learning Models for Stroke Prediction",
+  "text": "Stroke risk assessment is a vital area of study in healthcare. This research delves into the application of sophisticated analytical methods, combining exploratory data analysis (EDA) with advanced machine learning techniques including Random Forest, Logistic Regression, and XGBoost models. These models were deployed to predict stroke risk, leveraging key variables such as age, gender, BMI, and smoking habits. Notably, the Random Forest models exhibited robust predictive capabilities, indicating promising prospects for clinical implementation. By fusing the power of exploratory data analysis and machine learning algorithms, this study significantly enhances the early detection of stroke cases. The findings hold substantial potential for improving patient care and advancing the field of stroke risk assessment research. The integration of exploratory data analysis and machine learning not only augments the understanding of stroke risk factors but also paves the way for further scholarly investigations in this domain. The insights garnered from this research serve as a cornerstone, offering valuable direction for future studies and contributing to the continuous evolution of stroke risk assessment methodologies.",
+  "sha256": "bfd9d3cd627386a8e0fcf2fdc6a5f7f28e69f6dab917a219464d8d4892af4c1d",
+  "fetched_at": "2026-12-02T01:34:57.634027Z"
+}

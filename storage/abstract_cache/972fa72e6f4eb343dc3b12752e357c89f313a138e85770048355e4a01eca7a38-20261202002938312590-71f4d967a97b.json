@@ -1,0 +1,10 @@
+{
+  "source": "publisher",
+  "url": "https://www.nature.com/articles/s44359-026-00167-0?error=cookies_not_supported&code=303ee8c5-de08-4cab-a985-e8f86116b3c2",
+  "method": "html_meta",
+  "doi": "10.1038/s44359-026-00167-0",
+  "title": "Artificial intelligence for battery reuse, recycling and remanufacturing",
+  "text": "Lithium-ion batteries are often retired while still retaining 70–80% of their rated capacity, creating economic and environmental challenges across their supply chain. Although reuse, recycling and remanufacturing offer alternatives to recover this otherwise under-utilized value, their implementation is hindered by the lack of reliable data on battery condition at retirement, making it difficult to determine whether, when and how these alternatives should be applied. In this Perspective, we discuss how artificial intelligence (AI) can help to overcome data barriers by enabling adaptive, data-informed decision-making throughout the battery life cycle. AI tools can be tailored to battery data scarcity and heterogeneity contexts, and integrated with data curation, model establishment and model deployment. For example, physics-based modelling can be used when data are unavailable, field-sensing when data are limited and federated AI when data sharing is restricted. Management of retired batteries can benefit from AI tools that are adequately accurate, stable, interpretable, transferable and deployable under these data uncertainties. Further adoption of AI into retired battery condition inspection, pretreatment, reutilization and governance could offer a framework towards safe and efficient battery life-cycle management at scale. Reutilizing end-of-life batteries with substantial remaining capacity is often constrained by insufficient and inconsistent data on their condition. This Perspective examines these data limitations and discusses how artificial intelligence methods can enable reliable diagnostics, prognostics and life-cycle decisions for reuse, recycling and remanufacturing.",
+  "sha256": "71f4d967a97b0420e935dfd8496651afd982a2a7448b2645e4edca9847f4691b",
+  "fetched_at": "2026-12-02T00:29:38.312590Z"
+}

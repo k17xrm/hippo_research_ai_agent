@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0014871300005130",
+  "method": "exact_doi",
+  "doi": "10.5220/0014871300005130",
+  "title": "The Comparative Analysis of Five Machine Learning Models for House Price Prediction",
+  "text": "In recent years, house price fluctuations have gradually become one of the key indicators for evaluating economic development. In light of this, accurately predicting house prices has become a pressing need. However, due to the increasing factors affecting house prices, it becomes tough to make accurate predictions using traditional mathematical methods. Therefore, the author decides to use five Machine Learning models to predict house prices, including Linear Regression (LR), K-nearest Neighbors (KNN), Support Vector Regression (SVR), Random Forest (RF), and eXtreme Gradient Boosting (XGBoost), and employs data normalization, cross-validation, and Grid Search techniques to enhance the accuracy of the prediction. The prediction effect of the five models was comprehensively evaluated by using four evaluation indicators, including the coefficient of determination R-square (R2), root mean square error (RMSE), average absolute error (MAE), and mean square error (MSE). The results show that XGBoost has the best performance in predicting house prices, with an accuracy rate of up to 87.54%. The experimental conclusion has a certain reference value for house price forecasts, and it can not only improve the micro-level return of individual and enterprise real estate investors but also help the government implement macro-level regulatory measures.",
+  "sha256": "2345b6259f826837bda23008b7a9c90cb5babdb0bb34f9b0c4b34a3a7dfeb2ff",
+  "fetched_at": "2026-12-02T01:34:36.472635Z"
+}

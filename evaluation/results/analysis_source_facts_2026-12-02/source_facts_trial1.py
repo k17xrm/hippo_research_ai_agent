@@ -1,0 +1,279 @@
+"""Conservative source facts: table cells, study populations, and timing contexts.
+
+No benchmark IDs, expected values, or reference pages are used. Numeric corrections
+require a unique match on table labels/columns/model names, never on target values.
+"""
+from collections import defaultdict
+from dataclasses import dataclass
+from decimal import Decimal
+import re
+import unicodedata
+
+from llm.analysis_evidence import aligned_table_sources
+from schemas.analysis import Evidence, Finding, Measurement
+
+
+def norm(text):
+    return ' '.join(unicodedata.normalize('NFKC', text).split())
+
+
+def key(text):
+    text = re.sub(r'\b(?:proposed|fusion|variants?)\b', '', text.lower())
+    return re.sub(r'[^a-z0-9]+', '', text)
+
+
+NUMBER = re.compile(r'[-+]?\d+(?:,\d{3})*(?:\.\d+)?(?:[eE][-+]?\d+)?%?')
+
+
+@dataclass
+class SourceTable:
+    page: int
+    label: str
+    title: str
+    columns: list[str]
+    rows: list[tuple[str, list[str], dict]]
+    headers: list[dict]
+
+
+def _cells(raw):
+    return [(m.start(), m.group().strip()) for m in re.finditer(r'\S(?:.*?\S)?(?=\s{2,}|$)', raw)]
+
+
+def read_source_tables(document):
+    groups = defaultdict(list)
+    for item in aligned_table_sources(document, norm, include_layout=True):
+        groups[item['page'], item['table_label']].append(item)
+    tables = []
+    for (page, label), lines in groups.items():
+        rows, head = [], []
+        expected = None
+        first_positions = None
+        for item in lines:
+            cells = _cells(item['layout'])
+            is_row = len(cells) >= 2 and len(cells[0][1].split()) <= 8 and re.search('[A-Za-z]', cells[0][1]) and all(
+                NUMBER.fullmatch(value) for _, value in cells[1:])
+            if is_row:
+                values = [value for _, value in cells[1:]]
+                if expected is None:
+                    expected = len(values)
+                    first_positions = [pos + len(value) / 2 for pos, value in cells[1:]]
+                if len(values) == expected:
+                    rows.append((cells[0][1], values, item))
+            elif not rows:
+                head.append(item)
+        if len(rows) < 2:
+            continue
+        # A full one-line column header takes precedence over positional inference.
+        ordered = []
+        for item in head:
+            cells = _cells(item['layout'])
+            if cells and cells[0][1].lower() in {'model', 'item', 'signal', 'parameter', 'group'}:
+                cells = cells[1:]
+            cells = [(pos, text) for pos, text in cells if min(abs(pos + len(text) / 2 - x) for x in first_positions) <= 16]
+            if len(cells) == expected and all(re.search('[A-Za-z]', text) and len(text.split()) <= 4 for _, text in cells):
+                ordered = [text for _, text in cells]
+        if not ordered:
+            labels = [[] for _ in range(expected)]
+            for item in head:
+                for pos, text in _cells(item['layout']):
+                    if not re.search('[A-Za-z]', text) or len(text.split()) > 4 or text.lower() in {'model', 'item', 'signal', 'parameter', 'group'} or text.startswith('TABLE'):
+                        continue
+                    center = pos + len(text) / 2
+                    index = min(range(expected), key=lambda i: abs(first_positions[i] - center))
+                    if abs(first_positions[index] - center) <= 16:
+                        if text not in labels[index]: labels[index].append(text)
+            ordered = [' '.join(parts) for parts in labels]
+        known = [i for i, name in enumerate(ordered) if name]
+        if not known:
+            continue  # Ambiguous columns are not guessed.
+        ordered = [ordered[i] for i in known]
+        rows = [(name, [values[i] for i in known], item) for name, values, item in rows]
+        titles = [item['text'] for item in head if item['text'] != label and len(item['text'].split()) > 4]
+        tables.append(SourceTable(page, label, ' '.join(titles[:2]), ordered, rows, head))
+    return tables
+
+
+def evidence(items):
+    result = []
+    seen = set()
+    for item in items:
+        identity = item['page'], item['text']
+        if identity not in seen:
+            seen.add(identity)
+            result.append({'page': item['page'], 'quote': item['text'], 'locator': item.get('table_label')})
+    return result
+
+
+def source_finding(result, kind, claim, items, measurement=None):
+    identifier = f'{result.paper_id}-source-{len(result.source_reconciliation) + 1}'
+    finding = Finding(id=identifier, kind=kind, claim=claim, measurement=measurement,
+                      evidence=evidence(items), status='evidence_matched')
+    result.source_reconciliation.append({'action': 'source_fact', 'finding_id': identifier, 'kind': kind})
+    return finding
+
+
+def table_reconciliation(result, tables):
+    for finding in result.findings:
+        if finding.kind != 'result' or not finding.measurement:
+            continue
+        # These records have an explicit model=value comparison generated by section_findings.
+        pairs = re.findall(r'(?:;\s*)([^;=]+?)\s*=\s*([^;.]+(?:\.\d+)?)', finding.claim)
+        if len(pairs) < 2:
+            continue
+        metric = finding.claim.split(':', 1)[-1].split('(', 1)[0].strip()
+        statistic = finding.measurement.conditions[1] if len(finding.measurement.conditions) > 1 else ''
+        models = {key(name) for name, _ in pairs if name.strip()}
+        candidates = []
+        def stage(text):
+            match = re.search(r'\bs\s*tage\s*-?\s*([ivxlcdm]+|\d+)\b', text, re.I)
+            return match.group(1).lower() if match else None
+        requested_stage = stage(finding.claim.split(':', 1)[0])
+        for table in tables:
+            reported_stage = stage(table.title)
+            if requested_stage and reported_stage != requested_stage:
+                continue
+            columns = [i for i, column in enumerate(table.columns)
+                       if key(metric) in key(column) and (not statistic or key(statistic) in key(column))]
+            if len(columns) != 1:
+                continue
+            row_names = {key(name) for name, _, _ in table.rows}
+            overlap = len(models & row_names)
+            if overlap >= 2:
+                candidates.append((overlap, table, columns[0]))
+        candidates.sort(key=lambda row: row[0], reverse=True)
+        if candidates and (len(candidates) == 1 or candidates[0][0] > candidates[1][0]):
+            _, table, column = candidates[0]
+            old = finding.model_dump(mode='json')
+            values = [(name, row[column], item) for name, row, item in table.rows]
+            finding.claim = (f'{table.label} — {table.title}: {table.columns[column]}; '
+                             + '; '.join(f'{name} = {value}' for name, value, _ in values) + '.')
+            finding.measurement = Measurement(value='; '.join(value for _, value, _ in values), unit=None,
+                conditions=[table.label, table.title, table.columns[column]], comparator='; '.join(name for name, _, _ in values))
+            finding.evidence = [Evidence.model_validate(item)
+                                for item in evidence(table.headers + [item for _, _, item in values])]
+            finding.status = 'evidence_matched'
+            finding.warnings = []
+            result.source_reconciliation.append({'action': 'table_reconciled', 'finding_id': finding.id,
+                'table': table.label, 'page': table.page, 'column': table.columns[column], 'original': old})
+        else:
+            finding.status = 'unverified'
+            finding.warnings.append('같은 표의 모델·열에서 이 비교를 유일하게 확인하지 못했습니다.')
+            result.source_reconciliation.append({'action': 'comparison_unverified', 'finding_id': finding.id})
+    # Data inventory tables retain all directly reported counts instead of only a training subset.
+    for table in tables:
+        if len(table.columns) == 1 and key(table.columns[0]) in {'value', 'values', 'count', 'counts', 'number'}:
+            if not re.search(r'observations?|experiments?|samples?|participants?|training|rows|frames', ' '.join(name for name, _, _ in table.rows), re.I):
+                continue
+            claim = f'{table.label} — {table.title}: ' + '; '.join(f'{name} = {values[0]}' for name, values, _ in table.rows) + '.'
+            result.findings.append(source_finding(result, 'data', claim, table.headers + [item for _, _, item in table.rows]))
+
+
+def _sentences(document):
+    for page, raw in enumerate(document.reading_order or document.pages, 1):
+        text = norm(raw)
+        # Punctuation followed by an uppercase letter is conservative for scientific prose.
+        for match in re.finditer(r'[^.!?]+(?:[.!?](?!\s+[A-Z])[^.!?]*)*[.!?]?(?:\s+|$)', text):
+            sentence = match.group().strip()
+            if 24 <= len(sentence) <= 1800:
+                yield page, sentence
+
+
+def _pieces(page, sentence):
+    pieces = []
+    remaining = sentence
+    while remaining:
+        cut = min(len(remaining), 440)
+        if cut < len(remaining): cut = remaining.rfind(' ', 1, cut)
+        if cut <= 0: break
+        part = remaining[:cut].strip()
+        if len(part) >= 8: pieces.append({'page': page, 'text': part})
+        remaining = remaining[cut:].lstrip()
+    return pieces
+
+
+def population_facts(result, document):
+    candidates = []
+    for page, sentence in _sentences(document):
+        self_study = re.search(r'\b(?:in (?:this|our) (?:study|experiment)|we (?:used|tested|recruited|studied))\b', sentence, re.I)
+        population = re.search(r'\b(?:batter(?:y|ies)|cells?|patients?|participants?|subjects?|samples?|specimens?|animals?|respondents?|datasets?)\b', sentence, re.I)
+        action = re.search(r'\b(?:used|tested|recruited|studied|under|collected)\b', sentence, re.I)
+        if population and action and (self_study or re.search(r'\b(?:cells?|participants?|subjects?|samples?|specimens?)\b.{0,60}\b(?:under|were|used|recruited)\b', sentence, re.I)):
+            candidates.append((bool(self_study), page, sentence))
+    seen = set()
+    for _, page, sentence in sorted(candidates, key=lambda x: (-x[0], x[1])):
+        if sentence in seen: continue
+        seen.add(sentence)
+        result.findings.append(source_finding(result, 'data', 'Study population/setup — source statement: ' + sentence, _pieces(page, sentence)))
+        if len(seen) == 3: break
+
+
+def reconcile_source_facts(result, document):
+    """Apply the same deterministic rules to every paper, retaining a correction trail."""
+    if result.sha256 and result.sha256 != document.sha256:
+        raise ValueError('Source reconciliation PDF hash mismatch.')
+    if any(item.get('action') == 'source_reconciliation_complete' for item in result.source_reconciliation):
+        return result
+    table_reconciliation(result, read_source_tables(document))
+    population_facts(result, document)
+    timing_facts(result, document)
+    result.source_reconciliation.append({'action': 'source_reconciliation_complete', 'version': 1})
+    return result
+
+
+_TIME_UNITS = {'s': r'(?:s|sec|seconds?)', 'frames': r'frames?', 'min': r'(?:min|minutes?)', 'h': r'(?:h|hr|hours?)'}
+_ALIASES = {'seconds': 's', 'second': 's', 'sec': 's', 'frame': 'frames', 'minutes': 'min', 'minute': 'min', 'hours': 'h', 'hour': 'h', 'hr': 'h'}
+
+
+def timing_facts(result, document):
+    requested = []
+    for finding in result.findings:
+        m = finding.measurement
+        if not m or not m.unit or not re.search(r'lead|warning|early|advance', finding.claim, re.I):
+            continue
+        unit = _ALIASES.get(m.unit.lower(), m.unit.lower())
+        if unit not in _TIME_UNITS:
+            continue
+        for value in NUMBER.findall(m.value):
+            if '/' in m.value or value.endswith('%'):
+                continue
+            pair = (Decimal(value.replace(',', '')), unit)
+            if pair not in requested:
+                requested.append(pair)
+    sentences = list(_sentences(document))
+    used = set()
+    for value, unit in requested[:8]:
+        candidates = []
+        pattern = re.compile(r'(?<![\d.])(' + NUMBER.pattern + r')\s*[-–]?\s*' + _TIME_UNITS[unit] + r'\b', re.I)
+        for page, sentence in sentences:
+            if not re.search(r'lead|warning|before|ahead|advance|earl', sentence, re.I):
+                continue
+            matches = [m for m in pattern.finditer(sentence) if Decimal(m.group(1).replace(',', '').rstrip('%')) == value]
+            if not matches:
+                continue
+            candidates.append((page, sentence))
+        # Keep the shortest complete source statement per page, suppressing duplicate PDF text layers.
+        per_page = {}
+        for page, sentence in candidates:
+            if page not in per_page or len(sentence) < len(per_page[page]):
+                per_page[page] = sentence
+        selected = sorted(per_page.items())[:3]
+        if not selected or tuple(selected) in used:
+            continue
+        used.add(tuple(selected))
+        value_text = format(value.normalize(), 'f')
+        claim = (f'Reported timing {value_text} {unit} — source-specific reference descriptions: '
+                 + ' | '.join(f'PDF {page}: {sentence}' for page, sentence in selected)
+                 + ' Each cited setup/reference is retained separately; no equivalence between different events is inferred.')
+        items = [item for page, sentence in selected for item in _pieces(page, sentence)]
+        result.findings.append(source_finding(result, 'result', claim, items,
+            Measurement(value=value_text, unit=unit,
+                        conditions=['Use only the experimental conditions stated in each cited source description.'],
+                        comparator='Source-specific reference events are stated explicitly in the claim.')))
+        scoped = [(page, sentence) for page, sentence in selected
+                  if re.search(r'experiment|\btest|overcharg|over-discharg|punctur|vent|conditions?', sentence, re.I)]
+        if scoped:
+            result.findings.append(source_finding(result, 'limitation',
+                f'Evidence scope for {value_text} {unit} (not an author-stated limitation): '
+                + ' | '.join(f'PDF {page}: {sentence}' for page, sentence in scoped)
+                + ' The value is retained for the cited experimental condition only; equal performance in other conditions is not inferred.',
+                [item for page, sentence in scoped for item in _pieces(page, sentence)]))

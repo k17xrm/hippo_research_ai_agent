@@ -1,0 +1,36 @@
+{
+  "completed_at": "2026-11-17T22:54:21.856733+09:00",
+  "attempt_count": 15,
+  "source_hashes_unchanged": true,
+  "loaded_models_after": {
+    "models": [
+      {
+        "model": "qwen3:8b",
+        "name": "qwen3:8b",
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "expires_at": "2026-11-17T22:59:21.809767+09:00",
+        "size": 5076072529,
+        "size_vram": 5076072529,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M"
+        },
+        "context_length": 4096
+      }
+    ]
+  },
+  "artifact_sha256": {
+    "protocol.json": "f813444b64f375e3f3db23ddd99d2d783166e045037275377c4208e15bab6054",
+    "environment.json": "c0db2af120e92764fffe550a7660641bc16fa94a8a6b414177635229b751aac9",
+    "runs.jsonl": "ac23679e2fc8f37f58bd02f7a414ee343da36677bff1bad67b4990b1cf4e9a6b",
+    "report.json": "4658a41f674cfd58a9c9260d488faebe1bb196cdae91f6baf696ad5931175c41",
+    "report.md": "1f57ba040c9aef91324d4cec92046a77be7453153d981f13ae198c44af056b23",
+    "report.csv": "dcb13d5f366fec0cba42f947ce63dbadb54c654764fb7fdbca63456a542b1103"
+  }
+}

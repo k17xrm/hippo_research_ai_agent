@@ -1,0 +1,10 @@
+{
+  "source": "semantic_scholar",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.joule.2020.11.018?fields=title%2Cabstract%2CexternalIds",
+  "method": "exact_doi",
+  "doi": "10.1016/j.joule.2020.11.018",
+  "title": "The Application of Data-Driven Methods and Physics-Based Learning for Improving Battery Safety",
+  "text": "Summary Enabling accurate prediction of battery failure will lead to safer battery systems, as well as accelerating cell design and manufacturing processes for increased consistency and reliability. Data-driven prediction methods have shown promise for accurately predicting cell behaviors with low computational cost, but they are expensive to train. Furthermore, given that the risk of battery failure is already very low, gathering enough relevant data to facilitate data-driven predictions is extremely challenging. Here, a perspective for designing experiments to facilitate a relatively low number of tests, handling the data, applying data-driven methods, and improving our understanding of behavior-dictating physics is outlined. This perspective starts with effective strategies for experimentally replicating rare failure scenarios and thus reducing the number of experiments, and proceeds to describe means to acquire high-quality datasets, apply data-driven prediction techniques, and to extract physical insights into the events that lead to failure by incorporating physics into data-driven approaches.",
+  "sha256": "abc786f742cfc5016c9ccdfa59ed3e8a5789873c562638781134c12c34100fce",
+  "fetched_at": "2026-12-02T00:18:54.569567Z"
+}

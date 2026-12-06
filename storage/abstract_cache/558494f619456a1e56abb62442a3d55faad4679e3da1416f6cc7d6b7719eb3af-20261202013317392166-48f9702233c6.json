@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1117/12.3053116",
+  "method": "exact_doi",
+  "doi": "10.1117/12.3053116",
+  "title": "Deep learning-based flight path prediction for optical UAV tracking",
+  "text": "This paper presents a deep learning-based approach for the application of flight path prediction to enhance the robustness of optical UAV detection systems, which combine camera systems and a pan/tilt mount. A Temporal Fusion Transformer algorithm for time series forecasting is trained using a synthetic data set of UAV flight trajectories to enable flight path prediction. The success rate, defined as the percentage of total tracks where the UAV remains within the field of view after a certain prediction horizon, is evaluated using a test dataset consisting of footage captured through a telescope-based optical UAV detection system during multiple field tests. The results are then compared to those obtained using a conventional Kalman filter-based approach. For prediction horizons up to 1s both algorithms achieve a success rate above 0.75. For an increasing prediction horizon up to 10s the trained Temporal Fusion Transformer outperforms the Kalman Filter by a factor of up to 1.3.",
+  "sha256": "48f9702233c6e6a97c20258e8869536777730f50b6995a09b412a4dea8ab22b4",
+  "fetched_at": "2026-12-02T01:33:17.392166Z"
+}

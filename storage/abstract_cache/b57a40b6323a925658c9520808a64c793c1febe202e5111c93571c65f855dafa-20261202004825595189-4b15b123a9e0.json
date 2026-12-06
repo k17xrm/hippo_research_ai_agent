@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/africon66545.2025.11533777",
+  "method": "exact_doi",
+  "doi": "10.1109/africon66545.2025.11533777",
+  "title": "Toward Autonomous Bird Hazard Control System: Artificial Intelligence-Driven Multi-Drones for Swarm Bird Detection and Tracking in Aerodromes and their Vicinity",
+  "text": "Bird strikes remain a persistent and critical safety threat to civil aviation, particularly in and around aerodromes. Conventional bird strike control systems rely heavily on human observers, radar systems, and various autonomous bird dispersal and removal systems which suffer from limited responsiveness, species-level accuracy, mobility and operating coverage. This paper proposes an innovative integrated system, based on artificial intelligence, capable of detecting birds using both ground-based and aerial sensors (deployed on drones). This system is designed to enable proactive prevention by triggering appropriate bird deterrent measures on the ground and in flight at the right time, and by predicting bird movements and behavior within the airport airspace and its surrounding area. This contribution lays the foundation for the future deployment of intelligent and autonomous aerial sentinels, capable of supporting bird hazard mitigation strategies in a scalable and sustainable manner by coordinating with Air Traffic Control tower.",
+  "sha256": "4b15b123a9e02c9733c1c08e6d8365ed18be43784a1a4d04ae3eeb1aab1ee120",
+  "fetched_at": "2026-12-02T00:48:25.595189Z"
+}

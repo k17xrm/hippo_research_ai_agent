@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063658009476655",
+  "method": "exact_doi",
+  "doi": "10.1080/00063658009476655",
+  "title": "The significance of the Lesser Black-backed Gull to models of bird migration",
+  "text": "An analysis of 1962–1975 recoveries of Lesser Black-backed Gulls ringed as chicks on Walney Island (Cumbria) discloses the changes in migration patterns that have occurred. The results are considered to support only the exploratory migration model of bird migration.",
+  "sha256": "7ef0d062d2d6d0da306b86673b257cf3f950b53fa7367b7b040f91485d3eef20",
+  "fetched_at": "2026-12-02T01:31:24.839806Z"
+}

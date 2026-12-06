@@ -1,0 +1,165 @@
+{
+  "evaluated_at": "2026-11-18T09:33:37.684763+09:00",
+  "kind": "retrospective_single_session_audit",
+  "source_observation_file": "observations.json",
+  "full_original_session_available": false,
+  "research_goal": "배터리 열폭주를 조기 예측할 수 있는 모델 설계를 위한 관련 논문들을 조사하고, 이를 기반으로 모델 설계 전략을 정리합니다.",
+  "judgment_author": "assistant; not independent human gold labels",
+  "metrics": {
+    "retrieved_papers": 3,
+    "tasks_with_candidates": 1,
+    "total_tasks": 5,
+    "candidate_task_coverage": 0.2,
+    "normal_api_responses": 11,
+    "logical_api_requests": 20,
+    "api_normal_response_rate": 0.55,
+    "nonempty_api_responses": 1,
+    "nonempty_response_rate": 0.05,
+    "application_labels": {
+      "direct": 1,
+      "background": 1,
+      "unassessed": 1,
+      "excluded": 0
+    },
+    "application_assessed_fraction": 0.6666666666666666,
+    "confirmed_complete_goal_matches": 0,
+    "confirmed_complete_goal_matches_meaning": "None established from inspected evidence; not a validated precision or absence claim",
+    "recall": null,
+    "ndcg": null,
+    "independent_label_accuracy": null,
+    "end_to_end_seconds": null,
+    "per_request_seconds": null,
+    "model_load_seconds": null,
+    "generation_seconds": null,
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  "api_availability": {
+    "semantic_scholar": {
+      "requests": 10,
+      "normal_responses": 1,
+      "empty_responses": 0,
+      "failures": 9,
+      "error_counts": {
+        "rate_limited": 9
+      },
+      "normal_response_rate": 0.1
+    },
+    "arxiv": {
+      "requests": 10,
+      "normal_responses": 10,
+      "empty_responses": 10,
+      "failures": 0,
+      "error_counts": {},
+      "normal_response_rate": 1.0
+    }
+  },
+  "task_candidate_counts": {
+    "task1": 0,
+    "task2": 0,
+    "task3": 0,
+    "task4": 3,
+    "task5": 0
+  },
+  "retrieval_source_paper_counts": {
+    "semantic_scholar": 3,
+    "arxiv": 0
+  },
+  "publication_venue_counts": {
+    "Thermo": 1,
+    "ECS Meeting Abstracts": 2
+  },
+  "arxiv_query_required_token_range": [
+    9,
+    14
+  ],
+  "diagnoses": [
+    {
+      "finding": "Semantic Scholar rate limits",
+      "evidence": "9 of 10 logical calls returned 429, as displayed by application",
+      "confidence": "observed"
+    },
+    {
+      "finding": "All arXiv calls empty",
+      "evidence": "10 normal responses, all empty, as displayed by application",
+      "confidence": "observed"
+    },
+    {
+      "finding": "Overly restrictive arXiv search expression",
+      "evidence": "Adapter ANDs all 9-14 tokens in each displayed query; no fallback relaxation",
+      "confidence": "implementation confirmed; cause of empty results inferred, not experimentally isolated"
+    },
+    {
+      "finding": "Insufficient goal coverage",
+      "evidence": "Only task4 retrieved candidates; inspected articles are evaluation/mechanistic references, not verified complete early-warning fusion designs",
+      "confidence": "limited to observed session and inspected text"
+    }
+  ],
+  "paper_reviews": [
+    {
+      "rank": 1,
+      "source_id": "82a97671a250856312e4e686bf7bd6818f32c558",
+      "doi": "10.3390/thermo5030023",
+      "venue": "Thermo",
+      "document_kind": "journal article",
+      "application_label": "direct",
+      "assistant_overall_goal_assessment": "partial_reference",
+      "assistant_task4_assessment": "useful_evaluation_reference",
+      "reason": "Tabular battery failure-cause classification, class imbalance, model comparison and evaluation are relevant references. The inspected methods do not establish thermal-image/sensor fusion or prediction before an event at a defined warning horizon. A task4 reference is not proof of satisfying the complete design request.",
+      "reading_depth": "Publisher abstract and selected full-text methods/results/conclusion sections; not a full scientific validity review",
+      "primary_sources": [
+        "https://www.mdpi.com/2673-7264/5/3/23"
+      ],
+      "scientific_accuracy_verified": false
+    },
+    {
+      "rank": 2,
+      "source_id": "f020d03ab1439436da2bbe06754cd16b6ad0c609",
+      "doi": "10.1149/ma2025-01271514mtgabs",
+      "venue": "ECS Meeting Abstracts",
+      "document_kind": "meeting abstract; distinguish from a detailed full research article despite Crossref type journal-article",
+      "application_label": "background",
+      "assistant_overall_goal_assessment": "background_reference",
+      "assistant_task4_assessment": "insufficient_direct_evaluation_evidence",
+      "reason": "Publisher-deposited abstract combines a thermal physics model, HPPC-derived equivalent circuit and reduced-order digital twin. It mentions protective actions for runaway prevention, but does not establish the requested image/sensor fusion predictor or matching early-warning evaluation.",
+      "reading_depth": "Publisher-deposited abstract via Crossref; author institution publication listing",
+      "primary_sources": [
+        "https://api.crossref.org/works/10.1149/MA2025-01271514mtgabs",
+        "https://www.vut.cz/en/people/marek-sedlarik-203338/publikacni-vysledky"
+      ],
+      "scientific_accuracy_verified": false
+    },
+    {
+      "rank": 3,
+      "source_id": "4cf0508275e4ee914cb6c54e789f238650508112",
+      "doi": "10.1149/ma2025-023480mtgabs",
+      "venue": "ECS Meeting Abstracts",
+      "document_kind": "meeting abstract; distinguish from a detailed full research article despite Crossref type journal-article",
+      "application_label": "unassessed",
+      "assistant_overall_goal_assessment": "background_reference",
+      "assistant_task4_assessment": "insufficient_direct_evaluation_evidence",
+      "reason": "Publisher-deposited abstract concerns a reduced-order single-particle model, lithium plating, SEI growth and capacity degradation under charging. This is mechanistic background; matching thermal-image/sensor fusion and event early-warning evaluation were not established in the inspected abstract. This external review does not replace the application's original unassessed record.",
+      "reading_depth": "Publisher-deposited abstract via Crossref",
+      "primary_sources": [
+        "https://api.crossref.org/works/10.1149/MA2025-023480mtgabs"
+      ],
+      "scientific_accuracy_verified": false
+    }
+  ],
+  "production_code_changed": false,
+  "original_search_rerun": false,
+  "limitations": [
+    "full original input",
+    "all Planner task titles/objectives",
+    "original HTTP responses",
+    "model review requests/responses",
+    "per-request timing",
+    "end-to-end duration",
+    "model load/generation durations",
+    "token counts",
+    "one topic, one run",
+    "retrospective criteria",
+    "no independent gold set",
+    "full scientific validity not verified"
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "display_rank": 6,
+    "doi": "10.20944/preprints201705.0116.v1",
+    "title": "Big-Data-Based Thermal Runaway Prognosis of Battery Systems for Electric Vehicles",
+    "reading_depth": "Exact preprint publisher abstract, Crossref deposited abstract, and peer-reviewed version abstract",
+    "application_claim": "All five tasks direct; explanations assert thermal images, sensor/image fusion and image preprocessing",
+    "verification": "Unsupported modality claims in task1/task3/task5 explanations. Inspected abstracts describe temperature/voltage monitoring, entropy and Z-score prognosis; they do not establish thermal image processing or image/sensor fusion. The paper remains useful for sensor-based prognosis; do not discard it wholesale.",
+    "classification_scope": "Evidence support for the explanation, not an exhaustive full-paper absence claim or a binary paper-level gold label",
+    "primary_sources": ["https://www.preprints.org/manuscript/201705.0116/v1", "https://www.mdpi.com/1996-1073/10/7/919", "https://api.crossref.org/works/10.20944/preprints201705.0116.v1"],
+    "exact_original_model_request_available": false
+  },
+  {
+    "display_rank": 8,
+    "doi": "10.1038/s41597-026-07857-1",
+    "title": "Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules",
+    "reading_depth": "Publisher/NLM-hosted abstract and selected dataset description; Crossref metadata",
+    "application_claim": "Unassessed for all tasks because abstract unavailable",
+    "verification": "Crossref currently has no abstract, matching the application's explanation. The publisher provides an abstract describing synchronized temperature, pressure and force data. This is a useful sensor-data reference requiring evidence enrichment, not proof of matching thermal-image fusion. The conservative unassessed label is appropriate given the application's missing evidence.",
+    "primary_sources": ["https://www.nature.com/articles/s41597-026-07857-1", "https://pubmed.ncbi.nlm.nih.gov/42457760/", "https://api.crossref.org/works/10.1038/s41597-026-07857-1"]
+  },
+  {
+    "display_rank": 9,
+    "doi": "10.3390/math14091539",
+    "title": "Cost-Aware Multi-Modal Multi-Fidelity Gaussian Process Fusion for Lithium-Ion Battery Pack Crash Damage Prediction",
+    "reading_depth": "Publisher abstract and introduction",
+    "application_claim": "Unassessed because relevance decision/evidence ID was invalid",
+    "verification": "The output task is collision damage prediction using a multi-fidelity Gaussian-process framework, which differs from the requested thermal image/sensor early-runaway predictor. A fusion keyword match is not enough for direct relevance. The application's unassessed fallback avoids treating the failed decision as confirmed relevant.",
+    "primary_sources": ["https://www.mdpi.com/2227-7390/14/9/1539"]
+  },
+  {
+    "display_rank": null,
+    "doi": "10.3390/en16135172",
+    "title": "Experimental Investigation of the Thermal Runaway Propagation Characteristics and Thermal Failure Prediction Parameters of Six-Cell Lithium-Ion Battery Modules",
+    "reading_depth": "Publisher abstract and experimental setup; Crossref abstract",
+    "application_claim": "Only the tail of this entry with its DOI was visible before rank6; no complete automatic explanation collected",
+    "verification": "A useful example found by the search: experimental monitoring includes an infrared camera and multiple sensor quantities, with warning-signal comparisons. This is evidence of useful retrieval, not a validated trained image/sensor fusion architecture. No label-accuracy judgment is made because the complete app entry was not observed.",
+    "primary_sources": ["https://www.mdpi.com/1996-1073/16/13/5172"]
+  }
+]

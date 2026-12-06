@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063658409476810",
+  "method": "exact_doi",
+  "doi": "10.1080/00063658409476810",
+  "title": "The endogenous control of bird migration: a survey of experimental evidence",
+  "text": "The large volume of experimental work* by the author, and his associates at the Max- Planck-Institut, is not as well known in Britain as it ought to be, much of it having been published in the German language. This short review stems from a paper read by Professor Bert hold at the Trust's Ringing and Migration Conference held at Swan wick (Derbyshire) in January 1983.",
+  "sha256": "2071c03d9e1676ab3adaa52385c18ca6272f484324b5a08aa3a0603cf828e383",
+  "fetched_at": "2026-12-02T01:31:17.167542Z"
+}

@@ -1,0 +1,82 @@
+{
+  "task_id": "task1",
+  "query": "Vision Transformer medical image classification recent research trends",
+  "queries": [
+    "Vision Transformer medical image classification recent research trends",
+    "Application of Vision Transformer in medical image classification studies"
+  ],
+  "papers": [],
+  "source_failures": {
+    "semantic_scholar: Vision Transformer medical image classification recent research trends": "semantic_scholar HTTP 429",
+    "semantic_scholar: Application of Vision Transformer in medical image classification studies": "semantic_scholar HTTP 429",
+    "arxiv: Vision Transformer medical image classification recent research trends": "arxiv network request failed: TimeoutError",
+    "arxiv: Application of Vision Transformer in medical image classification studies": "arxiv network request failed: TimeoutError"
+  },
+  "attempts": [
+    {
+      "source": "semantic_scholar",
+      "query": "Vision Transformer medical image classification recent research trends",
+      "result_count": 0,
+      "error": "semantic_scholar HTTP 429",
+      "elapsed_ms": 2450.047083082609,
+      "completed_at": "2026-11-17T16:27:49.765430Z"
+    },
+    {
+      "source": "semantic_scholar",
+      "query": "Application of Vision Transformer in medical image classification studies",
+      "result_count": 0,
+      "error": "semantic_scholar HTTP 429",
+      "elapsed_ms": 4449.413708061911,
+      "completed_at": "2026-11-17T16:27:54.214880Z"
+    },
+    {
+      "source": "arxiv",
+      "query": "Vision Transformer medical image classification recent research trends",
+      "result_count": 0,
+      "error": "arxiv network request failed: TimeoutError",
+      "elapsed_ms": 42118.68399998639,
+      "completed_at": "2026-11-17T16:28:29.434130Z"
+    },
+    {
+      "source": "arxiv",
+      "query": "Application of Vision Transformer in medical image classification studies",
+      "result_count": 0,
+      "error": "arxiv network request failed: TimeoutError",
+      "elapsed_ms": 71885.01562492456,
+      "completed_at": "2026-11-17T16:29:41.319142Z"
+    }
+  ],
+  "status": "failed",
+  "filters": {
+    "start_date": "2021-11-18",
+    "end_date": "2026-11-18"
+  },
+  "availability": [
+    {
+      "source": "semantic_scholar",
+      "requests": 2,
+      "successes": 0,
+      "failures": 2,
+      "empty_responses": 0,
+      "elapsed_ms": 6899.46079114452,
+      "error_counts": {
+        "rate_limited": 2
+      },
+      "success_rate": 0.0
+    },
+    {
+      "source": "arxiv",
+      "requests": 2,
+      "successes": 0,
+      "failures": 2,
+      "empty_responses": 0,
+      "elapsed_ms": 114003.69962491095,
+      "error_counts": {
+        "timeout": 2
+      },
+      "success_rate": 0.0
+    }
+  ],
+  "relevance_calls": [],
+  "relevance_errors": []
+}

@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063657609476501",
+  "method": "exact_doi",
+  "doi": "10.1080/00063657609476501",
+  "title": "Ring Ousel Migration",
+  "text": "Analysis of the bird observatories' migration data, and of recoveries of ringed birds, reveal an April influx of summer resident Ring Ousels on our east and west coasts, followed by falls of Continental migrants (which appear to follow a more easterly route) at Fair Isle in May.",
+  "sha256": "327566cf39f2430e42550259c5ad9d539d8b8d562733195f23f08661d538d0da",
+  "fetched_at": "2026-12-02T01:43:54.254900Z"
+}

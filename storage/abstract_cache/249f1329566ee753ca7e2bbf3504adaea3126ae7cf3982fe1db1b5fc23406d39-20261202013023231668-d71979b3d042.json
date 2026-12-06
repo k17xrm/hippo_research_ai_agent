@@ -1,0 +1,10 @@
+{
+  "source": "semantic_scholar",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.ins.2021.06.042?fields=title%2Cabstract%2CexternalIds",
+  "method": "exact_doi",
+  "doi": "10.1016/j.ins.2021.06.042",
+  "title": "SSPNet: Learning spatiotemporal saliency prediction networks for visual tracking",
+  "text": "We present SSPNet, a novel method for learning the spatiotemporal saliency of a target for visual tracking. State-of-the-art trackers typically track targets by predicting the target state, ie coordinates of a bounding box encompassing the target, from the target candidates sampled around a previous target state. However, they have two limitations: 1) vulnerability to tracking distractors present in a frame and 2) the strong bias of the target state estimation to the initial frame. The proposed method addresses this problem by predicting the spatiotemporal features of the target so-called current and future target saliencies. Given a frame, the current target saliency represents the spatial aspect of the target, whereas the future target saliency depicts how the target will appear in the next frame based on the temporal features. This technique improves tracking accuracy in two ways: we can exploit the similarity between the current and the future target saliencies to detect the distractors. Further, SSPNet provides better prior knowledge about the current target state compared to using only the previous frame, which mitigates the bias to the initial frame and occlusion problem. We show that SSPNet outperforms the state-of-the-art trackers, particularly in challenging sequences.",
+  "sha256": "d71979b3d042c5b406d9120d91a2650febe1c051fba1d0c29ba3b04ecd5e97be",
+  "fetched_at": "2026-12-02T01:30:23.231668Z"
+}

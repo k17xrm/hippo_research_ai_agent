@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063657.2013.778226",
+  "method": "exact_doi",
+  "doi": "10.1080/00063657.2013.778226",
+  "title": "Satellite tracking of Bulwer's Petrels Bulweria bulwerii in the Canary Islands",
+  "text": "Capsule The breeding foraging and post-breeding dispersal movements of five satellite-tagged Bulwer's Petrels from the Canary Islands were recorded. Foraging trips lasted 5.6 days in average (n = 3), while the mean distance covered was 1261 km, and foraging areas were located over the continental slope and the adjacent pelagic waters, around 1200–2000 m depth and up to 350 km from the colony. After the chick-rearing period, birds dispersed southwestwards to the tropical waters of the central Atlantic.",
+  "sha256": "d0e5fa8e293b5f289f3e212658f67c261cc47b1a527cc4dfa482d29dc4535869",
+  "fetched_at": "2026-12-02T00:49:18.246876Z"
+}

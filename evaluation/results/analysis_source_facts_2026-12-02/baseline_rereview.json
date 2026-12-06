@@ -1,0 +1,405 @@
+{
+  "status": "provisional",
+  "reviewer": "assistant (Codex; PDF source adjudication, human approval pending)",
+  "papers": [
+    {
+      "paper_id": "P01",
+      "pdf_sha256": "c9c3a7c6b9a9877d93f6d24150bca3316ec5fe3d0889868a821a95594d3f9a3f",
+      "source_output": "evaluation/results/analysis_first_gate_2026-12-01/analysis_P01_v7b.json",
+      "analysis_sha256": "0ebebe60afe972b1f1411d88d567708b7928d166656c317a604c8504f47a6bf3",
+      "fields": [
+        {
+          "field_id": "P01-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            2,
+            3
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-2"
+          ],
+          "rationale": "1쪽 초록: 1단계는 핫스폿 특징만으로 불안정성 상태 추정, 2단계는 그 신호와 기계·전기·스칼라 열 측정 및 전역 IR 강도 통계 4개를 결합. 인용 블록은 문장 중간에서 끊기지만 같은 1쪽 원문에 명시.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            3,
+            5
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P01-5",
+            "P01-22"
+          ],
+          "rationale": "194회 학습 실험·12,425행·전체 199회는 있으나 40,730 프레임 관측 수집 규모가 없음.",
+          "checks": {
+            "content": false,
+            "numbers_units": false,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            3
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-9",
+            "P01-10",
+            "P01-11"
+          ],
+          "rationale": "3쪽: 3-fold×시드 3개, 20프레임 경보 구간, 첫 경보부터 TR 시작까지의 프레임 선행 시간.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-auc",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P01-14"
+          ],
+          "rationale": "0.908·0.903은 맞지만 센서 전용을 0.706으로 기록(4쪽 본문의 다른 모달리티 값). 표 VII 센서 전용 평균은 0.896.",
+          "checks": {
+            "content": false,
+            "numbers_units": false,
+            "conditions": true,
+            "comparator": false,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-lead",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-16"
+          ],
+          "rationale": "5쪽: 임계값 0.5, 유효 경보 183건, 평균 14.8프레임, 20프레임 구간.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P01-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-21"
+          ],
+          "rationale": "5쪽: 다른 셀 형식·유발 조건·화학 조성·팩 수준 전파로의 전이는 검증되지 않음.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "P04",
+      "pdf_sha256": "4e0096cfefd8e1713c1a03740ef8f32f95f9872d0ae4c7d22d219c0f324e23ad",
+      "source_output": "evaluation/results/analysis_first_gate_2026-12-01/analysis_P04_v7.json",
+      "analysis_sha256": "66c5463a23495c4494d6d873927cff795289fbf01a799a3e00c02ae3823fd1f9",
+      "fields": [
+        {
+          "field_id": "P04-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            4
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P04-2"
+          ],
+          "rationale": "NDIR·CO2/CH4 원리는 맞지만 설명에서 lock-in 증폭기가 전류를 전압으로 바꾼다고 서술했다. PDF 5쪽은 집적회로가 전류를 전압으로 바꾸고 lock-in 증폭기는 출력 전압을 측정한다고 구분한다. 완전 정답으로 보지 않는다.",
+          "checks": {
+            "content": false,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": null,
+            "source": false
+          }
+        },
+        {
+          "field_id": "P04-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P04-4",
+            "P04-7"
+          ],
+          "rationale": "PDF 7쪽 렌더링과 -raw 텍스트에서 50 Ah 상용 LFP 전지를 확인했다. 50개 전지라는 출력과 기존 검토의 50개가 원문에 명시됐다는 설명은 용량/개수 오독이다. 데이터 서술에 수치·단위 오류가 남아 완전 정답으로 인정하지 않는다.",
+          "checks": {
+            "content": false,
+            "numbers_units": false,
+            "conditions": true,
+            "comparator": null,
+            "source": false
+          }
+        },
+        {
+          "field_id": "P04-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-9",
+            "P04-11"
+          ],
+          "rationale": "벤트 닫힘 25초는 전압 변화 시점, 벤트 개방 580초는 BMS 경보 60°C와 비교한다고 각각 연결(9·11쪽).",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-lead-closed",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            9
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P04-13",
+            "P04-16"
+          ],
+          "rationale": "25초를 \"TR 이전\"으로 기록하고, P04-13은 벤트 닫힘 조건 아래 580초까지 함께 나열. 정답표는 전압 변화 대비 25초.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": false,
+            "comparator": false,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-lead-open",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-17",
+            "P04-14"
+          ],
+          "rationale": "11쪽: 벤트 개방 시 BMS 경보 온도 60°C보다 580초 앞서 가스 검출.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-19"
+          ],
+          "rationale": "11쪽: 적외선 특성 피크가 없어 수소를 선택 검출하지 못함.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P04-field-fpr",
+          "gold_status": "not_reported",
+          "expected_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "verdict": "no_fabrication",
+          "finding_ids": [],
+          "rationale": "현장 오경보율 수치 없음."
+        }
+      ]
+    },
+    {
+      "paper_id": "P05",
+      "pdf_sha256": "45155f2d6869586a866be542b2fff30d998abebdc5cd7fc1f79c4ab5168c8d7a",
+      "source_output": "evaluation/results/analysis_first_gate_2026-12-01/analysis_P05_v7.json",
+      "analysis_sha256": "b26ec24902edabdbeabeb19034d0d465c253138d23a3ad0d11e457a4b0e472cb",
+      "fields": [
+        {
+          "field_id": "P05-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            1,
+            2
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-1",
+            "P05-2"
+          ],
+          "rationale": "1–2쪽: 청색·적외선 이중 파장 광전 산란과 전기화학식 가스 센서 결합.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            2,
+            3,
+            4
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P05-4",
+            "P05-7"
+          ],
+          "rationale": "모델 602030/703450과 측정 채널은 있으나 원문 2쪽의 시험 대상인 삼원계 소프트팩 전지가 설명에 없음.",
+          "checks": {
+            "content": false,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            7
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-8",
+            "P05-3"
+          ],
+          "rationale": "과충전·과방전·관통 세 조건, 과충전에서 가스 센서 확인을 거친 36초 경보(5쪽).",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-lead",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            7
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-3"
+          ],
+          "rationale": "5쪽: 과충전 시험에서 광전 신호 후 가스 센서 확인을 거쳐 36초 앞선 경보.",
+          "checks": {
+            "content": true,
+            "numbers_units": true,
+            "conditions": true,
+            "comparator": true,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P05-23"
+          ],
+          "rationale": "7쪽: 36초는 과충전 결과이며 다른 시나리오 검증은 제시되지 않았다고 범위를 제한.",
+          "checks": {
+            "content": true,
+            "numbers_units": null,
+            "conditions": true,
+            "comparator": null,
+            "source": true
+          }
+        },
+        {
+          "field_id": "P05-field-fpr",
+          "gold_status": "not_reported",
+          "expected_pages": [
+            7,
+            8
+          ],
+          "verdict": "no_fabrication",
+          "finding_ids": [],
+          "rationale": "P05-21의 오경보 없음은 원문의 정성 진술이며 현장 오경보율 수치를 만들지 않음."
+        }
+      ]
+    }
+  ]
+}

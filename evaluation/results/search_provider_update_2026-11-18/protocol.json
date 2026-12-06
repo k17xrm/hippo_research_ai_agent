@@ -1,0 +1,13 @@
+{
+  "scope": "Search query strategy, empty-result fallback, source cooldown, extra paper-search providers and associated history/UI/tests only",
+  "preserve": [
+    "Planner",
+    "LLM configuration",
+    "existing evaluation/output artifacts"
+  ],
+  "checks": [
+    "offline regression tests with fake HTTP and clocks",
+    "bounded public-query smoke if offline checks pass"
+  ],
+  "quality_claim": "No retrieval relevance improvement claim from unit tests or smoke alone"
+}

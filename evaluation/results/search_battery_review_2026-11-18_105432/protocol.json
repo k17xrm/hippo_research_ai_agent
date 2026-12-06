@@ -1,0 +1,16 @@
+{
+  "target": "Existing completed Search run at 10:54:32; no full retrieval rerun",
+  "definitions": {
+    "abstract_rate": "papers with nonempty abstract / unique candidates",
+    "paper_assessment_rate": "papers whose aggregated display relevance label is not unassessed / unique candidates; this is not completion of every task-paper judgment",
+    "direct_share": "papers with direct as best automatic label / unique candidates; NOT precision",
+    "api_availability": "successful HTTP/provider responses / actual requests; zero results count as success; cooldown skips excluded"
+  },
+  "evidence": [
+    "TUI aggregate observations",
+    "six abstract cache records timestamped during the run",
+    "one local diagnostic replay of two cached public abstracts"
+  ],
+  "gold_labels_available": false,
+  "runtime_code_changed_during_this_evaluation": false
+}

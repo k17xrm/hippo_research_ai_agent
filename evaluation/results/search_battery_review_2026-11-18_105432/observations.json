@@ -1,0 +1,70 @@
+{
+  "origin": "Existing VS Code TUI read via Computer Use; manually transcribed aggregate counts, not an exported session",
+  "completed_at_displayed": "2026-11-18T10:54:32+09:00",
+  "paper_count": 31,
+  "application_labels": {
+    "direct": 0,
+    "background": 2,
+    "unassessed": 29,
+    "excluded": 0
+  },
+  "abstract_count": 21,
+  "source_warning_count": 18,
+  "source_availability": {
+    "semantic_scholar": {
+      "requests": 3,
+      "successes": 0,
+      "failures": 3,
+      "empty_responses": 0,
+      "skipped": 7,
+      "error_counts": {
+        "rate_limited": 3
+      }
+    },
+    "arxiv": {
+      "requests": 14,
+      "successes": 13,
+      "failures": 1,
+      "empty_responses": 13,
+      "skipped": 0,
+      "error_counts": {
+        "network_error": 1
+      }
+    },
+    "openalex": {
+      "requests": 6,
+      "successes": 3,
+      "failures": 3,
+      "empty_responses": 0,
+      "skipped": 4,
+      "error_counts": {
+        "rate_limited": 3
+      }
+    },
+    "crossref": {
+      "requests": 10,
+      "successes": 10,
+      "failures": 0,
+      "empty_responses": 0,
+      "skipped": 0,
+      "error_counts": {}
+    }
+  },
+  "task_candidate_counts": {
+    "task1": 12,
+    "task2": 9,
+    "task3": 16,
+    "task4": 7,
+    "task5": 8
+  },
+  "task_counts_overlap": true,
+  "all_five_tasks_have_candidates": true,
+  "session_export_available": false,
+  "original_llm_call_records_available": false,
+  "original_end_to_end_latency_ms": null,
+  "original_model_timing_tokens": null,
+  "limits": [
+    "Paper-level summary uses the best label across tasks; it does not mean all task-paper reviews are complete.",
+    "Full 31-paper list, original model responses and query plan were not exported; precision/recall and task-level relevance completion cannot be computed."
+  ]
+}

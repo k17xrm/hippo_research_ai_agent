@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "host": "http://127.0.0.1:11434",
+  "coverage_threshold": 0.9,
+  "executability_threshold": 0.9,
+  "case_ids": [
+    "medium-01",
+    "simple-01",
+    "simple-02",
+    "medium-05",
+    "simple-03",
+    "medium-02",
+    "medium-08",
+    "complex-01"
+  ],
+  "repeats": 1,
+  "reviewer": "assistant-provisional",
+  "sha256": {
+    "prompts/planner.md": "d020d9a43107d2c9e4edf09965e5979f7de4bfb111992bdddf2622585fded440",
+    "prompts/search.md": "62463f8eece3c35637f976b0a0b36811853a6cbcb8f5d6f464be3d92d664b8ac",
+    "agents/planner.py": "439e57be20663b7917b0c50944f8457c92164ba4f76731c71039142a275eb79f",
+    "llm/search.py": "a3e1278547690ae6d54b189e32828b1c60b8035cd203c481903229c86f4816ed",
+    "llm/search_query_validation.py": "2256ec55a89f042f8846ad61ae99d41d489ab1973c4c7b493f76f9e1bd1f1d1d",
+    "schemas/search.py": "5d361812678c69989be9e9bc405eea996399c1942e03910aaca04e3701370416",
+    "evaluation/data/planner_gold_v1.json": "d75f63b3bd6631b03a60638bcecacc4ec379e1e63bdd77edda91ed47ec73775a",
+    "evaluation/planner_handoff.py": "e70ccfef31ac5e6453193929436a70c4e93517cd4ea24e29e0465f7b31ca5d4d",
+    "tests/test_planner_handoff.py": "4ce7e00afb0529451848c5d8708b90ae02ed59cce91b899a5009fe4a60329409"
+  }
+}

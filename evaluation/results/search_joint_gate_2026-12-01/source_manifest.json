@@ -1,0 +1,18 @@
+{
+  "python": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "files": {
+    "llm/search_ranking.py": "cc617bd7ae813beb3e7fe6d259eed9b807584a7dea887fc2554ff028b09d607a",
+    "prompts/search_ranking.md": "f8d4479254c6b48445fd17471471d1f289f21a2e095d2ede682256df99dd6a39",
+    "agents/search.py": "f991e22a049345530fa2dda134731f31768b868c7af52faaa6d5c56af2e1dbce",
+    "core/orchestrator.py": "5de29329afed5b1f27867dff9140422a70c0c629abd706718edccf7b7af274cf",
+    "schemas/paper.py": "7b3b6a111155ba034ec26e1c5820278aea287b40f8da8b4a33ca26b50e9b268d",
+    "config/settings.py": "480ddece7118964ad12633547630ab8dd8440f3d37e7e0bf9079e73fd7f88c6b",
+    "tests/test_search_ranking.py": "f97a7db05a472418618ee6df852bf5a6069920d74cbc600ce70685aa527bc892"
+  },
+  "data": {
+    "inputs/search_corpus.jsonl": "b484f67b254bfa6b17a11168d06a18ca422d3017d2ad5104870351a4cfb19582",
+    "inputs/search_plan.json": "515375a5c858abd5fa96bf9ff78495d3f87bd0707885ae3dd14d6015fd87041b",
+    "search_gold.json": "3a08df6ab86984b08481df9c5fff0412d68863110e7925e530ac5189adcb86bf"
+  },
+  "note": "Dirty working tree; file hashes record this development implementation. Requests store the actual model/options."
+}

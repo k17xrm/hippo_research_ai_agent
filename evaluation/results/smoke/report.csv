@@ -1,0 +1,2 @@
+run_id,case_id,repeat_index,success,latency_ms,task_count,output_valid,domain_recall_status,confirmed_domain_recall
+b6517916-0842-4df0-983e-e28327be75e4,simple-01,1,False,120178.35646099411,,False,not_evaluable,

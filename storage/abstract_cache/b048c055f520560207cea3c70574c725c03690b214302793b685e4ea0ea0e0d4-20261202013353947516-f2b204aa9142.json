@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013516200004619",
+  "method": "exact_doi",
+  "doi": "10.5220/0013516200004619",
+  "title": "Comparative Analysis of ARIMA and Deep Learning Models for Time Series Prediction",
+  "text": "Time series analysis is crucial for forecasting future trends across various complex real-world domains, including finance, healthcare, and energy management. This study evaluates the performance of traditional and deep learning approaches for time series prediction, comparing the autoregressive Integrated Moving Average (ARIMA) model with Recurrent Neural Network (RNN) and Long Short-Term Memory (LSTM) architectures. ARIMA, which is designed for linear and stationary data, was tested on the Corona Virus Disease (COVID)-19 dataset to predict infection rates. While ARIMA achieved reasonable success, its limitations became apparent in handling non-linear data. Conversely, RNN and LSTM models excelled in capturing complex non-linear patterns and temporal dependencies, demonstrating superior performance in forecasting a large-cap stock dataset. The experimental results revealed that LSTM significantly outperformed ARIMA in prediction accuracy. This underscores the growing need to integrate statistical models like ARIMA with deep learning techniques to enhance time series forecasting. The findings are particularly relevant for forecasting applications across industries, suggesting that hybrid models, which balance interpretability with predictive performance, may offer the most effective solutions.",
+  "sha256": "f2b204aa9142a33737a8d32472e1fafca2b5202ff173b4609f076ae290ce135d",
+  "fetched_at": "2026-12-02T01:33:53.947516Z"
+}

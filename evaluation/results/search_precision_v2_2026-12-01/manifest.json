@@ -1,0 +1,23 @@
+{
+  "model": "qwen3:8b",
+  "runtime_default_candidate_limit": 30,
+  "quality_metric_type": "fixed-model-response replay on expanded development corpus",
+  "final_before": "score_deployed_before.json",
+  "final_after": "score_deployed_after.json",
+  "thresholds": {
+    "precision_at_10": 0.7,
+    "recall_at_10": 0.8
+  },
+  "files": {
+    "agents/search.py": "32fc0e19380bf3f654f14cdded9de3dfcf5dce4ed2ee22074e3af35812280144",
+    "config/settings.py": "480ddece7118964ad12633547630ab8dd8440f3d37e7e0bf9079e73fd7f88c6b",
+    "llm/relevance_grounding.py": "d924b6a21c2483c5c1573574813327530800afbd78272c4dac00705a68e6c63d",
+    "evaluation/battery_search.py": "b5d119b56baa094871814a6e47c1ec68b2f62e7e943ea1eb82e3342716b5aba8",
+    "tests/test_relevance_grounding.py": "05f1eac5e3763488f76f931de5778418c7870809c2bfad372fa6b4c775ba01ea"
+  },
+  "dataset": {
+    "inputs/search_corpus.jsonl": "b484f67b254bfa6b17a11168d06a18ca422d3017d2ad5104870351a4cfb19582",
+    "inputs/search_plan.json": "515375a5c858abd5fa96bf9ff78495d3f87bd0707885ae3dd14d6015fd87041b",
+    "search_gold.json": "3a08df6ab86984b08481df9c5fff0412d68863110e7925e530ac5189adcb86bf"
+  }
+}

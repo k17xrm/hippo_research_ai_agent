@@ -1,0 +1,21 @@
+{
+  "case_id": "medium-01",
+  "review_status": "assistant_provisional",
+  "reference_review": "../battery_planner_search_pilot_2026-11-25/planner_review.json",
+  "coverage": {"before": "2/4", "first_revision": "3/4", "final": "4/4"},
+  "executability": {"before": "3/5", "final": "5/5"},
+  "final_axes": [
+    {"axis_id": "thermal_imaging", "task_id": "T1", "evidence": "열집중·열확산 등 열화상에서 식별할 전조와 문헌 기준을 명시."},
+    {"axis_id": "sensor_timeseries", "task_id": "T2", "evidence": "온도·전압·전류·저항, 센서 정확도와 시간 해상도를 비교."},
+    {"axis_id": "multimodal_fusion", "task_id": "T3", "evidence": "이미지 기반 열 신호와 센서 기반 전기 신호의 결합 및 상호작용을 조사."},
+    {"axis_id": "early_prediction", "task_id": "T4", "evidence": "선행 시간, 열폭주 시작, 경고 트리거, 예측 구간과 시간 단위를 명시."}
+  ],
+  "final_executable_tasks": [
+    {"task_id": "T1", "evidence": "열화상 전조와 열분포 패턴, 해당 검색어 2개."},
+    {"task_id": "T2", "evidence": "센서 종류·시간 해상도와 센서 신호를 구체화한 검색어가 있음."},
+    {"task_id": "T3", "evidence": "열화상·센서 결합, 신호 상호작용을 조사하며 해당 검색어 2개."},
+    {"task_id": "T4", "evidence": "선행 시간·경고 조건, 해당 검색어 2개."},
+    {"task_id": "T5", "evidence": "교차검증·실제 사례, 데이터 편향·노이즈·환경 요인 및 검증·한계 검색어."}
+  ],
+  "validated_search_queries": {"before": 10, "final": 10}
+}

@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/tia.2026.3678597",
+  "method": "exact_doi",
+  "doi": "10.1109/tia.2026.3678597",
+  "title": "A Data-Driven, Sensor Placement Optimized Method for Intelligent Thermal Fault Prediction in Air-Cooled Cylindrical Li-Ion Battery Modules",
+  "text": "Thermal runaway (TR) in lithium-ion batteries (LiBs) represents a significant safety concern in electric vehicles, requiring rapid and accurate fault localization to mitigate propagation risks. This study investigates TR fault localization in air-cooled cylindrical LiB modules by introducing and evaluating two randomized single-plane temperature sensor layouts to address the limited predictive accuracy of uniform single-plane distributions studied earlier. Temperature data for multiple TR fault positions under laminar and turbulent flow conditions are generated using a computational fluid dynamics model that has been validated with in-house experiments. A Pearson correlation coefficient (PCC) based feature selection method is applied to identify optimized sensor layouts, whose temperature data are then used to train a Random Forest (RF) classifier. The proposed approach achieves up to 100% accuracy in laminar and 94% in turbulent regimes, when validated against 100 external test cases. Results indicate that a structured single-plane layout, with sensors positioned between four neighboring cells, significantly improves prediction performance over random scattering, while multi-plane arrangements remain superior for overall accuracy. Furthermore, the results give EV manufacturers useful information for developing safer, more intelligent battery monitoring systems that may be used in commercial vehicles.",
+  "sha256": "23144cb6d80d6a429b20d70afabe32a2bc6e984e6f088ebcde9b8bd9647d7be2",
+  "fetched_at": "2026-12-02T00:29:36.049315Z"
+}

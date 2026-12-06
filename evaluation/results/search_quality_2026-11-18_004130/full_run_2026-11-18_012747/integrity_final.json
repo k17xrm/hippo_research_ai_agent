@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-18T01:36:55.268123+09:00",
+  "original_files_checked": 106,
+  "original_files_changed": [],
+  "all_23_returned_candidates_reviewed": true,
+  "production_code_changed": false,
+  "original_protocol_sha256": "98ef68271839b141fb5a8cee9fae46b2463bf7175145096327a8fc806f9e1e75",
+  "artifact_sha256": {
+    "manifest.json": "ebed204738b2eacb7f8cbd9b502f431b43299fc6e8eedb2ce2ddd9d7fa4603f0",
+    "session.json": "bfddb54a339d7b6a6f9cfcc4b1183429bad8610eb91bf627c869a1b55726aca7",
+    "execution_metrics.json": "774795ee2cbe82fc661623990c20f0a7d2ea22f7e26c61aa102fdac8de94e426",
+    "http_responses.jsonl": "68f0854a77e67487dac53c356217388f3e228b92bb0c087f3a5cdbcdaa975fbe",
+    "paper_reviews.jsonl": "881c12db0751ea196ebd00fd5e915c298c7e2421f8f333936b275c128dc18a24",
+    "report.json": "9e1c0ae52e9d74e57c1dad41b0314569f6f471474bb0be14f4e95828f6cadbdc",
+    "report.md": "37b9559603c07cbe1817c59f7d64fbf7107cba1a25aad45175a2b6e8070eeb72"
+  }
+}

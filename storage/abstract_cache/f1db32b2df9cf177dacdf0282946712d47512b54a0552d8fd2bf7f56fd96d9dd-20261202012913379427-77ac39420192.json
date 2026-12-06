@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1007/s40747-026-02592-x",
+  "method": "exact_doi",
+  "doi": "10.1007/s40747-026-02592-x",
+  "title": "Intelligent traffic flow prediction and path planning algorithm based on spatiotemporal graph neural network",
+  "text": "This study proposes a multi-modal fusion and collaborative optimization framework based on dynamic spatiotemporal graph neural networks for traffic flow prediction and dynamic path planning in intelligent transportation systems. An event-driven adaptive graph construction mechanism updates node association weights dynamically, while a multi-modal embedding layer integrates meteorological, geographic, and event data. A hierarchical spatiotemporal attention module captures micro-fluctuations and macro-propagation patterns of traffic flow. An end-to-end joint optimization model maps multi-task predictions to a dynamic path cost function, incorporating multi-agent game strategies and Nash equilibrium to balance individual efficiency and network-wide load. Experimental results on PeMSD4, PeMSD8, and UrbanTraffic show that, relative to the strongest baseline in Table 5, MAE is reduced by 7.4–9.8% across the three datasets. For long-horizon prediction, the proposed model achieves an RMSE of 6.23 at 120 min, 9.1% lower than the strongest baseline (6.85), while the relative increase from 15 to 120 min is 109.1% and is therefore not interpreted as a reduction in RMSE fluctuation. In path planning, the game-optimization strategy reduces the conflict count from 12.4 to 4.2 relative to Static A*, corresponding to a 66.1% reduction. Under the superimposed rainstorm-and-accident scenario, the reported decision reliability is 85.7%. These results support improved prediction accuracy and prediction-planning coordination, while inferential statistical significance is not claimed for metrics reported only as point estimates.",
+  "sha256": "77ac394201927af6b8cfcbc068940550e1703f1198dd4cf33b1b3f50315a0336",
+  "fetched_at": "2026-12-02T01:29:13.379427Z"
+}

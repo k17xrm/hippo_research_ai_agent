@@ -1,0 +1,18 @@
+{
+  "evaluation_kind": "retrospective_single_session_audit",
+  "target": "Battery search completed at 2026-11-18 09:23:24 Asia/Seoul in the user's existing VS Code TUI",
+  "data_origin": "Observed TUI accessibility text; not an exported full session JSON",
+  "original_query_complete": false,
+  "research_goal_observed": "배터리 열폭주를 조기 예측할 수 있는 모델 설계를 위한 관련 논문들을 조사하고, 이를 기반으로 모델 설계 전략을 정리합니다.",
+  "input_suffix_observed": "한 배터리 셀 당 적어도 1100개의 데이터들을 가지고 있으며 총 97개의 배터리셀이 있어. 모델 설계를 위한 논문들을 찾아보고 정리해줘.",
+  "facets_observed_in_queries": ["thermal imaging", "sensor/time series", "multimodal fusion", "evaluation metrics", "preprocessing/feature extraction"],
+  "review_rules": {
+    "direct_design_evidence": "Evidence for thermal-runaway early prediction with the requested input modalities and usable model/evaluation detail; battery aging or post-event cause classification alone is insufficient.",
+    "task_specific_reference": "A paper can support evaluation or a background subtask without directly meeting the overall model-design goal.",
+    "unknown": "No accessible primary abstract/content means unknown, not confirmed irrelevant.",
+    "api_availability": "Normal responses / logical source-query calls; a normal empty response is an API success.",
+    "retrieval_coverage": "Tasks with at least one retrieved candidate / five tasks; not literature recall or confirmed relevant coverage."
+  },
+  "rules_timing": "Retrospective diagnostic criteria, recorded after seeing the TUI and an initial publisher result; not a preregistered blind benchmark.",
+  "restrictions": ["Preserve application code and existing result files", "Do not rerun the original search", "Separate application-generated relevance labels from this assistant's review", "No recall or general benchmark accuracy claim from this single session"]
+}

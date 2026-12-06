@@ -1,0 +1,11 @@
+{
+  "quality_method": "offline rescoring of recorded live-model results",
+  "live_check_method": "SearchAgent with default providers, candidate limit 3, no relevance assessor",
+  "sha256": {
+    "evaluation/battery_search.py": "66190f22a3bdddea20587fcad0cf2cc28b9956dc0557febf2a94ea1f8f63a44d",
+    "tests/test_evaluation.py": "5a171f354b15dd839a93d3bf3a8cbf661abb47fdbf72ccc09a9b2186c99b2303",
+    "evaluation/data/battery_pilot_v1/search_gold.json": "349728ed5401b5a6d2829ca424dd31eb99d6b045f4c0f26d7c422161bb17c03f",
+    "evaluation/data/battery_pilot_v1/inputs/search_corpus.jsonl": "b2a28f68da21a87b6ed0b7cce96bb86329e8c98886a03395e4799f5a39b2de80",
+    "evaluation/results/search_first_gate_2026-12-01/after.jsonl": "08accba467ded11bebcc5003c3fe65291f8aa528e0da5a4bbbc29a30d6d29677"
+  }
+}

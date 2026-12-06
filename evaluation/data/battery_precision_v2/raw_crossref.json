@@ -1,0 +1,1577 @@
+[
+  {
+    "doi": "10.1016/j.apenergy.2022.119965",
+    "abstract": null,
+    "raw": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2026-11-19T23:09:09Z",
+        "timestamp": 1795129749344,
+        "version": "4.10.3"
+      },
+      "reference-count": 44,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100000266",
+          "name": "Engineering and Physical Sciences Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "EP/T021969/1"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "EP/T021969/1"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000266",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000266",
+          "name": "Engineering and Physical Sciences Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "52061635103"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "52061635103"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000266",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002858",
+          "name": "China Postdoctoral Science Foundation",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2020M680880"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2020M680880"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002858",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001809",
+          "name": "National Natural Science Foundation of China",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "52061635103"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "52061635103"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001809",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Applied Energy"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            12
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.apenergy.2022.119965",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2022,
+            10,
+            21
+          ]
+        ],
+        "date-time": "2022-10-21T14:32:06Z",
+        "timestamp": 1666362726000
+      },
+      "page": "119965",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 43,
+      "special_numbering": "C",
+      "title": [
+        "STTEWS: A sequential-transformer thermal early warning system for lithium-ion battery safety"
+      ],
+      "prefix": "10.1016",
+      "volume": "328",
+      "author": [
+        {
+          "given": "Marui",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaoyu",
+          "family": "Dong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Binyu",
+          "family": "Xiong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yunfei",
+          "family": "Mu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaodan",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qian",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hongjie",
+          "family": "Jia",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0005",
+          "doi-asserted-by": "crossref",
+          "first-page": "210",
+          "DOI": "10.1016/j.jpowsour.2012.02.038",
+          "article-title": "Thermal runaway caused fire and explosion of lithium ion battery",
+          "volume": "208",
+          "author": "Wang",
+          "year": "2012",
+          "journal-title": "J Power Sources"
+        },
+        {
+          "issue": "10",
+          "key": "10.1016/j.apenergy.2022.119965_b0010",
+          "doi-asserted-by": "crossref",
+          "first-page": "2725",
+          "DOI": "10.3390/en11102725",
+          "article-title": "Extreme learning machines for solar photovoltaic power predictions",
+          "volume": "11",
+          "author": "Al-Dahidi",
+          "year": "2018",
+          "journal-title": "Energies"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.apenergy.2022.119965_b0015",
+          "doi-asserted-by": "crossref",
+          "first-page": "04020072",
+          "DOI": "10.1061/(ASCE)EY.1943-7897.0000707",
+          "article-title": "Effects of local thermal accumulation conditions on the thermal characteristics of lithium-ion batteries under high-rate charging",
+          "volume": "146",
+          "author": "Yuan",
+          "year": "2020",
+          "journal-title": "J Energy Eng"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0020",
+          "doi-asserted-by": "crossref",
+          "first-page": "274",
+          "DOI": "10.1016/j.jpowsour.2018.07.116",
+          "article-title": "Recycling of lithium-ion batteries: Recent advances and perspectives",
+          "volume": "399",
+          "author": "Huang",
+          "year": "2018",
+          "journal-title": "J Power Sources"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0025",
+          "doi-asserted-by": "crossref",
+          "first-page": "114253",
+          "DOI": "10.1016/j.apenergy.2019.114253",
+          "article-title": "Characterization of external short circuit faults in electric vehicle Li-ion battery packs and prediction using artificial neural networks",
+          "volume": "260",
+          "author": "Yang",
+          "year": "2020",
+          "journal-title": "Appl Energy"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.apenergy.2022.119965_b0030",
+          "doi-asserted-by": "crossref",
+          "first-page": "R31",
+          "DOI": "10.1149/2.018203jes",
+          "article-title": "Modeling and simulation of lithium-ion batteries from a systems engineering perspective",
+          "volume": "159",
+          "author": "Ramadesigan",
+          "year": "2012",
+          "journal-title": "J Electrochem Soc"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.apenergy.2022.119965_b0035",
+          "doi-asserted-by": "crossref",
+          "first-page": "04018072",
+          "DOI": "10.1061/(ASCE)EY.1943-7897.0000592",
+          "article-title": "Thermal management of a cylindrical lithium-ion battery module using a multichannel wavy tube",
+          "volume": "145",
+          "author": "Tang",
+          "year": "2019",
+          "journal-title": "J Energy Eng"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0040",
+          "doi-asserted-by": "crossref",
+          "first-page": "115007",
+          "DOI": "10.1016/j.apenergy.2020.115007",
+          "article-title": "Rapid prediction method for thermal runaway propagation in battery pack based on lumped thermal resistance network and electric circuit analogy",
+          "volume": "268",
+          "author": "Jiang",
+          "year": "2020",
+          "journal-title": "Appl Energy"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0045",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Liang Y, Emadi A, Gross O, Vidal C, Canova M, Panchal S, et al. A comparative study between physics, electrical and data driven lithium-ion battery voltage modeling approaches. SAE Technical Paper 2022;2022-01-0700. https://doi.org/10.4271/2022-01-0700.",
+          "DOI": "10.4271/2022-01-0700"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0050",
+          "doi-asserted-by": "crossref",
+          "first-page": "104757",
+          "DOI": "10.1016/j.est.2022.104757",
+          "article-title": "Critical thickness of nano-enhanced RT-42 paraffin based battery thermal management system for electric vehicles: A numerical study",
+          "volume": "52",
+          "author": "Bais",
+          "year": "2022",
+          "journal-title": "J Energy Storage"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.apenergy.2022.119965_b0055",
+          "doi-asserted-by": "crossref",
+          "first-page": "19",
+          "DOI": "10.3390/batteries8020019",
+          "article-title": "Concept Review of a cloud-based smart battery management system for lithium-ion batteries: feasibility, logistics, and functionality",
+          "volume": "8",
+          "author": "Tran",
+          "year": "2022",
+          "journal-title": "Batteries-basel"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0060",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Zhao Z, Panchal S, Kollmeyer P, Emadi A, Gross O, Dronzkowski D, et al. 3D FEA thermal modeling with experimentally measured loss gradient of large format ultra-fast charging battery module used for EVs. SAE Technical Paper 2022;2022-01-0711. https://doi.org/10.4271/2022-01-0711.",
+          "DOI": "10.4271/2022-01-0711"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.apenergy.2022.119965_b0065",
+          "doi-asserted-by": "crossref",
+          "first-page": "847",
+          "DOI": "10.1109/TCST.2017.2779434",
+          "article-title": "3-D temperature field reconstruction for a lithium-ion battery pack: A distributed kalman filtering approach",
+          "volume": "27",
+          "author": "Tian",
+          "year": "2019",
+          "journal-title": "IEEE Trans Control Syst Technol"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0070",
+          "doi-asserted-by": "crossref",
+          "first-page": "148",
+          "DOI": "10.1016/j.applthermaleng.2017.09.100",
+          "article-title": "Temperature uniformity of a heated lithium-ion battery cell in cold climate",
+          "volume": "129",
+          "author": "Lei",
+          "year": "2018",
+          "journal-title": "Appl Therm Eng"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.apenergy.2022.119965_b0075",
+          "doi-asserted-by": "crossref",
+          "first-page": "8919",
+          "DOI": "10.1002/er.5601",
+          "article-title": "Three-dimensional layered electrochemical-thermal model for a lithium-ion pouch cell",
+          "volume": "44",
+          "author": "Mei",
+          "year": "2020",
+          "journal-title": "Int J Energy Res"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0080",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/j.jpowsour.2014.01.097",
+          "article-title": "A lumped-parameter electro-thermal model for cylindrical batteries",
+          "volume": "257",
+          "author": "Lin",
+          "year": "2014",
+          "journal-title": "J Power Sources"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0085",
+          "doi-asserted-by": "crossref",
+          "first-page": "146",
+          "DOI": "10.1016/j.jpowsour.2015.10.052",
+          "article-title": "Real-time estimation of battery internal temperature based on a simplified thermoelectric model",
+          "volume": "302",
+          "author": "Zhang",
+          "year": "2016",
+          "journal-title": "J Power Sources"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.apenergy.2022.119965_b0090",
+          "doi-asserted-by": "crossref",
+          "first-page": "576",
+          "DOI": "10.1109/TCST.2017.2776218",
+          "article-title": "Model-based battery thermal fault diagnostics: algorithms, analysis, and experiments",
+          "volume": "27",
+          "author": "Dey",
+          "year": "2019",
+          "journal-title": "IEEE Trans Control Syst Technol"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.apenergy.2022.119965_b0095",
+          "doi-asserted-by": "crossref",
+          "first-page": "4670",
+          "DOI": "10.1109/TIE.2019.2931275",
+          "article-title": "Lyapunov-based thermal fault diagnosis of cylindrical lithium-ion batteries",
+          "volume": "67",
+          "author": "Wei",
+          "year": "2020",
+          "journal-title": "IEEE Trans Ind Electron"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0100",
+          "doi-asserted-by": "crossref",
+          "first-page": "66",
+          "DOI": "10.1016/j.energy.2019.03.059",
+          "article-title": "State-of-charge estimation of lithium-ion batteries based on gated recurrent neural network",
+          "volume": "175",
+          "author": "Yang",
+          "year": "2019",
+          "journal-title": "Energy"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0105",
+          "doi-asserted-by": "crossref",
+          "first-page": "102655",
+          "DOI": "10.1016/j.est.2021.102655",
+          "article-title": "An extended Kalman filter based data-driven method for state of charge estimation of Li-ion batteries",
+          "volume": "40",
+          "author": "Liu",
+          "year": "2021",
+          "journal-title": "J Energy Storage"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.apenergy.2022.119965_b0110",
+          "doi-asserted-by": "crossref",
+          "first-page": "6258",
+          "DOI": "10.1109/TIA.2018.2851231",
+          "article-title": "Data-driven design of a cascaded observer for battery state of health estimation",
+          "volume": "54",
+          "author": "Hametner",
+          "year": "2018",
+          "journal-title": "IEEE Trans Ind Appl"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0115",
+          "doi-asserted-by": "crossref",
+          "first-page": "116897",
+          "DOI": "10.1016/j.apenergy.2021.116897",
+          "article-title": "A machine-learning prediction method of lithium-ion battery life based on charge process for different applications",
+          "volume": "292",
+          "author": "Yang",
+          "year": "2021",
+          "journal-title": "Appl Energy"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.apenergy.2022.119965_b0120",
+          "doi-asserted-by": "crossref",
+          "first-page": "1829",
+          "DOI": "10.1109/JSEN.2020.3017812",
+          "article-title": "Data-driven fault diagnosis in battery systems through cross-cell monitoring",
+          "volume": "21",
+          "author": "Schmid",
+          "year": "2021",
+          "journal-title": "IEEE Sens J"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0125",
+          "doi-asserted-by": "crossref",
+          "first-page": "121266",
+          "DOI": "10.1016/j.energy.2021.121266",
+          "article-title": "Data-driven fault diagnosis and thermal runaway warning for battery packs using real-world vehicle data",
+          "volume": "234",
+          "author": "Jiang",
+          "year": "2021",
+          "journal-title": "Energy"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0130",
+          "doi-asserted-by": "crossref",
+          "first-page": "375",
+          "DOI": "10.1016/j.apenergy.2018.01.068",
+          "article-title": "Temperature rise prediction of lithium-ion battery suffering external short circuit for all-climate electric vehicles application",
+          "volume": "213",
+          "author": "Chen",
+          "year": "2018",
+          "journal-title": "Appl Energy"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.apenergy.2022.119965_b0135",
+          "doi-asserted-by": "crossref",
+          "first-page": "5269",
+          "DOI": "10.1109/TIA.2020.3001256",
+          "article-title": "Robust artificial neural network-based models for accurate surface temperature estimation of batteries",
+          "volume": "56",
+          "author": "Hussein",
+          "year": "2020",
+          "journal-title": "IEEE Trans Ind Appl"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.apenergy.2022.119965_b0140",
+          "doi-asserted-by": "crossref",
+          "first-page": "4068",
+          "DOI": "10.1109/TIE.2020.2984980",
+          "article-title": "A neural network based method for thermal fault detection in lithium-ion batteries",
+          "volume": "68",
+          "author": "Ojo",
+          "year": "2021",
+          "journal-title": "IEEE Trans Ind Electron"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0145",
+          "unstructured": "Bai S, Kolter JZ, Koltun V. An empirical evaluation of generic convolutional and recurrent networks for sequence modeling. arXiv preprint 2018. https://doi.org/10.48550/arXiv.1803.01271."
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0150",
+          "doi-asserted-by": "crossref",
+          "first-page": "53307",
+          "DOI": "10.1109/ACCESS.2020.2981261",
+          "article-title": "State of health monitoring and remaining useful life prediction of lithium-ion batteries based on temporal convolutional network",
+          "volume": "8",
+          "author": "Zhou",
+          "year": "2020",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0155",
+          "doi-asserted-by": "crossref",
+          "first-page": "34177",
+          "DOI": "10.1109/ACCESS.2021.3057371",
+          "article-title": "State of charge estimation of lithium-ion batteries based on temporal convolutional network and transfer learning",
+          "volume": "9",
+          "author": "Liu",
+          "year": "2021",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0160",
+          "unstructured": "Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, et al. Attention is all you need. arXiv preprint; 2017. https://doi.org/10.48550/arXiv.1706.03762."
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0165",
+          "doi-asserted-by": "crossref",
+          "first-page": "19621",
+          "DOI": "10.1109/ACCESS.2022.3151975",
+          "article-title": "Transformer network for remaining useful life prediction of lithium-ion batteries",
+          "volume": "10",
+          "author": "Chen",
+          "year": "2022",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0170",
+          "doi-asserted-by": "crossref",
+          "first-page": "103768",
+          "DOI": "10.1016/j.est.2021.103768",
+          "article-title": "State of charge estimation for lithium-ion battery using transformer with immersion and invariance adaptive observer",
+          "volume": "45",
+          "author": "Shen",
+          "year": "2022",
+          "journal-title": "J Energy Storage"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0175",
+          "doi-asserted-by": "crossref",
+          "first-page": "228863",
+          "DOI": "10.1016/j.jpowsour.2020.228863",
+          "article-title": "Online capacity estimation of lithium-ion batteries with deep long short-term memory networks",
+          "volume": "482",
+          "author": "Li",
+          "year": "2021",
+          "journal-title": "J Power Sources"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0180",
+          "first-page": "1",
+          "article-title": "Dual attention-based temporal convolutional network for fault prognosis under time-varying operating conditions",
+          "volume": "70",
+          "author": "Liu",
+          "year": "2021",
+          "journal-title": "IEEE Trans Instrum Meas"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0185",
+          "unstructured": "Yu F, Koltun V. Multi-scale context aggregation by dilated convolutions. arXiv preprint 2016. https://doi.org/10.48550/arXiv.1511.07122."
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0190",
+          "doi-asserted-by": "crossref",
+          "unstructured": "He K, Zhang X, Ren S, Sun J. Deep residual learning for image recognition. In: 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR); 2016. p. 770-8. https://doi.org/10.1109/CVPR.2016.90.",
+          "DOI": "10.1109/CVPR.2016.90"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.apenergy.2022.119965_b0195",
+          "doi-asserted-by": "crossref",
+          "first-page": "1303",
+          "DOI": "10.1109/TPEL.2020.3008194",
+          "article-title": "Battery fault diagnosis for electric vehicles based on voltage abnormality by combining the long short-term memory neural network and the equivalent circuit model",
+          "volume": "36",
+          "author": "Li",
+          "year": "2021",
+          "journal-title": "IEEE Trans Power Electron"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0200",
+          "unstructured": "Kazemi SM, Goel R, Eghbali S, Ramanan J, Sahota J, Thakur S, et al. Time2Vec: Learning a vector representation of time. arXiv preprint; 2019. https://doi.org/10.48550/arXiv.1907.05321."
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0205",
+          "doi-asserted-by": "crossref",
+          "first-page": "14",
+          "DOI": "10.1016/j.neucom.2021.04.038",
+          "article-title": "On the diversity of multi-head attention",
+          "volume": "454",
+          "author": "Li",
+          "year": "2021",
+          "journal-title": "Neurocomputing"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0210",
+          "unstructured": "Dosovitskiy A, Beyer L, Kolesnikov A, Weissenborn D, Zhai X, Unterthiner T, et al. An image is worth 16x16 words: Transformers for image recognition at scale. arXiv preprint; 2021. https://doi.org/10.48550/arXiv.2010.11929."
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0215",
+          "first-page": "1929",
+          "article-title": "Dropout: a simple way to prevent neural networks from overfitting",
+          "volume": "15",
+          "author": "Srivastava",
+          "year": "2014",
+          "journal-title": "J Mach Learn Res"
+        },
+        {
+          "key": "10.1016/j.apenergy.2022.119965_b0220",
+          "unstructured": "Kingma D, Ba J. Adam: A method for stochastic optimization. arXiv preprint; 2017. https://doi.org/10.48550/arXiv.1412.6980."
+        }
+      ],
+      "container-title": [
+        "Applied Energy"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0306261922012223?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0306261922012223?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            30
+          ]
+        ],
+        "date-time": "2026-04-30T13:34:49Z",
+        "timestamp": 1777556089000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0306261922012223"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12
+          ]
+        ]
+      },
+      "references-count": 44,
+      "alternative-id": [
+        "S0306261922012223"
+      ],
+      "URL": "https://doi.org/10.1016/j.apenergy.2022.119965",
+      "relation": {},
+      "ISSN": [
+        "0306-2619"
+      ],
+      "issn-type": [
+        {
+          "value": "0306-2619",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            12
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "STTEWS: A sequential-transformer thermal early warning system for lithium-ion battery safety",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Applied Energy",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.apenergy.2022.119965",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "© 2022 Elsevier Ltd. All rights reserved.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ],
+      "article-number": "119965"
+    }
+  },
+  {
+    "doi": "10.1016/j.est.2025.118078",
+    "abstract": null,
+    "raw": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            5
+          ]
+        ],
+        "date-time": "2026-11-05T09:07:56Z",
+        "timestamp": 1793869676860,
+        "version": "4.6.1"
+      },
+      "reference-count": 41,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Journal of Energy Storage"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.est.2025.118078",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            15
+          ]
+        ],
+        "date-time": "2025-08-15T07:52:39Z",
+        "timestamp": 1755244359000
+      },
+      "page": "118078",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 7,
+      "special_numbering": "C",
+      "title": [
+        "Mechanically induced thermal runaway severity analysis of Li-ion batteries and continuous energy release monitoring"
+      ],
+      "prefix": "10.1016",
+      "volume": "133",
+      "author": [
+        {
+          "given": "L.",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "K.",
+          "family": "Hartono",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Y.",
+          "family": "Ko",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R.",
+          "family": "Mallela",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Y.",
+          "family": "Samantaray",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "H.",
+          "family": "Bouteiller",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.Z.",
+          "family": "Bazant",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "H.",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.est.2025.118078_bb0005",
+          "series-title": "Lithium-ion Batteries",
+          "first-page": "21",
+          "article-title": "Past, present and future of lithium-ion batteries: can new technologies open up new horizons?",
+          "author": "Nishi",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0010",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.energy.2023.128027",
+          "article-title": "A comparative analysis of lithium-ion batteries with different cathodes under overheating and nail penetration conditions",
+          "volume": "278",
+          "author": "Mao",
+          "year": "2023",
+          "journal-title": "Energy"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.est.2025.118078_bb0015",
+          "doi-asserted-by": "crossref",
+          "first-page": "1623",
+          "DOI": "10.1021/acs.chemrev.0c00767",
+          "article-title": "Promises and challenges of next-generation “beyond li-ion” batteries for electric vehicles and grid decarbonization",
+          "volume": "121",
+          "author": "Tian",
+          "year": "2021",
+          "journal-title": "Chem. Rev."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0020",
+          "first-page": "87",
+          "article-title": "Review of gas emissions from lithium-ion battery thermal runaway failure - considering toxic and flammable compounds",
+          "author": "Bugryniec",
+          "year": "2024",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0025",
+          "doi-asserted-by": "crossref",
+          "first-page": "83",
+          "DOI": "10.1016/j.jechem.2020.10.017",
+          "article-title": "A review of lithium-ion battery safety concerns: the issues, strategies, and testing standards",
+          "volume": "59",
+          "author": "Chen",
+          "year": "2021",
+          "journal-title": "J. Energy Chem."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0030",
+          "first-page": "101",
+          "article-title": "Experimental study on the thermal runaway hazard quantification and its assessment parameters in the lithium-ion battery",
+          "author": "Hu",
+          "year": "2024",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0035",
+          "first-page": "75",
+          "article-title": "Analysis of the thermal runaway phenomenon of nickel-manganese-cobalt cells induced by nail penetration through high-speed infrared imaging",
+          "author": "García",
+          "year": "2024",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0040",
+          "first-page": "61",
+          "article-title": "Mechanically induced thermal runaway severity analysis for Li-ion batteries",
+          "author": "Lin",
+          "year": "2023",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0045",
+          "series-title": "Battery Requirements for Future Automotive Applications",
+          "author": "European Council for Automotive R&D",
+          "year": "2019"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0050",
+          "first-page": "55",
+          "article-title": "Dataset of mechanically induced thermal runaway measurement and severity level on Li-ion batteries",
+          "author": "Lin",
+          "year": "2024",
+          "journal-title": "Data Brief"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0055",
+          "author": "Sandia National Laboratories Grid Energy Storage Department"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0060",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.applthermaleng.2024.124569",
+          "article-title": "Study on the thermal runaway behavior and mechanism of 18650 lithium-ion battery induced by external short circuit",
+          "volume": "258",
+          "author": "Zeng",
+          "year": "2025",
+          "journal-title": "Appl. Therm. Eng."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0065",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.jpowsour.2024.235728",
+          "article-title": "The thermal-gas coupling mechanism of lithium iron phosphate batteries during thermal runaway",
+          "volume": "625",
+          "author": "Chen",
+          "year": "2025",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0070",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.icheatmasstransfer.2024.107947",
+          "article-title": "Experimental study on the thermal runaway and flame dynamics of NCM811 lithium-ion batteries with critical thermal load under variable penetration condition",
+          "volume": "158",
+          "author": "Zhou",
+          "year": "2024",
+          "journal-title": "Int. Commun. Heat Mass Transf."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0075",
+          "first-page": "63",
+          "article-title": "Thermal runaway evolution of a 4S4P lithium-ion battery pack induced by both overcharging and unilateral preheating",
+          "author": "Wang",
+          "year": "2024",
+          "journal-title": "Case Stud. Therm. Eng."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0080",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.applthermaleng.2024.124092",
+          "article-title": "A comparative study of overcharge thermal runaway force-electrical-thermal characteristics and safety assessment of lithium batteries with different cathode materials",
+          "volume": "256",
+          "author": "Wang",
+          "year": "2024",
+          "journal-title": "Appl. Therm. Eng."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0085",
+          "first-page": "96",
+          "article-title": "The evolution of thermal runaway parameters of lithium-ion batteries under different abuse conditions: a review",
+          "author": "Nie",
+          "year": "2024",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0090",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.applthermaleng.2022.118278",
+          "article-title": "Characterizing and predicting 21700 NMC lithium-ion battery thermal runaway induced by nail penetration",
+          "volume": "209",
+          "author": "Shelke",
+          "year": "2022",
+          "journal-title": "Appl. Therm. Eng."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0095",
+          "doi-asserted-by": "crossref",
+          "first-page": "67",
+          "DOI": "10.1016/j.jpowsour.2018.04.092",
+          "article-title": "Direct observation of internal state of thermal runaway in lithium ion battery during nail-penetration test",
+          "volume": "393",
+          "author": "Yokoshima",
+          "year": "2018",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.est.2025.118078_bb0100",
+          "first-page": "11379",
+          "article-title": "Experimental study on the characteristics of thermal runaway propagation process of cylindrical lithium-ion batteries",
+          "volume": "46",
+          "author": "Ke",
+          "year": "2024",
+          "journal-title": "Energy Sources A Recover. Util. Environ. Effects"
+        },
+        {
+          "issue": "10",
+          "key": "10.1016/j.est.2025.118078_bb0105",
+          "article-title": "A system for determining the surface temperature of cylindrical lithium-ion batteries using a thermal imaging camera",
+          "volume": "9",
+          "author": "Kafadarova",
+          "year": "2023",
+          "journal-title": "Batteries-Basel"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0110",
+          "first-page": "37",
+          "article-title": "A novel designed visualized Li-ion battery for in-situ measuring the variation of internal temperature",
+          "author": "Zhu",
+          "year": "2020",
+          "journal-title": "Extreme Mech. Lett."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0115",
+          "first-page": "208",
+          "article-title": "Acoustic emission examination of polymer-matrix composites",
+          "volume": "22",
+          "author": "Bohse",
+          "year": "2004",
+          "journal-title": "J. Acoust. Emission"
+        },
+        {
+          "issue": "20",
+          "key": "10.1016/j.est.2025.118078_bb0120",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.3390/s21206926",
+          "article-title": "Acoustic emission monitoring of carbon fibre reinforced composites with embedded sensors for in-situ damage identification",
+          "volume": "21",
+          "author": "Huijer",
+          "year": "2021",
+          "journal-title": "Sensors"
+        },
+        {
+          "issue": "10",
+          "key": "10.1016/j.est.2025.118078_bb0125",
+          "doi-asserted-by": "crossref",
+          "first-page": "1021",
+          "DOI": "10.1002/batt.202000099",
+          "article-title": "The sound of batteries: an operando acoustic emission study of the LiNiO2 cathode in Li-ion cells",
+          "volume": "3",
+          "author": "Schweidler",
+          "year": "2020",
+          "journal-title": "Batter. Supercaps"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0130",
+          "doi-asserted-by": "crossref",
+          "first-page": "73",
+          "DOI": "10.1016/S0378-7753(01)00590-0",
+          "article-title": "Direct evidence on anomalous expansion of graphite-negative electrodes on first charge by dilatometry",
+          "volume": "97-8",
+          "author": "Ohzuku",
+          "year": "2001",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.est.2025.118078_bb0135",
+          "doi-asserted-by": "crossref",
+          "first-page": "A18",
+          "DOI": "10.1149/2.045201jes",
+          "article-title": "Study of solid electrolyte interface formation and lithium intercalation in Li-ion batteries by acoustic emission",
+          "volume": "159",
+          "author": "Kircheva",
+          "year": "2012",
+          "journal-title": "J. Electrochem. Soc."
+        },
+        {
+          "issue": "12",
+          "key": "10.1016/j.est.2025.118078_bb0140",
+          "doi-asserted-by": "crossref",
+          "first-page": "A1354",
+          "DOI": "10.1149/1.3489374",
+          "article-title": "Understanding the degradation of silicon electrodes for lithium-ion batteries using acoustic emission",
+          "volume": "157",
+          "author": "Rhodes",
+          "year": "2010",
+          "journal-title": "J. Electrochem. Soc."
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.est.2025.118078_bb0145",
+          "doi-asserted-by": "crossref",
+          "first-page": "269",
+          "DOI": "10.2320/matertrans.M2014396",
+          "article-title": "Damage evaluation in lithium cobalt oxide/carbon electrodes of secondary battery by acoustic emission monitoring",
+          "volume": "56",
+          "author": "Choe",
+          "year": "2015",
+          "journal-title": "Mater. Trans."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0150",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.jpowsour.2019.227323",
+          "article-title": "Damage analysis of cylindrical lithium-ion cells under three-points bending using acoustic emission",
+          "volume": "444",
+          "author": "Hao",
+          "year": "2019",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.est.2025.118078_bb0155",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1038/s41598-021-02685-2",
+          "article-title": "Acoustic emission monitoring of degradation processes in lithium-ion batteries with a high-entropy oxide anode",
+          "volume": "11",
+          "author": "Schweidler",
+          "year": "2021",
+          "journal-title": "Sci. Rep."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0160",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.engfailanal.2024.108594",
+          "article-title": "Failure mechanisms and acoustic responses of cylindrical lithium-ion batteries under compression loadings",
+          "volume": "163",
+          "author": "Huang",
+          "year": "2024",
+          "journal-title": "Eng. Fail. Anal."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0165",
+          "first-page": "41",
+          "article-title": "Study on mechanical properties and failure mechanism of 18650 Lithium-ion battery using digital image correlation and acoustic emission",
+          "author": "Hao",
+          "year": "2021",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0170",
+          "series-title": "ChemRxiv",
+          "article-title": "Electrochemically resolved acoustic emissions from li-ion batteries",
+          "author": "Samantaray",
+          "year": "2025"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0180",
+          "series-title": "AMSY-6 System Description - System Description",
+          "author": "Vallen Systeme GmbH",
+          "year": "2021"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0185",
+          "series-title": "The Laws of Radiation and Absorption",
+          "author": "Brace",
+          "year": "1901"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0190",
+          "first-page": "4",
+          "article-title": "A critical review of thermal runaway prediction and early-warning methods for lithium-ion batteries",
+          "author": "Zhang",
+          "year": "2023",
+          "journal-title": "Energy Mater. Adv."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0195",
+          "doi-asserted-by": "crossref",
+          "first-page": "29",
+          "DOI": "10.1016/j.apenergy.2016.04.016",
+          "article-title": "Simulation and experimental study on lithium ion battery short circuit",
+          "volume": "173",
+          "author": "Zhao",
+          "year": "2016",
+          "journal-title": "Appl. Energy"
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.est.2025.118078_bb0200",
+          "doi-asserted-by": "crossref",
+          "first-page": "A1303",
+          "DOI": "10.1149/2.0611807jes",
+          "article-title": "Mechanism of thermal runaway in lithium-ion cells",
+          "volume": "165",
+          "author": "Galushkin",
+          "year": "2018",
+          "journal-title": "J. Electrochem. Soc."
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0205",
+          "doi-asserted-by": "crossref",
+          "first-page": "210",
+          "DOI": "10.1016/j.jpowsour.2012.02.038",
+          "article-title": "Thermal runaway caused fire and explosion of lithium ion battery",
+          "volume": "208",
+          "author": "Wang",
+          "year": "2012",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "10.1016/j.est.2025.118078_bb0210",
+          "first-page": "6",
+          "article-title": "Thermal runaway process in lithium-ion batteries: a review",
+          "author": "Dai",
+          "year": "2025",
+          "journal-title": "Next Energy"
+        }
+      ],
+      "container-title": [
+        "Journal of Energy Storage"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S2352152X25027914?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S2352152X25027914?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            15
+          ]
+        ],
+        "date-time": "2025-09-15T05:56:46Z",
+        "timestamp": 1757915806000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2352152X25027914"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      },
+      "references-count": 41,
+      "alternative-id": [
+        "S2352152X25027914"
+      ],
+      "URL": "https://doi.org/10.1016/j.est.2025.118078",
+      "relation": {},
+      "ISSN": [
+        "2352-152X"
+      ],
+      "issn-type": [
+        {
+          "value": "2352-152X",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Mechanically induced thermal runaway severity analysis of Li-ion batteries and continuous energy release monitoring",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Journal of Energy Storage",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.est.2025.118078",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "© 2025 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ],
+      "article-number": "118078"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1145/3813822.3814153",
+  "method": "exact_doi",
+  "doi": "10.1145/3813822.3814153",
+  "title": "From Discrete Observations to Process Narrative: A WebGIS System for Public-Facing Bird Migration--Public-Facing Bird Migration WebGIS",
+  "text": "Public migration platforms provide rich data and map-based access, but non-specialist users often need repeated comparisons across time slices and spatial views before they can understand migration as a continuous process. This paper presents a public-oriented method for expressing migration as a process narrative. Discrete observations structured by species, time slice, and region are translated into representative nodes, continuous paths, time progressive animation, and explanatory cues. A unified update process keeps the visual representation and semantic feedback aligned during species switching, month jumping, and playback. The system is implemented as a Vue single-page application using Mapbox GL JS, WebGL rendering, and GeoJSON-based layer management, enabling an interactive month-by-month narrative of migration stages and offering a reusable engineering approach for public migration communication.",
+  "sha256": "053fcf8682db87ae970ba0acb6ac471487d8e885372f171225aaecd5de422118",
+  "fetched_at": "2026-12-02T01:29:14.301268Z"
+}

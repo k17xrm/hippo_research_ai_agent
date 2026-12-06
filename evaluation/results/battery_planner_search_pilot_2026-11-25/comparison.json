@@ -1,0 +1,102 @@
+{
+  "identical_candidates_and_first_pass_requests_responses": true,
+  "before": {
+    "axes_completed": 4,
+    "first_pass_calls": 23,
+    "grounding_calls": 23,
+    "grounding_response_input_tokens": 16910,
+    "grounding_response_output_tokens": 4393,
+    "grounding_server_duration_s": 180.435077545,
+    "grounding_errors": {
+      "grounding_validation": 3
+    },
+    "grounding_validation_failed_papers": 3,
+    "nonverbatim_old_excerpts": [
+      {
+        "axis_id": "sensor_timeseries",
+        "title": "Reversible overcharge threshold and multi-parameter early warning strategy for thermal runaway prevention in lithium-ion batteries",
+        "evidence_id": "a0",
+        "selected_block": "Synchronized infrared imaging, thermocouple data, and electrochemical diagnostics characterize overcharge. The study reports localized heating in advance of",
+        "generated_quote": "runaway and compares conventional monitoring signals."
+      },
+      {
+        "axis_id": "multimodal_fusion",
+        "title": "Lithium-ion Battery Thermal Safety by Early Internal Detection, Prediction and Prevention",
+        "evidence_id": "a1",
+        "selected_block": "comparison.",
+        "generated_quote": "Infrared camera readings are used as a surface-temperature comparison."
+      },
+      {
+        "axis_id": "early_prediction",
+        "title": "Reversible overcharge threshold and multi-parameter early warning strategy for thermal runaway prevention in lithium-ion batteries",
+        "evidence_id": "a0",
+        "selected_block": "Synchronized infrared imaging, thermocouple data, and electrochemical diagnostics characterize overcharge. The study reports localized heating in advance of",
+        "generated_quote": "runaway and compares conventional monitoring signals."
+      }
+    ],
+    "unknown_selected_ids": [],
+    "final_label_counts": {
+      "background": 13,
+      "unassessed": 30
+    },
+    "relevant_direct_total": 0,
+    "other_direct_total": 0,
+    "candidates_total": 43,
+    "candidate_key_hits": 17,
+    "key_total": 18
+  },
+  "after": {
+    "axes_completed": 4,
+    "first_pass_calls": 23,
+    "grounding_calls": 23,
+    "grounding_response_input_tokens": 17117,
+    "grounding_response_output_tokens": 3025,
+    "grounding_server_duration_s": 130.47464445900002,
+    "grounding_errors": {},
+    "grounding_validation_failed_papers": 0,
+    "nonverbatim_old_excerpts": [],
+    "unknown_selected_ids": [],
+    "final_label_counts": {
+      "background": 14,
+      "unassessed": 29
+    },
+    "relevant_direct_total": 0,
+    "other_direct_total": 0,
+    "candidates_total": 43,
+    "candidate_key_hits": 17,
+    "key_total": 18
+  },
+  "axis_label_changes": [
+    {
+      "axis_id": "thermal_imaging",
+      "labels_changed": {
+        "P02": {
+          "before": "background",
+          "after": "unassessed"
+        }
+      }
+    },
+    {
+      "axis_id": "sensor_timeseries",
+      "labels_changed": {
+        "P02": {
+          "before": "unassessed",
+          "after": "background"
+        }
+      }
+    },
+    {
+      "axis_id": "multimodal_fusion",
+      "labels_changed": {}
+    },
+    {
+      "axis_id": "early_prediction",
+      "labels_changed": {
+        "P01": {
+          "before": "unassessed",
+          "after": "background"
+        }
+      }
+    }
+  ]
+}

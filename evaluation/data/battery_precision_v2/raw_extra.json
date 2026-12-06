@@ -1,0 +1,4805 @@
+[
+  {
+    "doi": "10.1016/j.apenergy.2022.119965",
+    "title": "STTEWS: A sequential-transformer thermal early warning system for lithium-ion battery safety",
+    "year": 2022,
+    "abstract": null,
+    "raw": {
+      "id": "https://openalex.org/W4307059211",
+      "doi": "https://doi.org/10.1016/j.apenergy.2022.119965",
+      "title": "STTEWS: A sequential-transformer thermal early warning system for lithium-ion battery safety",
+      "display_name": "STTEWS: A sequential-transformer thermal early warning system for lithium-ion battery safety",
+      "alternate_titles": [],
+      "publication_year": 2022,
+      "publication_date": "2022-10-21",
+      "ids": {
+        "openalex": "https://openalex.org/W4307059211",
+        "doi": "https://doi.org/10.1016/j.apenergy.2022.119965"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.apenergy.2022.119965",
+        "doi": "https://doi.org/10.1016/j.apenergy.2022.119965",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.apenergy.2022.119965",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S109565702",
+          "display_name": "Applied Energy",
+          "issn_l": "0306-2619",
+          "issn": [
+            "0306-2619",
+            "1872-9118"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "ki-jl-1",
+            "norway-1",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Applied Energy",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4307059211"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5063236343",
+            "display_name": "Marui Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0013-7296",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0013-7296"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marui Li",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5008435181",
+            "display_name": "Chaoyu Dong",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1239-5375",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1239-5375"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I115228651",
+              "display_name": "Agency for Science, Technology and Research",
+              "ror": "https://ror.org/036wvzt09",
+              "country_code": "SG",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I115228651"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I172675005",
+              "display_name": "Nanyang Technological University",
+              "ror": "https://ror.org/02e7b5302",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I172675005"
+              ]
+            }
+          ],
+          "countries": [
+            "SG"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Chaoyu Dong",
+          "raw_affiliation_strings": [
+            "Agency for Science, Technology and Research, Singapore 138635, Singapore",
+            "Nanyang Technological University, Singapore 639798, Singapore"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Agency for Science, Technology and Research, Singapore 138635, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I115228651"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Nanyang Technological University, Singapore 639798, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I172675005"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055349852",
+            "display_name": "Binyu Xiong",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4156-2187",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4156-2187"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I172675005",
+              "display_name": "Nanyang Technological University",
+              "ror": "https://ror.org/02e7b5302",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I172675005"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I196699116",
+              "display_name": "Wuhan University of Technology",
+              "ror": "https://ror.org/03fe7t173",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I196699116"
+              ]
+            }
+          ],
+          "countries": [
+            "CN",
+            "SG"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Binyu Xiong",
+          "raw_affiliation_strings": [
+            "Nanyang Technological University, Singapore 639798, Singapore",
+            "School of Automation, Wuhan University of Technology, Wuhan 430072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Nanyang Technological University, Singapore 639798, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I172675005"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Automation, Wuhan University of Technology, Wuhan 430072, China",
+              "institution_ids": [
+                "https://openalex.org/I196699116"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5076226964",
+            "display_name": "Yunfei Mu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3238-1501",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3238-1501"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yunfei Mu",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065149596",
+            "display_name": "Xiaodan Yu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6423-4357",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6423-4357"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaodan Yu",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082921193",
+            "display_name": "Qian Xiao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4986-4438",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4986-4438"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qian Xiao",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5053616362",
+            "display_name": "Hongjie Jia",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2907-2895",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2907-2895"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hongjie Jia",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 4,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5008435181"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I172675005"
+      ],
+      "apc_list": {
+        "value": 4020,
+        "currency": "USD",
+        "value_usd": 4020
+      },
+      "apc_paid": null,
+      "fwci": 2.2453,
+      "has_fulltext": false,
+      "cited_by_count": 53,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.87470273,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 96,
+        "max": 97
+      },
+      "biblio": {
+        "volume": "328",
+        "issue": null,
+        "first_page": "119965",
+        "last_page": "119965"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10663",
+        "display_name": "Battery Modeling and Management",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2203",
+          "display_name": "Automotive Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10663",
+          "display_name": "Battery Modeling and Management",
+          "score": 1.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2203",
+            "display_name": "Automotive Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10018",
+          "display_name": "Lithium- and Sodium-Ion Battery Electrodes",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2208",
+            "display_name": "Electrical and Electronic Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10876",
+          "display_name": "Fault Detection and Control Systems",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2207",
+            "display_name": "Control and Systems Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/lithium-ion-battery-safety",
+          "display_name": "lithium-ion battery safety",
+          "score": 0.8539999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/battery-temperature-estimation",
+          "display_name": "battery temperature prediction",
+          "score": 0.8420000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/time-series-transformer",
+          "display_name": "time series transformer",
+          "score": 0.7609999775886536
+        },
+        {
+          "id": "https://openalex.org/keywords/vision-transformer",
+          "display_name": "vision transformer",
+          "score": 0.7099999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/temporal-convolutional-network",
+          "display_name": "temporal convolutional network",
+          "score": 0.7620000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/lstm",
+          "display_name": "LSTM",
+          "score": 0.9810000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/adaptive-boosting",
+          "display_name": "adaptive boosting",
+          "score": 0.8240000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-diagnosis",
+          "display_name": "thermal diagnosis",
+          "score": 0.5630000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/battery-thermal-management",
+          "display_name": "battery thermal management",
+          "score": 0.453000009059906
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C66322947",
+          "wikidata": "https://www.wikidata.org/wiki/Q11658",
+          "display_name": "Transformer",
+          "level": 3,
+          "score": 0.696932315826416
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.5323638916015625
+        },
+        {
+          "id": "https://openalex.org/C29825287",
+          "wikidata": "https://www.wikidata.org/wiki/Q1427940",
+          "display_name": "Warning system",
+          "level": 2,
+          "score": 0.4917908012866974
+        },
+        {
+          "id": "https://openalex.org/C46686674",
+          "wikidata": "https://www.wikidata.org/wiki/Q466303",
+          "display_name": "Boosting (machine learning)",
+          "level": 2,
+          "score": 0.47550779581069946
+        },
+        {
+          "id": "https://openalex.org/C204530211",
+          "wikidata": "https://www.wikidata.org/wiki/Q752823",
+          "display_name": "Thermal",
+          "level": 2,
+          "score": 0.4615623354911804
+        },
+        {
+          "id": "https://openalex.org/C200601418",
+          "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+          "display_name": "Reliability engineering",
+          "level": 1,
+          "score": 0.37577471137046814
+        },
+        {
+          "id": "https://openalex.org/C44154836",
+          "wikidata": "https://www.wikidata.org/wiki/Q45045",
+          "display_name": "Simulation",
+          "level": 1,
+          "score": 0.3409344255924225
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.31871724128723145
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.26788803935050964
+        },
+        {
+          "id": "https://openalex.org/C119599485",
+          "wikidata": "https://www.wikidata.org/wiki/Q43035",
+          "display_name": "Electrical engineering",
+          "level": 1,
+          "score": 0.26184672117233276
+        },
+        {
+          "id": "https://openalex.org/C165801399",
+          "wikidata": "https://www.wikidata.org/wiki/Q25428",
+          "display_name": "Voltage",
+          "level": 2,
+          "score": 0.14467108249664307
+        },
+        {
+          "id": "https://openalex.org/C76155785",
+          "wikidata": "https://www.wikidata.org/wiki/Q418",
+          "display_name": "Telecommunications",
+          "level": 1,
+          "score": 0.07833051681518555
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C153294291",
+          "wikidata": "https://www.wikidata.org/wiki/Q25261",
+          "display_name": "Meteorology",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 3,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.apenergy.2022.119965",
+          "doi": "https://doi.org/10.1016/j.apenergy.2022.119965",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.apenergy.2022.119965",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S109565702",
+            "display_name": "Applied Energy",
+            "issn_l": "0306-2619",
+            "issn": [
+              "0306-2619",
+              "1872-9118"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "abdc-a",
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-b",
+              "jufo-3",
+              "ki-jl-1",
+              "norway-1",
+              "poland-200",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Applied Energy",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:RePEc:eee:appene:v:328:y:2022:i:c:s0306261922012223",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://www.sciencedirect.com/science/article/pii/S0306261922012223",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401271",
+            "display_name": "RePEc: Research Papers in Economics",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I77793887",
+            "host_organization_name": "Federal Reserve Bank of St. Louis",
+            "host_organization_lineage": [
+              "https://openalex.org/I77793887"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "article"
+        },
+        {
+          "id": "pmh:oai:dr.ntu.edu.sg:10356/224479",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://hdl.handle.net/10356/224479",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306402609",
+            "display_name": "DR-NTU (Nanyang Technological University)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I172675005",
+            "host_organization_name": "Nanyang Technological University",
+            "host_organization_lineage": [
+              "https://openalex.org/I172675005"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Journal Article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "score": 0.9853000044822693,
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7"
+        },
+        {
+          "score": 0.4943999946117401,
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9"
+        }
+      ],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G2062492940",
+          "display_name": null,
+          "funder_award_id": "52061635103",
+          "funder_id": "https://openalex.org/F4320321001",
+          "funder_display_name": "National Natural Science Foundation of China"
+        },
+        {
+          "id": "https://openalex.org/G2269071697",
+          "display_name": null,
+          "funder_award_id": "52061635103",
+          "funder_id": "https://openalex.org/F4320334627",
+          "funder_display_name": "Engineering and Physical Sciences Research Council"
+        },
+        {
+          "id": "https://openalex.org/G237320214",
+          "display_name": "Multi-energy Control of Cyber-Physical Urban Energy Systems (MC2)",
+          "funder_award_id": "EP/T021969/1",
+          "funder_id": "https://openalex.org/F4320334627",
+          "funder_display_name": "Engineering and Physical Sciences Research Council"
+        },
+        {
+          "id": "https://openalex.org/G5533375901",
+          "display_name": null,
+          "funder_award_id": "EP/T021969/1",
+          "funder_id": "https://openalex.org/F4320321001",
+          "funder_display_name": "National Natural Science Foundation of China"
+        },
+        {
+          "id": "https://openalex.org/G5842815890",
+          "display_name": null,
+          "funder_award_id": "2020M680880",
+          "funder_id": "https://openalex.org/F4320321543",
+          "funder_display_name": "China Postdoctoral Science Foundation"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320321001",
+          "display_name": "National Natural Science Foundation of China",
+          "ror": "https://ror.org/01h0zpd94"
+        },
+        {
+          "id": "https://openalex.org/F4320321543",
+          "display_name": "China Postdoctoral Science Foundation",
+          "ror": "https://ror.org/0426zh255"
+        },
+        {
+          "id": "https://openalex.org/F4320334627",
+          "display_name": "Engineering and Physical Sciences Research Council",
+          "ror": "https://ror.org/0439y7842"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 44,
+      "referenced_works": [
+        "https://openalex.org/W1828959287",
+        "https://openalex.org/W2000018540",
+        "https://openalex.org/W2032952916",
+        "https://openalex.org/W2095705004",
+        "https://openalex.org/W2154560648",
+        "https://openalex.org/W2194775991",
+        "https://openalex.org/W2286929393",
+        "https://openalex.org/W2626778328",
+        "https://openalex.org/W2762516940",
+        "https://openalex.org/W2771565023",
+        "https://openalex.org/W2780504016",
+        "https://openalex.org/W2789790972",
+        "https://openalex.org/W2792764867",
+        "https://openalex.org/W2810093868",
+        "https://openalex.org/W2886175257",
+        "https://openalex.org/W2897279290",
+        "https://openalex.org/W2903615051",
+        "https://openalex.org/W2922306207",
+        "https://openalex.org/W2957988017",
+        "https://openalex.org/W2964121744",
+        "https://openalex.org/W2964902931",
+        "https://openalex.org/W2997757557",
+        "https://openalex.org/W3012075351",
+        "https://openalex.org/W3016438359",
+        "https://openalex.org/W3016570539",
+        "https://openalex.org/W3034972043",
+        "https://openalex.org/W3036397853",
+        "https://openalex.org/W3040708579",
+        "https://openalex.org/W3057127347",
+        "https://openalex.org/W3088103731",
+        "https://openalex.org/W3094502228",
+        "https://openalex.org/W3096459816",
+        "https://openalex.org/W3127569604",
+        "https://openalex.org/W3128837493",
+        "https://openalex.org/W3154414470",
+        "https://openalex.org/W3155363590",
+        "https://openalex.org/W3164764572",
+        "https://openalex.org/W3175561862",
+        "https://openalex.org/W4200134328",
+        "https://openalex.org/W4213025374",
+        "https://openalex.org/W4213350709",
+        "https://openalex.org/W4225541666",
+        "https://openalex.org/W4226322849",
+        "https://openalex.org/W4229078502"
+      ],
+      "related_works": [
+        "https://openalex.org/W7151938358",
+        "https://openalex.org/W7167626012",
+        "https://openalex.org/W4293168891",
+        "https://openalex.org/W7211886076",
+        "https://openalex.org/W7155096104",
+        "https://openalex.org/W7168285921",
+        "https://openalex.org/W7084034572",
+        "https://openalex.org/W4283794494",
+        "https://openalex.org/W4416136600",
+        "https://openalex.org/W7161041932"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4307059211",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 20
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 15
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 8
+        }
+      ],
+      "updated_date": "2026-12-01T09:48:08.866793",
+      "created_date": "2022-10-23T00:00:00"
+    }
+  },
+  {
+    "doi": "10.1016/j.est.2025.118078",
+    "title": "Mechanically induced thermal runaway severity analysis of Li-ion batteries and continuous energy release monitoring",
+    "year": 2025,
+    "abstract": null,
+    "raw": {
+      "id": "https://openalex.org/W4413469330",
+      "doi": "https://doi.org/10.1016/j.est.2025.118078",
+      "title": "Mechanically induced thermal runaway severity analysis of Li-ion batteries and continuous energy release monitoring",
+      "display_name": "Mechanically induced thermal runaway severity analysis of Li-ion batteries and continuous energy release monitoring",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-08-15",
+      "ids": {
+        "openalex": "https://openalex.org/W4413469330",
+        "doi": "https://doi.org/10.1016/j.est.2025.118078"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1016/j.est.2025.118078",
+        "doi": "https://doi.org/10.1016/j.est.2025.118078",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.est.2025.118078",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S2764865925",
+          "display_name": "Journal of Energy Storage",
+          "issn_l": "2352-152X",
+          "issn": [
+            "2352-152X",
+            "2352-1538"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-2",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Energy Storage",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4413469330"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5113632363",
+            "display_name": "Lanchao Lin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1289243028",
+              "display_name": "Oak Ridge National Laboratory",
+              "ror": "https://ror.org/01qz5mb56",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1289243028",
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I39565521",
+                "https://openalex.org/I4210159294"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "L. Lin",
+          "raw_affiliation_strings": [
+            "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA",
+              "institution_ids": [
+                "https://openalex.org/I1289243028"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5119020577",
+            "display_name": "Kathleen Hartono",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-9204-3087",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-9204-3087"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I200719446",
+              "display_name": "Vanderbilt University",
+              "ror": "https://ror.org/02vm5rt34",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I200719446"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "K. Hartono",
+          "raw_affiliation_strings": [
+            "Vanderbilt University, Nashville, TN 37235, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Vanderbilt University, Nashville, TN 37235, USA",
+              "institution_ids": [
+                "https://openalex.org/I200719446"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Y. Ko",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Y. Ko",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology, Cambridge, MA 02139, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA 02139, USA",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5031251435",
+            "display_name": "Rahul Mallela",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7921-8517",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7921-8517"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1289243028",
+              "display_name": "Oak Ridge National Laboratory",
+              "ror": "https://ror.org/01qz5mb56",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1289243028",
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I39565521",
+                "https://openalex.org/I4210159294"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R. Mallela",
+          "raw_affiliation_strings": [
+            "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA",
+              "institution_ids": [
+                "https://openalex.org/I1289243028"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5050031753",
+            "display_name": "Yash Samantaray",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9141-6305",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9141-6305"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Y. Samantaray",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology, Cambridge, MA 02139, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA 02139, USA",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054370242",
+            "display_name": "Hugo Bouteiller",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-2132-2962",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-2132-2962"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1289243028",
+              "display_name": "Oak Ridge National Laboratory",
+              "ror": "https://ror.org/01qz5mb56",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1289243028",
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I39565521",
+                "https://openalex.org/I4210159294"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "H. Bouteiller",
+          "raw_affiliation_strings": [
+            "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA",
+              "institution_ids": [
+                "https://openalex.org/I1289243028"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070486479",
+            "display_name": "Martin Z. Bazant",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8200-4501",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8200-4501"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M.Z. Bazant",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology, Cambridge, MA 02139, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA 02139, USA",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5047398944",
+            "display_name": "Hao Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-8929-2559",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-8929-2559"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1289243028",
+              "display_name": "Oak Ridge National Laboratory",
+              "ror": "https://ror.org/01qz5mb56",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1289243028",
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I39565521",
+                "https://openalex.org/I4210159294"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "H. Wang",
+          "raw_affiliation_strings": [
+            "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Material Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN 37831, USA",
+              "institution_ids": [
+                "https://openalex.org/I1289243028"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 3,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5047398944"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I1289243028"
+      ],
+      "apc_list": {
+        "value": 3560,
+        "currency": "USD",
+        "value_usd": 3560
+      },
+      "apc_paid": null,
+      "fwci": 1.6561,
+      "has_fulltext": false,
+      "cited_by_count": 10,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.81557357,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 95,
+        "max": 96
+      },
+      "biblio": {
+        "volume": "133",
+        "issue": null,
+        "first_page": "118078",
+        "last_page": "118078"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10663",
+        "display_name": "Battery Modeling and Management",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2203",
+          "display_name": "Automotive Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10663",
+          "display_name": "Battery Modeling and Management",
+          "score": 1.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2203",
+            "display_name": "Automotive Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10018",
+          "display_name": "Lithium- and Sodium-Ion Battery Electrodes",
+          "score": 9.999999747378752e-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2208",
+            "display_name": "Electrical and Electronic Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12358",
+          "display_name": "Thermal and Kinetic Analysis",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2505",
+            "display_name": "Materials Chemistry"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/25",
+            "display_name": "Materials Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/lithium-ion-batteries",
+          "display_name": "lithium-ion batteries",
+          "score": 0.9739999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-runaway",
+          "display_name": "thermal runaway",
+          "score": 0.9610000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/internal-short-circuit",
+          "display_name": "internal short circuit",
+          "score": 0.9179999828338623
+        },
+        {
+          "id": "https://openalex.org/keywords/state-of-charge",
+          "display_name": "state of charge",
+          "score": 0.9459999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/acoustic-emission",
+          "display_name": "acoustic emission",
+          "score": 0.49000000953674316
+        },
+        {
+          "id": "https://openalex.org/keywords/infrared-thermography",
+          "display_name": "infrared thermography",
+          "score": 0.6600000262260437
+        },
+        {
+          "id": "https://openalex.org/keywords/battery-safety",
+          "display_name": "battery safety",
+          "score": 0.7720000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-runaway-prediction",
+          "display_name": "thermal runaway prediction",
+          "score": 0.6880000233650208
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C72688512",
+          "wikidata": "https://www.wikidata.org/wiki/Q908282",
+          "display_name": "Thermal runaway",
+          "level": 4,
+          "score": 0.9317516088485718
+        },
+        {
+          "id": "https://openalex.org/C116915560",
+          "wikidata": "https://www.wikidata.org/wiki/Q83504",
+          "display_name": "Nuclear engineering",
+          "level": 1,
+          "score": 0.5769686698913574
+        },
+        {
+          "id": "https://openalex.org/C145148216",
+          "wikidata": "https://www.wikidata.org/wiki/Q36496",
+          "display_name": "Ion",
+          "level": 2,
+          "score": 0.47389498353004456
+        },
+        {
+          "id": "https://openalex.org/C186370098",
+          "wikidata": "https://www.wikidata.org/wiki/Q442787",
+          "display_name": "Energy (signal processing)",
+          "level": 2,
+          "score": 0.46695953607559204
+        },
+        {
+          "id": "https://openalex.org/C2776902269",
+          "wikidata": "https://www.wikidata.org/wiki/Q5165493",
+          "display_name": "Continuous monitoring",
+          "level": 2,
+          "score": 0.4562574028968811
+        },
+        {
+          "id": "https://openalex.org/C204530211",
+          "wikidata": "https://www.wikidata.org/wiki/Q752823",
+          "display_name": "Thermal",
+          "level": 2,
+          "score": 0.453212708234787
+        },
+        {
+          "id": "https://openalex.org/C192562407",
+          "wikidata": "https://www.wikidata.org/wiki/Q228736",
+          "display_name": "Materials science",
+          "level": 0,
+          "score": 0.44341424107551575
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.4066627025604248
+        },
+        {
+          "id": "https://openalex.org/C77595967",
+          "wikidata": "https://www.wikidata.org/wiki/Q3151013",
+          "display_name": "Forensic engineering",
+          "level": 1,
+          "score": 0.323744535446167
+        },
+        {
+          "id": "https://openalex.org/C185592680",
+          "wikidata": "https://www.wikidata.org/wiki/Q2329",
+          "display_name": "Chemistry",
+          "level": 0,
+          "score": 0.2492489218711853
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.24240997433662415
+        },
+        {
+          "id": "https://openalex.org/C555008776",
+          "wikidata": "https://www.wikidata.org/wiki/Q267298",
+          "display_name": "Battery (electricity)",
+          "level": 3,
+          "score": 0.23590540885925293
+        },
+        {
+          "id": "https://openalex.org/C121332964",
+          "wikidata": "https://www.wikidata.org/wiki/Q413",
+          "display_name": "Physics",
+          "level": 0,
+          "score": 0.21228212118148804
+        },
+        {
+          "id": "https://openalex.org/C97355855",
+          "wikidata": "https://www.wikidata.org/wiki/Q11473",
+          "display_name": "Thermodynamics",
+          "level": 1,
+          "score": 0.19411227107048035
+        },
+        {
+          "id": "https://openalex.org/C163258240",
+          "wikidata": "https://www.wikidata.org/wiki/Q25342",
+          "display_name": "Power (physics)",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C178790620",
+          "wikidata": "https://www.wikidata.org/wiki/Q11351",
+          "display_name": "Organic chemistry",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C62520636",
+          "wikidata": "https://www.wikidata.org/wiki/Q944",
+          "display_name": "Quantum mechanics",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C21547014",
+          "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+          "display_name": "Operations management",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1016/j.est.2025.118078",
+          "doi": "https://doi.org/10.1016/j.est.2025.118078",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1016/j.est.2025.118078",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S2764865925",
+            "display_name": "Journal of Energy Storage",
+            "issn_l": "2352-152X",
+            "issn": [
+              "2352-152X",
+              "2352-1538"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "dongbi-c",
+              "jufo-2",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Energy Storage",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Affordable and clean energy",
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.8485000133514404
+        },
+        {
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.5378999710083008
+        },
+        {
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3",
+          "score": 0.428600013256073
+        }
+      ],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G1645119126",
+          "display_name": null,
+          "funder_award_id": "AC05-00OR22725",
+          "funder_id": "https://openalex.org/F4320306084",
+          "funder_display_name": "U.S. Department of Energy"
+        },
+        {
+          "id": "https://openalex.org/G166562317",
+          "display_name": null,
+          "funder_award_id": "DE-AC05- 00OR22725",
+          "funder_id": "https://openalex.org/F4320306250",
+          "funder_display_name": "Battelle"
+        },
+        {
+          "id": "https://openalex.org/G203625172",
+          "display_name": null,
+          "funder_award_id": "DE--AC05--00OR22725",
+          "funder_id": "https://openalex.org/F4320306084",
+          "funder_display_name": "U.S. Department of Energy"
+        },
+        {
+          "id": "https://openalex.org/G2757267231",
+          "display_name": null,
+          "funder_award_id": "AC05-00OR22725",
+          "funder_id": "https://openalex.org/F4320306250",
+          "funder_display_name": "Battelle"
+        },
+        {
+          "id": "https://openalex.org/G3184558735",
+          "display_name": null,
+          "funder_award_id": "DE‐AC05 00OR22725",
+          "funder_id": "https://openalex.org/F4320333916",
+          "funder_display_name": "Office of Electricity"
+        },
+        {
+          "id": "https://openalex.org/G4423657506",
+          "display_name": null,
+          "funder_award_id": "AC05-00OR22725",
+          "funder_id": "https://openalex.org/F4320338287",
+          "funder_display_name": "Oak Ridge National Laboratory"
+        },
+        {
+          "id": "https://openalex.org/G675320460",
+          "display_name": null,
+          "funder_award_id": "DE-AC05-00OR22725",
+          "funder_id": "https://openalex.org/F4320338287",
+          "funder_display_name": "Oak Ridge National Laboratory"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320306084",
+          "display_name": "U.S. Department of Energy",
+          "ror": "https://ror.org/01bj3aw27"
+        },
+        {
+          "id": "https://openalex.org/F4320306250",
+          "display_name": "Battelle",
+          "ror": "https://ror.org/01h5tnr73"
+        },
+        {
+          "id": "https://openalex.org/F4320333916",
+          "display_name": "Office of Electricity",
+          "ror": null
+        },
+        {
+          "id": "https://openalex.org/F4320338287",
+          "display_name": "Oak Ridge National Laboratory",
+          "ror": "https://ror.org/01qz5mb56"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 37,
+      "referenced_works": [
+        "https://openalex.org/W2011867250",
+        "https://openalex.org/W2032952916",
+        "https://openalex.org/W2071189447",
+        "https://openalex.org/W2079548648",
+        "https://openalex.org/W2083685007",
+        "https://openalex.org/W2184081731",
+        "https://openalex.org/W2340903207",
+        "https://openalex.org/W2506114541",
+        "https://openalex.org/W2800386741",
+        "https://openalex.org/W2800653691",
+        "https://openalex.org/W2981399234",
+        "https://openalex.org/W3016020614",
+        "https://openalex.org/W3036785079",
+        "https://openalex.org/W3116578724",
+        "https://openalex.org/W3127891378",
+        "https://openalex.org/W3180164426",
+        "https://openalex.org/W3205569309",
+        "https://openalex.org/W3217081102",
+        "https://openalex.org/W4214942905",
+        "https://openalex.org/W4315465193",
+        "https://openalex.org/W4319316037",
+        "https://openalex.org/W4379384589",
+        "https://openalex.org/W4387859863",
+        "https://openalex.org/W4388742212",
+        "https://openalex.org/W4393145580",
+        "https://openalex.org/W4399612010",
+        "https://openalex.org/W4399979958",
+        "https://openalex.org/W4400065731",
+        "https://openalex.org/W4401242875",
+        "https://openalex.org/W4401458779",
+        "https://openalex.org/W4401598459",
+        "https://openalex.org/W4402170638",
+        "https://openalex.org/W4402963730",
+        "https://openalex.org/W4403243770",
+        "https://openalex.org/W4403660246",
+        "https://openalex.org/W4403967154",
+        "https://openalex.org/W4414013190"
+      ],
+      "related_works": [
+        "https://openalex.org/W6943835279",
+        "https://openalex.org/W4399612010",
+        "https://openalex.org/W4319316037",
+        "https://openalex.org/W4412509583",
+        "https://openalex.org/W4401839445",
+        "https://openalex.org/W3049330639",
+        "https://openalex.org/W2954335419",
+        "https://openalex.org/W4394808552",
+        "https://openalex.org/W7147085703"
+      ],
+      "abstract_inverted_index": null,
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413469330",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-24T14:10:38.155754",
+      "created_date": "2025-10-10T00:00:00"
+    }
+  },
+  {
+    "doi": "10.1049/ein2.70004",
+    "title": "Multimodal Sensing‐Driven Intelligent Disassembly System for Power Batteries: A Collaborative Architecture of Localisation‐Early Warning‐Control Based on Deep Learning",
+    "year": 2025,
+    "abstract": "Driven by green energy advancements and system integration, the surge in retired lithium‐ion batteries from electric vehicles has intensified battery recycling challenges. Traditional crushing methods suffer from low material purity, limited economic value, and environmental pollution, necessitating advanced, eco‐friendly recycling technologies. Fine disassembly, an emerging low‐carbon approach, enhances resource recovery but faces stability and safety challenges due to the diversity of power batteries. This study innovatively applies deep learning to fine disassembly, employing the YOLOv8s model for precise cell localisation and counting, an LSTM‐thermal infrared mechanism for fire risk prediction during cutting, and image segmentation for optimised electrode winding control. These methods address battery complexity, offering intelligent, safe solutions for disassembly, improving recycling efficiency, and advancing green energy systems and environmental sustainability.",
+    "raw": {
+      "id": "https://openalex.org/W4412457347",
+      "doi": "https://doi.org/10.1049/ein2.70004",
+      "title": "Multimodal Sensing‐Driven Intelligent Disassembly System for Power Batteries: A Collaborative Architecture of Localisation‐Early Warning‐Control Based on Deep Learning",
+      "display_name": "Multimodal Sensing‐Driven Intelligent Disassembly System for Power Batteries: A Collaborative Architecture of Localisation‐Early Warning‐Control Based on Deep Learning",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-07-01",
+      "ids": {
+        "openalex": "https://openalex.org/W4412457347",
+        "doi": "https://doi.org/10.1049/ein2.70004"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1049/ein2.70004",
+        "doi": "https://doi.org/10.1049/ein2.70004",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1049/ein2.70004",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/ein2.70004",
+        "source": {
+          "id": "https://openalex.org/S4404660626",
+          "display_name": "Energy internet.",
+          "issn_l": "2995-2166",
+          "issn": [
+            "2995-2166",
+            "2995-5610"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1",
+            "oarl"
+          ],
+          "host_organization": "https://openalex.org/P4310311714",
+          "host_organization_name": "Institution of Engineering and Technology",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311714"
+          ],
+          "host_organization_lineage_names": [
+            "Institution of Engineering and Technology"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Energy Internet",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4412457347"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/ein2.70004",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062561595",
+            "display_name": "Wenhong Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0641-3792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0641-3792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157507598",
+              "display_name": "Shenyang University of Technology",
+              "ror": "https://ror.org/00d7f8730",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157507598"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
+          "raw_author_name": "Wenhong Wang",
+          "raw_affiliation_strings": [
+            "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China",
+            "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China",
+              "institution_ids": [
+                "https://openalex.org/I157507598"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5104267231",
+            "display_name": "Xiangpu Meng",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-3090-5750",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-3090-5750"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157507598",
+              "display_name": "Shenyang University of Technology",
+              "ror": "https://ror.org/00d7f8730",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157507598"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing – original draft"
+            }
+          ],
+          "raw_author_name": "Xiangpu Meng",
+          "raw_affiliation_strings": [
+            "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China",
+            "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-3090-5750",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China",
+              "institution_ids": [
+                "https://openalex.org/I157507598"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019721460",
+            "display_name": "Shuo Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5196-8538",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5196-8538"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/data-curation",
+              "display_name": "Data curation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing – original draft"
+            }
+          ],
+          "raw_author_name": "Shuo Li",
+          "raw_affiliation_strings": [
+            "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5009064641",
+            "display_name": "Cheng Luo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0524-5886",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0524-5886"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I48780066",
+              "display_name": "Shenyang University of Chemical Technology",
+              "ror": "https://ror.org/03dbpdh75",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I48780066"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/data-curation",
+              "display_name": "Data curation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
+          "raw_author_name": "Cheng Luo",
+          "raw_affiliation_strings": [
+            "College of Information Engineering, Shenyang University of Chemical Technology, Shenyang, China",
+            "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Information Engineering, Shenyang University of Chemical Technology, Shenyang, China",
+              "institution_ids": [
+                "https://openalex.org/I48780066"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089023903",
+            "display_name": "Zhijia Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7173-2036",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7173-2036"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157507598",
+              "display_name": "Shenyang University of Technology",
+              "ror": "https://ror.org/00d7f8730",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157507598"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            }
+          ],
+          "raw_author_name": "Zhijia Zhang",
+          "raw_affiliation_strings": [
+            "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China",
+              "institution_ids": [
+                "https://openalex.org/I157507598"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065226110",
+            "display_name": "Meina Zhai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8914-1541",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8914-1541"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157507598",
+              "display_name": "Shenyang University of Technology",
+              "ror": "https://ror.org/00d7f8730",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157507598"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
+          "raw_author_name": "Meina Zhai",
+          "raw_affiliation_strings": [
+            "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Artificial Intelligence, Shenyang University of Technology, Shenyang, China",
+              "institution_ids": [
+                "https://openalex.org/I157507598"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101547171",
+            "display_name": "Mingzhe Yuan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3237-6689",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3237-6689"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
+          "raw_author_name": "Mingzhe Yuan",
+          "raw_affiliation_strings": [
+            "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": null,
+            "display_name": "Dunxin Huang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            }
+          ],
+          "raw_author_name": "Dunxin Huang",
+          "raw_affiliation_strings": [
+            "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Guangzhou Industrial Intelligence Research Institute, Guangzhou, China",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5089023903"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I157507598"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.1754,
+      "has_fulltext": true,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.37709539,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 69,
+        "max": 79
+      },
+      "biblio": {
+        "volume": "2",
+        "issue": "2",
+        "first_page": "184",
+        "last_page": "193"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10663",
+        "display_name": "Battery Modeling and Management",
+        "score": 0.4480000138282776,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2203",
+          "display_name": "Automotive Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10663",
+          "display_name": "Battery Modeling and Management",
+          "score": 0.4480000138282776,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2203",
+            "display_name": "Automotive Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11091",
+          "display_name": "Extraction and Separation Processes",
+          "score": 0.2953999936580658,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2506",
+            "display_name": "Metals and Alloys"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/25",
+            "display_name": "Materials Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10036",
+          "display_name": "Advanced Neural Network Applications",
+          "score": 0.16349999606609344,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1707",
+            "display_name": "Computer Vision and Pattern Recognition"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/lithium-ion-battery-recycling",
+          "display_name": "lithium-ion battery recycling",
+          "score": 0.7670000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/electric-vehicle-batteries",
+          "display_name": "electric vehicle batteries",
+          "score": 0.8149999976158142
+        },
+        {
+          "id": "https://openalex.org/keywords/cell-counting",
+          "display_name": "cell counting",
+          "score": 0.7879999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/yolov8",
+          "display_name": "YOLOv8",
+          "score": 0.8460000157356262
+        },
+        {
+          "id": "https://openalex.org/keywords/lstm",
+          "display_name": "LSTM",
+          "score": 0.9359999895095825
+        },
+        {
+          "id": "https://openalex.org/keywords/image-segmentation",
+          "display_name": "image segmentation",
+          "score": 0.953000009059906
+        },
+        {
+          "id": "https://openalex.org/keywords/multimodal-sensing",
+          "display_name": "multimodal sensing",
+          "score": 0.7210000157356262
+        },
+        {
+          "id": "https://openalex.org/keywords/deep-learning",
+          "display_name": "deep learning",
+          "score": 0.46700000762939453
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C123657996",
+          "wikidata": "https://www.wikidata.org/wiki/Q12271",
+          "display_name": "Architecture",
+          "level": 2,
+          "score": 0.7176935076713562
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.5590620040893555
+        },
+        {
+          "id": "https://openalex.org/C2775924081",
+          "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+          "display_name": "Control (management)",
+          "level": 2,
+          "score": 0.5200690627098083
+        },
+        {
+          "id": "https://openalex.org/C201995342",
+          "wikidata": "https://www.wikidata.org/wiki/Q682496",
+          "display_name": "Systems engineering",
+          "level": 1,
+          "score": 0.48220717906951904
+        },
+        {
+          "id": "https://openalex.org/C29825287",
+          "wikidata": "https://www.wikidata.org/wiki/Q1427940",
+          "display_name": "Warning system",
+          "level": 2,
+          "score": 0.4653039574623108
+        },
+        {
+          "id": "https://openalex.org/C118524514",
+          "wikidata": "https://www.wikidata.org/wiki/Q173212",
+          "display_name": "Computer architecture",
+          "level": 1,
+          "score": 0.38104772567749023
+        },
+        {
+          "id": "https://openalex.org/C149635348",
+          "wikidata": "https://www.wikidata.org/wiki/Q193040",
+          "display_name": "Embedded system",
+          "level": 1,
+          "score": 0.37045490741729736
+        },
+        {
+          "id": "https://openalex.org/C107457646",
+          "wikidata": "https://www.wikidata.org/wiki/Q207434",
+          "display_name": "Human–computer interaction",
+          "level": 1,
+          "score": 0.3619563579559326
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.34574055671691895
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.33990979194641113
+        },
+        {
+          "id": "https://openalex.org/C76155785",
+          "wikidata": "https://www.wikidata.org/wiki/Q418",
+          "display_name": "Telecommunications",
+          "level": 1,
+          "score": 0.11664590239524841
+        },
+        {
+          "id": "https://openalex.org/C153349607",
+          "wikidata": "https://www.wikidata.org/wiki/Q36649",
+          "display_name": "Visual arts",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C142362112",
+          "wikidata": "https://www.wikidata.org/wiki/Q735",
+          "display_name": "Art",
+          "level": 0,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1049/ein2.70004",
+          "doi": "https://doi.org/10.1049/ein2.70004",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1049/ein2.70004",
+          "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/ein2.70004",
+          "source": {
+            "id": "https://openalex.org/S4404660626",
+            "display_name": "Energy internet.",
+            "issn_l": "2995-2166",
+            "issn": [
+              "2995-2166",
+              "2995-5610"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "norway-1",
+              "oarl"
+            ],
+            "host_organization": "https://openalex.org/P4310311714",
+            "host_organization_name": "Institution of Engineering and Technology",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311714"
+            ],
+            "host_organization_lineage_names": [
+              "Institution of Engineering and Technology"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Energy Internet",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1049/ein2.70004",
+        "doi": "https://doi.org/10.1049/ein2.70004",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1049/ein2.70004",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/ein2.70004",
+        "source": {
+          "id": "https://openalex.org/S4404660626",
+          "display_name": "Energy internet.",
+          "issn_l": "2995-2166",
+          "issn": [
+            "2995-2166",
+            "2995-5610"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1",
+            "oarl"
+          ],
+          "host_organization": "https://openalex.org/P4310311714",
+          "host_organization_name": "Institution of Engineering and Technology",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311714"
+          ],
+          "host_organization_lineage_names": [
+            "Institution of Engineering and Technology"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Energy Internet",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "id": "https://metadata.un.org/sdg/12",
+          "display_name": "Responsible consumption and production",
+          "score": 1.0
+        },
+        {
+          "id": "https://metadata.un.org/sdg/7",
+          "display_name": "Affordable and clean energy",
+          "score": 0.9853000044822693
+        },
+        {
+          "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
+          "score": 0.8970999717712402
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4412457347.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4412457347.grobid-xml"
+      },
+      "referenced_works_count": 23,
+      "referenced_works": [
+        "https://openalex.org/W639708223",
+        "https://openalex.org/W2064675550",
+        "https://openalex.org/W2626778328",
+        "https://openalex.org/W2996331899",
+        "https://openalex.org/W3034742259",
+        "https://openalex.org/W3046180766",
+        "https://openalex.org/W3135422058",
+        "https://openalex.org/W3138516171",
+        "https://openalex.org/W3148608221",
+        "https://openalex.org/W3194456590",
+        "https://openalex.org/W4200532221",
+        "https://openalex.org/W4293094477",
+        "https://openalex.org/W4307815398",
+        "https://openalex.org/W4319765265",
+        "https://openalex.org/W4362672763",
+        "https://openalex.org/W4386913955",
+        "https://openalex.org/W4392867455",
+        "https://openalex.org/W4401579933",
+        "https://openalex.org/W4401581350",
+        "https://openalex.org/W4402217250",
+        "https://openalex.org/W4402858738",
+        "https://openalex.org/W4405735550",
+        "https://openalex.org/W4406764110"
+      ],
+      "related_works": [
+        "https://openalex.org/W4410394656",
+        "https://openalex.org/W4224266165",
+        "https://openalex.org/W4388911813",
+        "https://openalex.org/W6927341132",
+        "https://openalex.org/W4407584197",
+        "https://openalex.org/W7204174214",
+        "https://openalex.org/W4220753928",
+        "https://openalex.org/W4407750698",
+        "https://openalex.org/W4407586972",
+        "https://openalex.org/W4414343935"
+      ],
+      "abstract_inverted_index": {
+        "Driven": [
+          0
+        ],
+        "by": [
+          1
+        ],
+        "green": [
+          2,
+          116
+        ],
+        "energy": [
+          3,
+          117
+        ],
+        "advancements": [
+          4
+        ],
+        "and": [
+          5,
+          33,
+          53,
+          80,
+          92,
+          114,
+          119
+        ],
+        "system": [
+          6
+        ],
+        "integration,": [
+          7
+        ],
+        "the": [
+          8,
+          58,
+          73
+        ],
+        "surge": [
+          9
+        ],
+        "in": [
+          10
+        ],
+        "retired": [
+          11
+        ],
+        "lithium‐ion": [
+          12
+        ],
+        "batteries": [
+          13
+        ],
+        "from": [
+          14,
+          26
+        ],
+        "electric": [
+          15
+        ],
+        "vehicles": [
+          16
+        ],
+        "has": [
+          17
+        ],
+        "intensified": [
+          18
+        ],
+        "battery": [
+          19,
+          103
+        ],
+        "recycling": [
+          20,
+          39,
+          112
+        ],
+        "challenges.": [
+          21
+        ],
+        "Traditional": [
+          22
+        ],
+        "crushing": [
+          23
+        ],
+        "methods": [
+          24,
+          101
+        ],
+        "suffer": [
+          25
+        ],
+        "low": [
+          27
+        ],
+        "material": [
+          28
+        ],
+        "purity,": [
+          29
+        ],
+        "limited": [
+          30
+        ],
+        "economic": [
+          31
+        ],
+        "value,": [
+          32
+        ],
+        "environmental": [
+          34,
+          120
+        ],
+        "pollution,": [
+          35
+        ],
+        "necessitating": [
+          36
+        ],
+        "advanced,": [
+          37
+        ],
+        "eco‐friendly": [
+          38
+        ],
+        "technologies.": [
+          40
+        ],
+        "Fine": [
+          41
+        ],
+        "disassembly,": [
+          42,
+          71,
+          110
+        ],
+        "an": [
+          43,
+          82
+        ],
+        "emerging": [
+          44
+        ],
+        "low‐carbon": [
+          45
+        ],
+        "approach,": [
+          46
+        ],
+        "enhances": [
+          47
+        ],
+        "resource": [
+          48
+        ],
+        "recovery": [
+          49
+        ],
+        "but": [
+          50
+        ],
+        "faces": [
+          51
+        ],
+        "stability": [
+          52
+        ],
+        "safety": [
+          54
+        ],
+        "challenges": [
+          55
+        ],
+        "due": [
+          56
+        ],
+        "to": [
+          57,
+          69
+        ],
+        "diversity": [
+          59
+        ],
+        "of": [
+          60
+        ],
+        "power": [
+          61
+        ],
+        "batteries.": [
+          62
+        ],
+        "This": [
+          63
+        ],
+        "study": [
+          64
+        ],
+        "innovatively": [
+          65
+        ],
+        "applies": [
+          66
+        ],
+        "deep": [
+          67
+        ],
+        "learning": [
+          68
+        ],
+        "fine": [
+          70
+        ],
+        "employing": [
+          72
+        ],
+        "YOLOv8s": [
+          74
+        ],
+        "model": [
+          75
+        ],
+        "for": [
+          76,
+          86,
+          95,
+          109
+        ],
+        "precise": [
+          77
+        ],
+        "cell": [
+          78
+        ],
+        "localisation": [
+          79
+        ],
+        "counting,": [
+          81
+        ],
+        "LSTM‐thermal": [
+          83
+        ],
+        "infrared": [
+          84
+        ],
+        "mechanism": [
+          85
+        ],
+        "fire": [
+          87
+        ],
+        "risk": [
+          88
+        ],
+        "prediction": [
+          89
+        ],
+        "during": [
+          90
+        ],
+        "cutting,": [
+          91
+        ],
+        "image": [
+          93
+        ],
+        "segmentation": [
+          94
+        ],
+        "optimised": [
+          96
+        ],
+        "electrode": [
+          97
+        ],
+        "winding": [
+          98
+        ],
+        "control.": [
+          99
+        ],
+        "These": [
+          100
+        ],
+        "address": [
+          102
+        ],
+        "complexity,": [
+          104
+        ],
+        "offering": [
+          105
+        ],
+        "intelligent,": [
+          106
+        ],
+        "safe": [
+          107
+        ],
+        "solutions": [
+          108
+        ],
+        "improving": [
+          111
+        ],
+        "efficiency,": [
+          113
+        ],
+        "advancing": [
+          115
+        ],
+        "systems": [
+          118
+        ],
+        "sustainability.": [
+          121
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412457347",
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2025-10-10T00:00:00"
+    }
+  },
+  {
+    "doi": "10.3390/safety12040100",
+    "title": "Implementation and Operational Evaluation of Integrated Thermal Detection and Alarm Logic for Lithium-Ion Battery Storage: An Industrial Case Study",
+    "year": 2026,
+    "abstract": "The increasing deployment of lithium-ion batteries in electromobility, industrial logistics, and stationary energy storage systems has introduced new operational safety challenges associated with thermal runaway, fire development, and the release of hazardous substances. Although significant attention has been devoted to battery design and fire suppression technologies, less emphasis has been placed on the development of integrated monitoring systems capable of identifying abnormal thermal behaviour during routine storage and handling operations. This paper presents an operational framework for the early detection of thermal anomalies in lithium-ion battery storage facilities based on the integration of thermal imaging technology, multi-level alarm logic, automated notification processes, and predefined response procedures. The proposed framework was developed using a risk-based approach and implemented within an industrial environment where lithium-ion batteries and battery modules are routinely stored and handled. The methodology included hazard identification, determination of critical monitoring zones, configuration of thermal detection devices, establishment of alarm thresholds, and integration with existing fire protection infrastructure. Particular attention was devoted to ensuring rapid identification, localization, verification, and escalation of abnormal thermal conditions before the occurrence of visible fire manifestations. The implemented monitoring framework comprised a total of 21 thermal imaging cameras, including four fixed radiometric thermal imaging cameras and seventeen local thermal monitoring cameras, covering five risk-prioritized monitoring zones within an industrial lithium-ion battery storage facility. During operational deployment, the system recorded 21 Yellow Alerts, 6 Red Alerts, and 4 false alarms, with an average response time of 4.2 min. Experimental verification further demonstrated that, although directly exposed battery modules were measured at approximately 60 °C, enclosure within the battery pack significantly attenuated the externally detectable thermal signature, with surface temperatures decreasing to approximately 23–31 °C after prolonged enclosure. The results demonstrate that the proposed framework enables continuous operational monitoring, supports timely identification of abnormal thermal behaviour, and provides a structured basis for rapid decision-making and emergency response in industrial lithium-ion battery storage facilities. The integration of thermal monitoring with structured alarm management and response procedures creates a comprehensive safety chain that contributes to reducing the probability of delayed incident recognition. The presented approach provides practical guidance for industrial operators seeking to improve lithium-ion battery safety and may serve as a foundation for the future development of operational safety requirements for battery storage facilities. The principal contribution of this study is the documented implementation and operational evaluation of an integrated thermal monitoring and response system under routine automotive production conditions.",
+    "raw": {
+      "id": "https://openalex.org/W7171968160",
+      "doi": "https://doi.org/10.3390/safety12040100",
+      "title": "Implementation and Operational Evaluation of Integrated Thermal Detection and Alarm Logic for Lithium-Ion Battery Storage: An Industrial Case Study",
+      "display_name": "Implementation and Operational Evaluation of Integrated Thermal Detection and Alarm Logic for Lithium-Ion Battery Storage: An Industrial Case Study",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-07-31",
+      "ids": {
+        "openalex": "https://openalex.org/W7171968160",
+        "doi": "https://doi.org/10.3390/safety12040100"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3390/safety12040100",
+        "doi": "https://doi.org/10.3390/safety12040100",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/safety12040100",
+        "pdf_url": "https://www.mdpi.com/2313-576X/12/4/100/pdf?version=1785478144",
+        "source": {
+          "id": "https://openalex.org/S2738376968",
+          "display_name": "Safety",
+          "issn_l": "2313-576X",
+          "issn": [
+            "2313-576X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-20",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Safety",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7171968160"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://www.mdpi.com/2313-576X/12/4/100/pdf?version=1785478144",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5054456814",
+            "display_name": "Tomáš Jastrzembski",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-7333-1647",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-7333-1647"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I142208455",
+              "display_name": "VSB - Technical University of Ostrava",
+              "ror": "https://ror.org/05x8mcb75",
+              "country_code": "CZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142208455"
+              ]
+            }
+          ],
+          "countries": [
+            "CZ"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/data-curation",
+              "display_name": "Data curation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing – original draft"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
+          "raw_author_name": "Tomáš Jastrzembski",
+          "raw_affiliation_strings": [
+            "Faculty of Safety Engineering, VŠB TU Ostrava, U Lesa 868/34a, 73401 Karviná-4, Czech Republic"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0002-7333-1647",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Safety Engineering, VŠB TU Ostrava, U Lesa 868/34a, 73401 Karviná-4, Czech Republic",
+              "institution_ids": [
+                "https://openalex.org/I142208455"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5118381872",
+            "display_name": "Tomáš Pětvaldský",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0001-1453-0593",
+            "observed_orcids": [
+              "https://orcid.org/0009-0001-1453-0593"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I142208455",
+              "display_name": "VSB - Technical University of Ostrava",
+              "ror": "https://ror.org/05x8mcb75",
+              "country_code": "CZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142208455"
+              ]
+            }
+          ],
+          "countries": [
+            "CZ"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing – review & editing"
+            }
+          ],
+          "raw_author_name": "Tomáš Pětvaldský",
+          "raw_affiliation_strings": [
+            "Faculty of Safety Engineering, VŠB TU Ostrava, U Lesa 868/34a, 73401 Karviná-4, Czech Republic"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0001-1453-0593",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Safety Engineering, VŠB TU Ostrava, U Lesa 868/34a, 73401 Karviná-4, Czech Republic",
+              "institution_ids": [
+                "https://openalex.org/I142208455"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5031143268",
+            "display_name": "Aleš Bernatík",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2625-0441",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2625-0441"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I142208455",
+              "display_name": "VSB - Technical University of Ostrava",
+              "ror": "https://ror.org/05x8mcb75",
+              "country_code": "CZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142208455"
+              ]
+            }
+          ],
+          "countries": [
+            "CZ"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            }
+          ],
+          "raw_author_name": "Aleš Bernatík",
+          "raw_affiliation_strings": [
+            "Faculty of Safety Engineering, VŠB TU Ostrava, U Lesa 868/34a, 73401 Karviná-4, Czech Republic"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2625-0441",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Safety Engineering, VŠB TU Ostrava, U Lesa 868/34a, 73401 Karviná-4, Czech Republic",
+              "institution_ids": [
+                "https://openalex.org/I142208455"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5054456814"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I142208455"
+      ],
+      "apc_list": {
+        "value": 1800,
+        "currency": "CHF",
+        "value_usd": 2172
+      },
+      "apc_paid": {
+        "value": 1800,
+        "currency": "CHF",
+        "value_usd": 2172
+      },
+      "fwci": 0.0,
+      "has_fulltext": true,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": "12",
+        "issue": "4",
+        "first_page": "100",
+        "last_page": "100"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10663",
+        "display_name": "Battery Modeling and Management",
+        "score": 0.9911999702453613,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2203",
+          "display_name": "Automotive Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10663",
+          "display_name": "Battery Modeling and Management",
+          "score": 0.9911999702453613,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2203",
+            "display_name": "Automotive Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12597",
+          "display_name": "Fire Detection and Safety Systems",
+          "score": 0.0044999998062849045,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2213",
+            "display_name": "Safety, Risk, Reliability and Quality"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11317",
+          "display_name": "Fire dynamics and safety research",
+          "score": 0.0020000000949949026,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2213",
+            "display_name": "Safety, Risk, Reliability and Quality"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/lithium-ion-battery-storage",
+          "display_name": "lithium-ion battery storage",
+          "score": 0.8920000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-runaway",
+          "display_name": "thermal runaway",
+          "score": 0.8519999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/infrared-thermography",
+          "display_name": "infrared thermography",
+          "score": 0.6769999861717224
+        },
+        {
+          "id": "https://openalex.org/keywords/thermal-anomaly-detection",
+          "display_name": "thermal anomaly detection",
+          "score": 0.7459999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/fire-safety",
+          "display_name": "fire safety",
+          "score": 0.3619999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/battery-safety-monitoring",
+          "display_name": "battery safety monitoring",
+          "score": 0.5370000004768372
+        },
+        {
+          "id": "https://openalex.org/keywords/risk-based-approach",
+          "display_name": "risk-based approach",
+          "score": 0.7620000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/hazard-identification",
+          "display_name": "hazard identification",
+          "score": 0.656000018119812
+        },
+        {
+          "id": "https://openalex.org/keywords/emergency-procedures",
+          "display_name": "emergency procedures",
+          "score": 0.7360000014305115
+        },
+        {
+          "id": "https://openalex.org/keywords/automotive-production",
+          "display_name": "automotive production",
+          "score": 0.3889999985694885
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C555008776",
+          "wikidata": "https://www.wikidata.org/wiki/Q267298",
+          "display_name": "Battery (electricity)",
+          "level": 3,
+          "score": 0.7330999970436096
+        },
+        {
+          "id": "https://openalex.org/C105339364",
+          "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+          "display_name": "Software deployment",
+          "level": 2,
+          "score": 0.6668000221252441
+        },
+        {
+          "id": "https://openalex.org/C2779119184",
+          "wikidata": "https://www.wikidata.org/wiki/Q294350",
+          "display_name": "ALARM",
+          "level": 2,
+          "score": 0.6337000131607056
+        },
+        {
+          "id": "https://openalex.org/C2780836893",
+          "wikidata": "https://www.wikidata.org/wiki/Q19922674",
+          "display_name": "Fire detection",
+          "level": 2,
+          "score": 0.6000000238418579
+        },
+        {
+          "id": "https://openalex.org/C171146098",
+          "wikidata": "https://www.wikidata.org/wiki/Q124192",
+          "display_name": "Automotive engineering",
+          "level": 1,
+          "score": 0.5325999855995178
+        },
+        {
+          "id": "https://openalex.org/C200601418",
+          "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+          "display_name": "Reliability engineering",
+          "level": 1,
+          "score": 0.5289999842643738
+        },
+        {
+          "id": "https://openalex.org/C49261128",
+          "wikidata": "https://www.wikidata.org/wiki/Q1132455",
+          "display_name": "Hazard",
+          "level": 2,
+          "score": 0.45840001106262207
+        },
+        {
+          "id": "https://openalex.org/C2987755307",
+          "wikidata": "https://www.wikidata.org/wiki/Q2997557",
+          "display_name": "Fire hazard",
+          "level": 2,
+          "score": 0.4569000005722046
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.39730000495910645
+        },
+        {
+          "id": "https://openalex.org/C127413603",
+          "wikidata": "https://www.wikidata.org/wiki/Q11023",
+          "display_name": "Engineering",
+          "level": 0,
+          "score": 0.38440001010894775
+        },
+        {
+          "id": "https://openalex.org/C2775846686",
+          "wikidata": "https://www.wikidata.org/wiki/Q643012",
+          "display_name": "Condition monitoring",
+          "level": 2,
+          "score": 0.3831999897956848
+        },
+        {
+          "id": "https://openalex.org/C2776836416",
+          "wikidata": "https://www.wikidata.org/wiki/Q1364844",
+          "display_name": "False alarm",
+          "level": 2,
+          "score": 0.3749000132083893
+        },
+        {
+          "id": "https://openalex.org/C19527686",
+          "wikidata": "https://www.wikidata.org/wiki/Q1665453",
+          "display_name": "System integration",
+          "level": 2,
+          "score": 0.3734000027179718
+        },
+        {
+          "id": "https://openalex.org/C194739806",
+          "wikidata": "https://www.wikidata.org/wiki/Q66221",
+          "display_name": "Computer data storage",
+          "level": 2,
+          "score": 0.36340001225471497
+        },
+        {
+          "id": "https://openalex.org/C22507642",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069369",
+          "display_name": "Hazardous waste",
+          "level": 2,
+          "score": 0.3578000068664551
+        },
+        {
+          "id": "https://openalex.org/C2778508592",
+          "wikidata": "https://www.wikidata.org/wiki/Q420116",
+          "display_name": "Battery pack",
+          "level": 4,
+          "score": 0.3508000075817108
+        },
+        {
+          "id": "https://openalex.org/C79403827",
+          "wikidata": "https://www.wikidata.org/wiki/Q3988",
+          "display_name": "Real-time computing",
+          "level": 1,
+          "score": 0.3424000144004822
+        },
+        {
+          "id": "https://openalex.org/C2776902269",
+          "wikidata": "https://www.wikidata.org/wiki/Q5165493",
+          "display_name": "Continuous monitoring",
+          "level": 2,
+          "score": 0.32580000162124634
+        },
+        {
+          "id": "https://openalex.org/C204530211",
+          "wikidata": "https://www.wikidata.org/wiki/Q752823",
+          "display_name": "Thermal",
+          "level": 2,
+          "score": 0.3255999982357025
+        },
+        {
+          "id": "https://openalex.org/C194305327",
+          "wikidata": "https://www.wikidata.org/wiki/Q1022253",
+          "display_name": "Manual fire alarm activation",
+          "level": 3,
+          "score": 0.321399986743927
+        },
+        {
+          "id": "https://openalex.org/C201995342",
+          "wikidata": "https://www.wikidata.org/wiki/Q682496",
+          "display_name": "Systems engineering",
+          "level": 1,
+          "score": 0.3208000063896179
+        },
+        {
+          "id": "https://openalex.org/C183287310",
+          "wikidata": "https://www.wikidata.org/wiki/Q2142963",
+          "display_name": "Thermal energy storage",
+          "level": 2,
+          "score": 0.314300000667572
+        },
+        {
+          "id": "https://openalex.org/C94915269",
+          "wikidata": "https://www.wikidata.org/wiki/Q1834857",
+          "display_name": "Detector",
+          "level": 2,
+          "score": 0.29420000314712524
+        },
+        {
+          "id": "https://openalex.org/C3017997152",
+          "wikidata": "https://www.wikidata.org/wiki/Q814610",
+          "display_name": "Emergency response",
+          "level": 2,
+          "score": 0.29260000586509705
+        },
+        {
+          "id": "https://openalex.org/C159063594",
+          "wikidata": "https://www.wikidata.org/wiki/Q248382",
+          "display_name": "Ignition system",
+          "level": 2,
+          "score": 0.2865999937057495
+        },
+        {
+          "id": "https://openalex.org/C77052588",
+          "wikidata": "https://www.wikidata.org/wiki/Q644307",
+          "display_name": "Constant false alarm rate",
+          "level": 2,
+          "score": 0.2833999991416931
+        },
+        {
+          "id": "https://openalex.org/C50292345",
+          "wikidata": "https://www.wikidata.org/wiki/Q337724",
+          "display_name": "Lead–acid battery",
+          "level": 4,
+          "score": 0.28189998865127563
+        },
+        {
+          "id": "https://openalex.org/C149635348",
+          "wikidata": "https://www.wikidata.org/wiki/Q193040",
+          "display_name": "Embedded system",
+          "level": 1,
+          "score": 0.2808000147342682
+        },
+        {
+          "id": "https://openalex.org/C152745839",
+          "wikidata": "https://www.wikidata.org/wiki/Q5438153",
+          "display_name": "Fault detection and isolation",
+          "level": 3,
+          "score": 0.27399998903274536
+        },
+        {
+          "id": "https://openalex.org/C44154836",
+          "wikidata": "https://www.wikidata.org/wiki/Q45045",
+          "display_name": "Simulation",
+          "level": 1,
+          "score": 0.2669999897480011
+        },
+        {
+          "id": "https://openalex.org/C2777488183",
+          "wikidata": "https://www.wikidata.org/wiki/Q6900510",
+          "display_name": "Safety monitoring",
+          "level": 2,
+          "score": 0.2646999955177307
+        },
+        {
+          "id": "https://openalex.org/C3017944768",
+          "wikidata": "https://www.wikidata.org/wiki/Q1450463",
+          "display_name": "Poison control",
+          "level": 2,
+          "score": 0.260699987411499
+        },
+        {
+          "id": "https://openalex.org/C19012869",
+          "wikidata": "https://www.wikidata.org/wiki/Q578372",
+          "display_name": "Response time",
+          "level": 2,
+          "score": 0.25440001487731934
+        },
+        {
+          "id": "https://openalex.org/C39432304",
+          "wikidata": "https://www.wikidata.org/wiki/Q188847",
+          "display_name": "Environmental science",
+          "level": 0,
+          "score": 0.2524000108242035
+        },
+        {
+          "id": "https://openalex.org/C81293917",
+          "wikidata": "https://www.wikidata.org/wiki/Q4189534",
+          "display_name": "System deployment",
+          "level": 3,
+          "score": 0.251800000667572
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.3390/safety12040100",
+          "doi": "https://doi.org/10.3390/safety12040100",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/safety12040100",
+          "pdf_url": "https://www.mdpi.com/2313-576X/12/4/100/pdf?version=1785478144",
+          "source": {
+            "id": "https://openalex.org/S2738376968",
+            "display_name": "Safety",
+            "issn_l": "2313-576X",
+            "issn": [
+              "2313-576X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "doaj",
+              "norway-1",
+              "poland-20",
+              "russia-white-list-2",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310310987",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310310987"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Safety",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:dd6f56d4421b41169ef53717668413b2",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/dd6f56d4421b41169ef53717668413b2",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Safety, Vol 12, Iss 4, p 100 (2026)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.3390/safety12040100",
+        "doi": "https://doi.org/10.3390/safety12040100",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/safety12040100",
+        "pdf_url": "https://www.mdpi.com/2313-576X/12/4/100/pdf?version=1785478144",
+        "source": {
+          "id": "https://openalex.org/S2738376968",
+          "display_name": "Safety",
+          "issn_l": "2313-576X",
+          "issn": [
+            "2313-576X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-20",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Safety",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "id": "https://metadata.un.org/sdg/7",
+          "score": 0.75,
+          "display_name": "Affordable and clean energy"
+        },
+        {
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.6773999929428101,
+          "display_name": "Industry, innovation and infrastructure"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "grobid_xml": true,
+        "pdf": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7171968160.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7171968160.grobid-xml"
+      },
+      "referenced_works_count": 15,
+      "referenced_works": [
+        "https://openalex.org/W1991247202",
+        "https://openalex.org/W2001143428",
+        "https://openalex.org/W2021172010",
+        "https://openalex.org/W2027789705",
+        "https://openalex.org/W2031725528",
+        "https://openalex.org/W2032952916",
+        "https://openalex.org/W2066988889",
+        "https://openalex.org/W2079647936",
+        "https://openalex.org/W2096996388",
+        "https://openalex.org/W2116064024",
+        "https://openalex.org/W2339483318",
+        "https://openalex.org/W2618037459",
+        "https://openalex.org/W2745830303",
+        "https://openalex.org/W2946226831",
+        "https://openalex.org/W2999837629"
+      ],
+      "related_works": [
+        "https://openalex.org/W4416136600",
+        "https://openalex.org/W4415367255",
+        "https://openalex.org/W7216085977",
+        "https://openalex.org/W4379382044",
+        "https://openalex.org/W4409387187",
+        "https://openalex.org/W7221023609",
+        "https://openalex.org/W3084570525",
+        "https://openalex.org/W4389371109",
+        "https://openalex.org/W4403434782",
+        "https://openalex.org/W6943920898"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          106,
+          132,
+          181,
+          281,
+          316,
+          343,
+          376
+        ],
+        "increasing": [
+          1
+        ],
+        "deployment": [
+          2
+        ],
+        "of": [
+          3,
+          30,
+          54,
+          59,
+          80,
+          92,
+          138,
+          143,
+          148,
+          170,
+          177,
+          188,
+          239,
+          295,
+          318,
+          339,
+          368,
+          379,
+          389
+        ],
+        "lithium-ion": [
+          4,
+          84,
+          122,
+          214,
+          312,
+          355
+        ],
+        "batteries": [
+          5,
+          123
+        ],
+        "in": [
+          6,
+          83,
+          310
+        ],
+        "electromobility,": [
+          7
+        ],
+        "industrial": [
+          8,
+          119,
+          213,
+          311,
+          350
+        ],
+        "logistics,": [
+          9
+        ],
+        "and": [
+          10,
+          27,
+          42,
+          67,
+          102,
+          115,
+          124,
+          130,
+          151,
+          168,
+          200,
+          230,
+          299,
+          307,
+          325,
+          358,
+          386,
+          394
+        ],
+        "stationary": [
+          11
+        ],
+        "energy": [
+          12
+        ],
+        "storage": [
+          13,
+          66,
+          86,
+          216,
+          314,
+          374
+        ],
+        "systems": [
+          14,
+          57
+        ],
+        "has": [
+          15,
+          36,
+          48
+        ],
+        "introduced": [
+          16
+        ],
+        "new": [
+          17
+        ],
+        "operational": [
+          18,
+          74,
+          219,
+          290,
+          369,
+          387
+        ],
+        "safety": [
+          19,
+          331,
+          357,
+          370
+        ],
+        "challenges": [
+          20
+        ],
+        "associated": [
+          21
+        ],
+        "with": [
+          22,
+          153,
+          234,
+          270,
+          321
+        ],
+        "thermal": [
+          23,
+          62,
+          81,
+          93,
+          144,
+          172,
+          190,
+          197,
+          203,
+          268,
+          297,
+          319,
+          392
+        ],
+        "runaway,": [
+          24
+        ],
+        "fire": [
+          25,
+          43,
+          155,
+          179
+        ],
+        "development,": [
+          26
+        ],
+        "the": [
+          28,
+          52,
+          77,
+          90,
+          175,
+          221,
+          260,
+          265,
+          285,
+          337,
+          365,
+          383
+        ],
+        "release": [
+          29
+        ],
+        "hazardous": [
+          31
+        ],
+        "substances.": [
+          32
+        ],
+        "Although": [
+          33
+        ],
+        "significant": [
+          34
+        ],
+        "attention": [
+          35,
+          159
+        ],
+        "been": [
+          37,
+          49
+        ],
+        "devoted": [
+          38,
+          161
+        ],
+        "to": [
+          39,
+          162,
+          274,
+          335,
+          353
+        ],
+        "battery": [
+          40,
+          85,
+          125,
+          215,
+          250,
+          261,
+          313,
+          356,
+          373
+        ],
+        "design": [
+          41
+        ],
+        "suppression": [
+          44
+        ],
+        "technologies,": [
+          45
+        ],
+        "less": [
+          46
+        ],
+        "emphasis": [
+          47
+        ],
+        "placed": [
+          50
+        ],
+        "on": [
+          51,
+          89
+        ],
+        "development": [
+          53,
+          367
+        ],
+        "integrated": [
+          55,
+          391
+        ],
+        "monitoring": [
+          56,
+          140,
+          183,
+          204,
+          209,
+          320,
+          393
+        ],
+        "capable": [
+          58
+        ],
+        "identifying": [
+          60
+        ],
+        "abnormal": [
+          61,
+          171,
+          296
+        ],
+        "behaviour": [
+          63
+        ],
+        "during": [
+          64
+        ],
+        "routine": [
+          65,
+          398
+        ],
+        "handling": [
+          68
+        ],
+        "operations.": [
+          69
+        ],
+        "This": [
+          70
+        ],
+        "paper": [
+          71
+        ],
+        "presents": [
+          72
+        ],
+        "an": [
+          73,
+          118,
+          212,
+          235,
+          390
+        ],
+        "framework": [
+          75,
+          108,
+          184,
+          287
+        ],
+        "for": [
+          76,
+          304,
+          349,
+          364,
+          372
+        ],
+        "early": [
+          78
+        ],
+        "detection": [
+          79,
+          145
+        ],
+        "anomalies": [
+          82
+        ],
+        "facilities": [
+          87
+        ],
+        "based": [
+          88
+        ],
+        "integration": [
+          91,
+          152,
+          317
+        ],
+        "imaging": [
+          94,
+          191,
+          198
+        ],
+        "technology,": [
+          95
+        ],
+        "multi-level": [
+          96
+        ],
+        "alarm": [
+          97,
+          149,
+          323
+        ],
+        "logic,": [
+          98
+        ],
+        "automated": [
+          99
+        ],
+        "notification": [
+          100
+        ],
+        "processes,": [
+          101
+        ],
+        "predefined": [
+          103
+        ],
+        "response": [
+          104,
+          237,
+          309,
+          326,
+          395
+        ],
+        "procedures.": [
+          105
+        ],
+        "proposed": [
+          107,
+          286
+        ],
+        "was": [
+          109,
+          160
+        ],
+        "developed": [
+          110
+        ],
+        "using": [
+          111
+        ],
+        "a": [
+          112,
+          186,
+          301,
+          329,
+          362
+        ],
+        "risk-based": [
+          113
+        ],
+        "approach": [
+          114,
+          345
+        ],
+        "implemented": [
+          116,
+          182
+        ],
+        "within": [
+          117,
+          211,
+          259
+        ],
+        "environment": [
+          120
+        ],
+        "where": [
+          121
+        ],
+        "modules": [
+          126,
+          251
+        ],
+        "are": [
+          127
+        ],
+        "routinely": [
+          128
+        ],
+        "stored": [
+          129
+        ],
+        "handled.": [
+          131
+        ],
+        "methodology": [
+          133
+        ],
+        "included": [
+          134
+        ],
+        "hazard": [
+          135
+        ],
+        "identification,": [
+          136,
+          165
+        ],
+        "determination": [
+          137
+        ],
+        "critical": [
+          139
+        ],
+        "zones,": [
+          141
+        ],
+        "configuration": [
+          142
+        ],
+        "devices,": [
+          146
+        ],
+        "establishment": [
+          147
+        ],
+        "thresholds,": [
+          150
+        ],
+        "existing": [
+          154
+        ],
+        "protection": [
+          156
+        ],
+        "infrastructure.": [
+          157
+        ],
+        "Particular": [
+          158
+        ],
+        "ensuring": [
+          163
+        ],
+        "rapid": [
+          164,
+          305
+        ],
+        "localization,": [
+          166
+        ],
+        "verification,": [
+          167
+        ],
+        "escalation": [
+          169
+        ],
+        "conditions": [
+          173
+        ],
+        "before": [
+          174
+        ],
+        "occurrence": [
+          176
+        ],
+        "visible": [
+          178
+        ],
+        "manifestations.": [
+          180
+        ],
+        "comprised": [
+          185
+        ],
+        "total": [
+          187
+        ],
+        "21": [
+          189,
+          224
+        ],
+        "cameras,": [
+          192,
+          205
+        ],
+        "including": [
+          193
+        ],
+        "four": [
+          194
+        ],
+        "fixed": [
+          195
+        ],
+        "radiometric": [
+          196
+        ],
+        "cameras": [
+          199
+        ],
+        "seventeen": [
+          201
+        ],
+        "local": [
+          202
+        ],
+        "covering": [
+          206
+        ],
+        "five": [
+          207
+        ],
+        "risk-prioritized": [
+          208
+        ],
+        "zones": [
+          210
+        ],
+        "facility.": [
+          217
+        ],
+        "During": [
+          218
+        ],
+        "deployment,": [
+          220
+        ],
+        "system": [
+          222,
+          396
+        ],
+        "recorded": [
+          223
+        ],
+        "Yellow": [
+          225
+        ],
+        "Alerts,": [
+          226,
+          229
+        ],
+        "6": [
+          227
+        ],
+        "Red": [
+          228
+        ],
+        "4": [
+          231
+        ],
+        "false": [
+          232
+        ],
+        "alarms,": [
+          233
+        ],
+        "average": [
+          236
+        ],
+        "time": [
+          238
+        ],
+        "4.2": [
+          240
+        ],
+        "min.": [
+          241
+        ],
+        "Experimental": [
+          242
+        ],
+        "verification": [
+          243
+        ],
+        "further": [
+          244
+        ],
+        "demonstrated": [
+          245
+        ],
+        "that,": [
+          246
+        ],
+        "although": [
+          247
+        ],
+        "directly": [
+          248
+        ],
+        "exposed": [
+          249
+        ],
+        "were": [
+          252
+        ],
+        "measured": [
+          253
+        ],
+        "at": [
+          254
+        ],
+        "approximately": [
+          255,
+          275
+        ],
+        "60": [
+          256
+        ],
+        "°C,": [
+          257
+        ],
+        "enclosure": [
+          258
+        ],
+        "pack": [
+          262
+        ],
+        "significantly": [
+          263
+        ],
+        "attenuated": [
+          264
+        ],
+        "externally": [
+          266
+        ],
+        "detectable": [
+          267
+        ],
+        "signature,": [
+          269
+        ],
+        "surface": [
+          271
+        ],
+        "temperatures": [
+          272
+        ],
+        "decreasing": [
+          273
+        ],
+        "23–31": [
+          276
+        ],
+        "°C": [
+          277
+        ],
+        "after": [
+          278
+        ],
+        "prolonged": [
+          279
+        ],
+        "enclosure.": [
+          280
+        ],
+        "results": [
+          282
+        ],
+        "demonstrate": [
+          283
+        ],
+        "that": [
+          284,
+          333
+        ],
+        "enables": [
+          288
+        ],
+        "continuous": [
+          289
+        ],
+        "monitoring,": [
+          291
+        ],
+        "supports": [
+          292
+        ],
+        "timely": [
+          293
+        ],
+        "identification": [
+          294
+        ],
+        "behaviour,": [
+          298
+        ],
+        "provides": [
+          300,
+          346
+        ],
+        "structured": [
+          302,
+          322
+        ],
+        "basis": [
+          303
+        ],
+        "decision-making": [
+          306
+        ],
+        "emergency": [
+          308
+        ],
+        "facilities.": [
+          315,
+          375
+        ],
+        "management": [
+          324
+        ],
+        "procedures": [
+          327
+        ],
+        "creates": [
+          328
+        ],
+        "comprehensive": [
+          330
+        ],
+        "chain": [
+          332
+        ],
+        "contributes": [
+          334
+        ],
+        "reducing": [
+          336
+        ],
+        "probability": [
+          338
+        ],
+        "delayed": [
+          340
+        ],
+        "incident": [
+          341
+        ],
+        "recognition.": [
+          342
+        ],
+        "presented": [
+          344
+        ],
+        "practical": [
+          347
+        ],
+        "guidance": [
+          348
+        ],
+        "operators": [
+          351
+        ],
+        "seeking": [
+          352
+        ],
+        "improve": [
+          354
+        ],
+        "may": [
+          359
+        ],
+        "serve": [
+          360
+        ],
+        "as": [
+          361
+        ],
+        "foundation": [
+          363
+        ],
+        "future": [
+          366
+        ],
+        "requirements": [
+          371
+        ],
+        "principal": [
+          377
+        ],
+        "contribution": [
+          378
+        ],
+        "this": [
+          380
+        ],
+        "study": [
+          381
+        ],
+        "is": [
+          382
+        ],
+        "documented": [
+          384
+        ],
+        "implementation": [
+          385
+        ],
+        "evaluation": [
+          388
+        ],
+        "under": [
+          397
+        ],
+        "automotive": [
+          399
+        ],
+        "production": [
+          400
+        ],
+        "conditions.": [
+          401
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7171968160",
+      "counts_by_year": [],
+      "updated_date": "2026-11-20T13:11:24.684918",
+      "created_date": "2026-08-01T00:00:00"
+    }
+  }
+]

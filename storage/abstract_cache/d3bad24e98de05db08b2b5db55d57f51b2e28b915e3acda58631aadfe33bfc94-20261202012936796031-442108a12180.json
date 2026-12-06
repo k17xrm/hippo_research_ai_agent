@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013825600004708",
+  "method": "exact_doi",
+  "doi": "10.5220/0013825600004708",
+  "title": "Research on the Prediction Models Based on Mobiles Dataset",
+  "text": "This study utilizes multivariate linear regression (MLR) and random forest (RF) models to predict smartphone market trends, analyzing a dataset of 930 models with specifications like Random Access Memory (RAM), cameras, battery capacity, and regional prices. The goal is to decode how hardware features and pricing strategies influence market dynamics, offering data-driven insights for industry stakeholders. MLR was applied to explore linear relationships between features and China launch prices, while RF modeled nonlinear patterns. The dataset was split into 80% training and 20% test subsets, evaluated via R² and RMSE. Feature importance in RF highlighted key predictors. Findings show MLR identifies RAM, mobile weight, and screen size as significant linear predictors but with limited explanatory power. RF outperforms, demonstrating stronger training fit and generalization, with front camera and RAM as top drivers. Complex interactions emerge, such as positive effects of screen size/weight and negative impacts of battery capacity on prices. Conclusively, RF excels in capturing non-linear trends, while MLR provides foundational linear insights. Both models underscore RAM, camera specs, and screen size as critical pricing determinants. The results guide manufacturers in feature prioritization and pricing strategies, with R² and RMSE validating model robustness for market trend analysis. These insights enhance data-informed decision-making in the dynamic smartphone industry.",
+  "sha256": "442108a121800525e97603de05a8fde5efa6ee104ca0533ea23a24caf767f5ad",
+  "fetched_at": "2026-12-02T01:29:36.796031Z"
+}

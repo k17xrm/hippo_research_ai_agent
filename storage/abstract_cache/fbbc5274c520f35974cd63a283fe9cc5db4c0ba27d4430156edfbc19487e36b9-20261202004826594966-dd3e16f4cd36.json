@@ -1,0 +1,10 @@
+{
+  "source": "publisher",
+  "url": "https://www.nature.com/articles/d41586-025-00623-0?error=cookies_not_supported&code=cd3bb6f8-62ef-4457-877a-9cc013b1c105",
+  "method": "html_meta",
+  "doi": "10.1038/d41586-025-00623-0",
+  "title": "Tracking gulls to prevent a bird flu pandemic",
+  "text": "Sölvi Rúnar Vignisson observes species of sea bird as they gather and mix in Iceland.",
+  "sha256": "dd3e16f4cd3691838cd532980a792cdb21ab459f02a8736bc344195dbed434be",
+  "fetched_at": "2026-12-02T00:48:26.594966Z"
+}

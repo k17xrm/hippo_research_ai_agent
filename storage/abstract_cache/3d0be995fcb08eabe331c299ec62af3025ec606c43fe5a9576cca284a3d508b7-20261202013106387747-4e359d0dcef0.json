@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063659909477256",
+  "method": "exact_doi",
+  "doi": "10.1080/00063659909477256",
+  "title": "Quantitative studies of bird movement: a methodological review",
+  "text": "The past several years have seen the development of a number of statistical models and methods for drawing inferences about bird movement using data from marked individuals. It can be difficult to keep up with this rapid development of new methods, so our purpose here is to categorize and review methods for drawing inferences about avian movement. We also outline recommendations about future work, dealing both with methodological developments and with studies directed at hypotheses about bird movement of interest from conservation, management, or ecological perspectives.",
+  "sha256": "4e359d0dcef0265e9568d89312860e4c1b31250ddcf090bb2a46eb13c2784b21",
+  "fetched_at": "2026-12-02T01:31:06.387747Z"
+}

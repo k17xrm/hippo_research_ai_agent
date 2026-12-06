@@ -1,0 +1,4 @@
+run_id,case_id,repeat_index,success,latency_ms,task_count,output_valid,domain_recall_status,confirmed_domain_recall,task_validity_status,confirmed_task_validity,redundancy_status,confirmed_redundancy_rate
+b2def8f0-7a2a-4bc0-abf4-87709f434823,simple-01,1,False,120191.97404710576,,,not_evaluable,,not_evaluable,,not_evaluable,
+f22ad20b-bfb1-4e02-8981-2ebaa06efcc5,simple-01,2,False,120103.92991104163,,,not_evaluable,,not_evaluable,,not_evaluable,
+b0971d7f-ea47-45a3-8b03-3b84b28d1747,simple-01,3,False,120091.25939989462,,,not_evaluable,,not_evaluable,,not_evaluable,

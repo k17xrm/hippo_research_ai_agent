@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0014750800004818",
+  "method": "exact_doi",
+  "doi": "10.5220/0014750800004818",
+  "title": "Air Quality Prediction Comparison between Different Models",
+  "text": "Around the world, the development of industry has decreased the air quality. When the developing situation stabilized, people’s need for high-quality air increased. A good model with high accuracy can help people to organize the route and adjust plans. However, most air quality index (AQI) prediction models are built based on high computing power servers or complex dataset preprocessing algorithms, which require massive cost and time. To make the implementation or application of models easy for everyone, simple models are combined with a balanced dataset preprocessing method. This study tried to find the curve that presented the main tendency of the AQI prediction and extreme values with as straightforward a model as possible. Focused on comparing four simple models: Long Short Term Memory (LSTM), Gated Recurrent Unit (GRU), a hybrid LSTM-Recurrent Neural Network (RNN), and a Transformer model. Find the best prediction results and the fastest convergence with the same dataset input. After the training process, the hybrid model showed clear accuracy and convergence speed advantages in performance testing, emphasizing the importance of extracting the advantages of different models to build a better multi-model.",
+  "sha256": "ea61e1877d161212a20f205152908c313b80cadb15c4bfc2f2427d3f42099826",
+  "fetched_at": "2026-12-02T01:33:37.451840Z"
+}

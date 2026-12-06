@@ -1,0 +1,27 @@
+{
+  "source": "VS Code Research Hippo TUI observed with Computer Use",
+  "completed_at_displayed": "2026-11-18T09:23:24+09:00",
+  "status_displayed": "COMPLETED",
+  "paper_count": 3,
+  "request_failures": 9,
+  "api_sources": {
+    "semantic_scholar": {"requests": 10, "normal_responses": 1, "empty_responses": 0, "failures": 9, "error_counts": {"rate_limited": 9}},
+    "arxiv": {"requests": 10, "normal_responses": 10, "empty_responses": 10, "failures": 0, "error_counts": {}}
+  },
+  "task_candidate_counts": {"task1": 0, "task2": 0, "task3": 0, "task4": 3, "task5": 0},
+  "queries": {
+    "task1": ["battery thermal runaway multi-modal data thermal imaging battery state prediction", "battery thermal runaway state prediction multi-modal data image processing battery health estimation"],
+    "task2": ["battery thermal runaway state prediction multi-modal data sensor data battery state forecasting", "battery thermal runaway state prediction multi-modal data time series battery degradation"],
+    "task3": ["battery thermal runaway multi-modal data multi-modal battery state prediction", "battery thermal runaway state prediction multi-modal data fusion thermal sensor data battery health"],
+    "task4": ["battery thermal runaway state prediction multi-modal data thermal runaway prediction evaluation metrics", "battery thermal runaway state prediction multi-modal data performance criteria battery failure forecasting"],
+    "task5": ["battery thermal runaway state prediction multi-modal data data preprocessing thermal imaging sensor data", "battery thermal runaway state prediction multi-modal data feature extraction from battery thermal sensor signals"]
+  },
+  "displayed_relevance_counts": {"direct": 1, "background": 1, "unassessed": 1, "excluded": 0},
+  "papers": [
+    {"rank": 1, "title": "Explainable and Optuna-Optimized Machine Learning for Battery Thermal Runaway Prediction Under Class Imbalance Conditions", "year": 2025, "source": "semantic_scholar", "source_id": "82a97671a250856312e4e686bf7bd6818f32c558", "task_id": "task4", "application_label": "direct", "application_reason": "열폭주 예측 모델의 성능 평가 기준과 지표를 다루고 있으며, XGBoost 모델의 성능을 평가한 내용이 포함되어 있음", "url": "https://www.semanticscholar.org/paper/82a97671a250856312e4e686bf7bd6818f32c558"},
+    {"rank": 2, "title": "Comprehensive Digital Twin for Lithium-Ion Battery Cell Behavior Modeling", "year": 2025, "source": "semantic_scholar", "source_id": "f020d03ab1439436da2bbe06754cd16b6ad0c609", "task_id": "task4", "application_label": "background", "application_reason": "열화상 이미지와 센서 데이터를 기반으로 한 열폭주 예측 모델의 성능 평가 기준에 대한 직접적인 논문은 없음", "url": "https://www.semanticscholar.org/paper/f020d03ab1439436da2bbe06754cd16b6ad0c609"},
+    {"rank": 3, "title": "Physics-Informed Digital Twin Model for Lithium-Ion Batteries", "year": 2025, "source": "semantic_scholar", "source_id": "4cf0508275e4ee914cb6c54e789f238650508112", "task_id": "task4", "application_label": "unassessed", "application_reason": "관련성 판정이나 근거 ID가 유효하지 않아 미검토로 보존했습니다.", "url": "https://www.semanticscholar.org/paper/4cf0508275e4ee914cb6c54e789f238650508112"}
+  ],
+  "missing": ["full original input", "all Planner task titles/objectives", "original HTTP responses", "model review requests/responses", "per-request timing", "end-to-end duration", "model load/generation durations", "token counts"],
+  "note": "UI transcription is an observation record, not a reconstruction of the full original session JSON."
+}

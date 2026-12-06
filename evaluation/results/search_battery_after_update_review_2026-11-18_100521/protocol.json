@@ -1,0 +1,14 @@
+{
+  "kind": "retrospective observation audit; not a controlled before/after benchmark",
+  "target": "User TUI battery search completed at 2026-11-18 10:05:21 Asia/Seoul",
+  "method": [
+    "observe existing TUI; do not rerun the original search",
+    "separate app relevance labels from source verification",
+    "check sampled explanations against primary text",
+    "compare retrieval counts, paper-level assessment coverage and API status descriptively"
+  ],
+  "complete_original_query_or_session_available": false,
+  "original_input_visible_suffix": "한 배터리 셀 당 적어도 1100개의 데이터들을 가지고 있으며 총 97개의 배터리셀이 있어. 모델 설계를 위한 논문들을 찾아보고 정리해줘.",
+  "primary_limitation": "Only part of the UI list was inspected. No claim to reviewing all 23 papers or to computing precision/recall.",
+  "changes_allowed": "new evaluation artifacts only"
+}

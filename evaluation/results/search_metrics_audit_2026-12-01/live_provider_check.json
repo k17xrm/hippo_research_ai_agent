@@ -1,0 +1,395 @@
+{
+  "task_id": "search-connectivity",
+  "query": "lithium ion battery thermal runaway early warning",
+  "queries": [
+    "lithium ion battery thermal runaway early warning"
+  ],
+  "papers": [
+    {
+      "source": "openalex",
+      "source_id": "W7168952410",
+      "title": "Physics-Informed Cross-C-Rate Patch-Transformer for Lithium-Ion Battery Thermal Runaway Early Warning",
+      "abstract": "Reliable early warning of overcharge-induced thermal runaway (TR) requires balancing accuracy, efficiency, and generalization. This study proposes a TR early-warning framework combining a 22-dimensional physics-informed feature set with a lightweight Patch-TF architecture. Using data from 0.5C–3.0C overcharge experiments, features across thermal, voltage, coupling, energy, and statistical domains characterize TR evolution. A patch-based representation strategy reduces computational complexity, resulting in a model with 110,820 parameters and 1.53 ms inference latency on automotive-grade hardware. To enhance robustness, a Cross-C-Rate Domain Generalization (CDG) protocol is developed. Results show a 94.8% Macro-F1 score and 142 s lead time at 0.5C. Under the unseen 3.0C condition, CDG improves the F1-score to 60.6% and reduces the Miss Alarm Rate (MAR) to 10.3%, with a 0.92 Stage IV recall. SHAP and UMAP analyses confirm that the physics-informed features effectively capture key degradation characteristics. This framework provides an accurate, computationally efficient solution for resource-constrained Battery Management Systems (BMS).",
+      "abstract_records": [],
+      "abstract_attempts": [],
+      "authors": [
+        "Yongjie Liang",
+        "Yuanjin Zhang",
+        "H B Wu"
+      ],
+      "year": 2026,
+      "published_date": "2026-01-01",
+      "venue": "SSRN Electronic Journal",
+      "doi": "10.2139/ssrn.7129774",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.2139/ssrn.7129774",
+      "citation_count": 1,
+      "search_query": "lithium ion battery thermal runaway early warning",
+      "provenance": [
+        {
+          "source": "openalex",
+          "source_id": "W7168952410",
+          "url": "https://doi.org/10.2139/ssrn.7129774",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        },
+        {
+          "source": "crossref",
+          "source_id": "10.2139/ssrn.7129774",
+          "url": "https://doi.org/10.2139/ssrn.7129774",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        }
+      ],
+      "matched_task_ids": [
+        "search-connectivity"
+      ],
+      "relevance": [
+        {
+          "task_id": "search-connectivity",
+          "label": "unassessed",
+          "reason": "관련성 검토기가 설정되지 않아 미검토 상태로 보존했습니다.",
+          "evidence": "",
+          "method": "unassessed",
+          "model_id": null,
+          "abstract_truncated": false,
+          "facts": [],
+          "grounding_status": "unverified"
+        }
+      ]
+    },
+    {
+      "source": "arxiv",
+      "source_id": "2608.20383v1",
+      "title": "Infrared Hotspot-Guided Early Warning of Lithium-Ion Battery Thermal Runaway Under Mechanical Abuse",
+      "abstract": "Mechanical abuse can trigger thermal runaway (TR) in lithium-ion batteries through localized heat generation before sensor signals become decisive. This paper proposes a two-stage early-warning approach that estimates localized thermal instability from infrared hotspot dynamics and then fuses this instability score with mechanical, electrical, thermal, and image-intensity features for a 20-frame warning horizon. Evaluation uses repeated experiment-wise three-fold validation, with out-of-fold Stage-I scores during Stage-II training to prevent stacked-model optimism. Hotspot dynamics alone achieve Stage-I ROC-AUC 0.945, and the two-stage classifier reaches Stage-II ROC-AUC 0.908, exceeding direct multimodal fusion while preserving an interpretable intermediate instability signal. Thermal gradient rise precedes voltage-based detection by 40 frames (4 seconds) on average, enabling earlier battery management system intervention. Lead-time analysis at a fixed 0.5 threshold yields a 14.8-frame mean lead time.",
+      "abstract_records": [],
+      "abstract_attempts": [],
+      "authors": [
+        "Syed Sajid Ullah",
+        "Salman Khan",
+        "Muhammad Zunair Zamir"
+      ],
+      "year": 2026,
+      "published_date": "2026-06-29",
+      "venue": null,
+      "doi": null,
+      "arxiv_id": "2608.20383v1",
+      "url": "http://arxiv.org/abs/2608.20383v1",
+      "citation_count": null,
+      "search_query": "lithium ion battery thermal runaway early warning",
+      "provenance": [
+        {
+          "source": "arxiv",
+          "source_id": "2608.20383v1",
+          "url": "http://arxiv.org/abs/2608.20383v1",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        }
+      ],
+      "matched_task_ids": [
+        "search-connectivity"
+      ],
+      "relevance": [
+        {
+          "task_id": "search-connectivity",
+          "label": "unassessed",
+          "reason": "관련성 검토기가 설정되지 않아 미검토 상태로 보존했습니다.",
+          "evidence": "",
+          "method": "unassessed",
+          "model_id": null,
+          "abstract_truncated": false,
+          "facts": [],
+          "grounding_status": "unverified"
+        }
+      ]
+    },
+    {
+      "source": "arxiv",
+      "source_id": "2607.18860v1",
+      "title": "Regime-Aware Physics-Guided Early Warning of Lithium-Ion Battery Thermal Runaway Using Thermo-Mechanical Signals",
+      "abstract": "Thermal runaway in lithium-ion batteries poses a major safety risk to electric vehicles and energy storage systems. Current early-warning methods depend mainly on temperature and may therefore miss mechanical precursors that emerge before rapid heating. We introduce a regime-aware, physics-guided framework that integrates temperature, voltage, force, deformation, and state-of-charge measurements for early warning under controlled mechanical abuse. A lightweight convolutional classifier first infers safe, warning, or danger regimes from mechanical signals. These regime estimates then condition a causal temporal convolutional backbone through feature-wise linear modulation, physics-biased attention, and regime-dependent gating. Joint learning unifies regime identification, thermal-runaway detection, and time-to-disaster estimation. We evaluate the framework using leave-one-experiment-out cross-validation on 30 mechanical-abuse tests across state-of-charge levels of 10%, 50%, and 90% and two loading protocols. The method achieves an F1 score of 0.89, a high-temperature prediction root-mean-square error of 12.3 °C, a mean warning lead time of 15.6 s, a detection success rate of 0.92, and an experiment-level false alarm rate of 2.7%. Its lead time exceeds that of the strongest baseline by 69.6%. Removing force reduces the lead time by 60.3%, highlighting the value of mechanical precursors. These results support regime-aware thermo-mechanical fusion as a promising strategy for earlier and more reliable thermal-runaway warning under controlled abuse conditions.",
+      "abstract_records": [],
+      "abstract_attempts": [],
+      "authors": [
+        "Syed Sajid Ullah",
+        "Muhammad Zunair Zamir",
+        "Salman Khan"
+      ],
+      "year": 2026,
+      "published_date": "2026-07-21",
+      "venue": null,
+      "doi": null,
+      "arxiv_id": "2607.18860v1",
+      "url": "http://arxiv.org/abs/2607.18860v1",
+      "citation_count": null,
+      "search_query": "lithium ion battery thermal runaway early warning",
+      "provenance": [
+        {
+          "source": "arxiv",
+          "source_id": "2607.18860v1",
+          "url": "http://arxiv.org/abs/2607.18860v1",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        }
+      ],
+      "matched_task_ids": [
+        "search-connectivity"
+      ],
+      "relevance": [
+        {
+          "task_id": "search-connectivity",
+          "label": "unassessed",
+          "reason": "관련성 검토기가 설정되지 않아 미검토 상태로 보존했습니다.",
+          "evidence": "",
+          "method": "unassessed",
+          "model_id": null,
+          "abstract_truncated": false,
+          "facts": [],
+          "grounding_status": "unverified"
+        }
+      ]
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.2139/ssrn.7306245",
+      "title": "Physics-informed data augmentation and time-aligned classification for early warning of lithium-ion battery thermal runaway",
+      "abstract": "Reliable early warning of lithium-ion battery thermal runaway is challenging because early fault signatures are weak and readily masked by sensor noise and dynamic operating conditions, leading to false alarms. This study proposes an early-warning framework that combines physics-informed data augmentation with time-aligned classification. First, a multi-fault augmented dataset is constructed from experimental thermal-runaway data and electrothermal fault-evolution models to alleviate the scarcity of fault samples; comparative experiments are used to assess the physical consistency of the generated sequences. Second, the warning task is reformulated from regression-based prediction to binary classification. A time-aligned pairing strategy extracts balanced normal and fault samples from identical time windows, reducing spurious correlations between temporal position and class labels and directing the model toward the intrinsic boundary between normal and faulty states. A 21-dimensional physics-enhanced feature vector is then constructed and processed by a Temporal Convolutional Network (TCN) to estimate fault probabilities. Across the four fault modes represented in the augmented dataset, the proposed method achieved an F1-score of 98.9% with no pre-fault false alarms. On real internal-short-circuit sequences, it provided an average warning lead time of 29.4 s without false alarms. These results indicate that the proposed framework mitigates temporal bias and improves warning reliability under dynamic operating conditions while retaining a structure suitable for engineering deployment.",
+      "abstract_records": [],
+      "abstract_attempts": [],
+      "authors": [
+        "Yanhe Qin",
+        "Peijin Liu",
+        "Qian Yao",
+        "Sirui Liu"
+      ],
+      "year": 2026,
+      "published_date": null,
+      "venue": null,
+      "doi": "10.2139/ssrn.7306245",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.2139/ssrn.7306245",
+      "citation_count": 0,
+      "search_query": "lithium ion battery thermal runaway early warning",
+      "provenance": [
+        {
+          "source": "crossref",
+          "source_id": "10.2139/ssrn.7306245",
+          "url": "https://doi.org/10.2139/ssrn.7306245",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        }
+      ],
+      "matched_task_ids": [
+        "search-connectivity"
+      ],
+      "relevance": [
+        {
+          "task_id": "search-connectivity",
+          "label": "unassessed",
+          "reason": "관련성 검토기가 설정되지 않아 미검토 상태로 보존했습니다.",
+          "evidence": "",
+          "method": "unassessed",
+          "model_id": null,
+          "abstract_truncated": false,
+          "facts": [],
+          "grounding_status": "unverified"
+        }
+      ]
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.3390/s26103083",
+      "title": "Multi-Scale Spatiotemporal Attention Network for Early Warning of Lithium-Ion Battery Thermal Runaway",
+      "abstract": "Lithium-ion battery thermal runaway has become a key safety hazard restricting the development of electric vehicles. Early precursor signals of thermal runaway are characterized by multi-scale features, weak signal strength and spatial coupling, posing significant challenges for traditional methods in achieving accurate early warning. To solve this problem, a multi-scale spatiotemporal attention network (MSTA-Net) is proposed for battery thermal runaway early warning. First, a systematic feature engineering process is designed, including signal denoising, normalization processing and multi-level feature construction, to fully extract discriminative information from voltage and temperature signals. Then, the MSTA-Net architecture is constructed, which includes three parallel feature extraction branches: local fine perception branch based on 1D depthwise separable convolution to capture transient anomalies, a temporal evolution modeling branch based on bidirectional gated recurrent units to learn long-term trends, and a global spatial dependence branch based on a graph attention network to model the spatial propagation of thermal runaway. Finally, an adaptive fusion gate is designed to dynamically fuse the features of each branch according to the input context. The experimental results on the self-built battery thermal runaway dataset show that the proposed MSTA-Net achieves a recall rate of 98.7%, an average early warning time of 115 s and a false alarm rate of 0 times/h. Compared with traditional machine learning and deep learning models such as Random Forest, LSTM and Transformer, the model has significant advantages in early warning accuracy, timeliness and robustness. Ablation experiments verify the effectiveness of each component of the MSTA-Net. The proposed method can provide reliable early warning of thermal runaway only by using the existing voltage and temperature sensors of the battery management system, which has important engineering application value.",
+      "abstract_records": [],
+      "abstract_attempts": [],
+      "authors": [
+        "Yangyang Liu",
+        "Guoli Li",
+        "Qunjing Wang"
+      ],
+      "year": 2026,
+      "published_date": "2026-05-13",
+      "venue": "Sensors",
+      "doi": "10.3390/s26103083",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.3390/s26103083",
+      "citation_count": 0,
+      "search_query": "lithium ion battery thermal runaway early warning",
+      "provenance": [
+        {
+          "source": "crossref",
+          "source_id": "10.3390/s26103083",
+          "url": "https://doi.org/10.3390/s26103083",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        }
+      ],
+      "matched_task_ids": [
+        "search-connectivity"
+      ],
+      "relevance": [
+        {
+          "task_id": "search-connectivity",
+          "label": "unassessed",
+          "reason": "관련성 검토기가 설정되지 않아 미검토 상태로 보존했습니다.",
+          "evidence": "",
+          "method": "unassessed",
+          "model_id": null,
+          "abstract_truncated": false,
+          "facts": [],
+          "grounding_status": "unverified"
+        }
+      ]
+    },
+    {
+      "source": "openalex",
+      "source_id": "W4360746855",
+      "title": "A review of early warning methods of thermal runaway of lithium ion batteries",
+      "abstract": null,
+      "abstract_records": [],
+      "abstract_attempts": [],
+      "authors": [
+        "Depeng Kong",
+        "Hongpeng Lv",
+        "Ping Ping",
+        "Gongquan Wang"
+      ],
+      "year": 2023,
+      "published_date": "2023-03-23",
+      "venue": "Journal of Energy Storage",
+      "doi": "10.1016/j.est.2023.107073",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1016/j.est.2023.107073",
+      "citation_count": 284,
+      "search_query": "lithium ion battery thermal runaway early warning",
+      "provenance": [
+        {
+          "source": "openalex",
+          "source_id": "W4360746855",
+          "url": "https://doi.org/10.1016/j.est.2023.107073",
+          "search_query": "lithium ion battery thermal runaway early warning"
+        }
+      ],
+      "matched_task_ids": [
+        "search-connectivity"
+      ],
+      "relevance": [
+        {
+          "task_id": "search-connectivity",
+          "label": "unassessed",
+          "reason": "관련성 검토기가 설정되지 않아 미검토 상태로 보존했습니다.",
+          "evidence": "",
+          "method": "unassessed",
+          "model_id": null,
+          "abstract_truncated": false,
+          "facts": [],
+          "grounding_status": "unverified"
+        }
+      ]
+    }
+  ],
+  "source_failures": {
+    "semantic_scholar: lithium ion battery thermal runaway early warning": "semantic_scholar HTTP 429"
+  },
+  "attempts": [
+    {
+      "source": "semantic_scholar",
+      "query": "lithium ion battery thermal runaway early warning",
+      "result_count": 0,
+      "error": "semantic_scholar HTTP 429",
+      "elapsed_ms": 3447.7420830226038,
+      "completed_at": "2026-12-01T12:24:35.816093Z",
+      "original_query": "lithium ion battery thermal runaway early warning",
+      "provider_query": "lithium ion battery thermal runaway early warning",
+      "strategy": "primary",
+      "skipped": false
+    },
+    {
+      "source": "arxiv",
+      "query": "lithium ion battery thermal runaway early warning",
+      "result_count": 2,
+      "error": null,
+      "elapsed_ms": 549.7764169995207,
+      "completed_at": "2026-12-01T12:24:32.918259Z",
+      "original_query": "lithium ion battery thermal runaway early warning",
+      "provider_query": "all:\"lithium\" AND all:\"ion\" AND all:\"battery\" AND all:\"thermal\" AND all:\"runaway\" AND all:\"early\" AND all:\"warning\"",
+      "strategy": "primary",
+      "skipped": false
+    },
+    {
+      "source": "openalex",
+      "query": "lithium ion battery thermal runaway early warning",
+      "result_count": 2,
+      "error": null,
+      "elapsed_ms": 15132.299000018975,
+      "completed_at": "2026-12-01T12:24:47.500613Z",
+      "original_query": "lithium ion battery thermal runaway early warning",
+      "provider_query": "lithium ion battery thermal runaway early warning",
+      "strategy": "primary",
+      "skipped": false
+    },
+    {
+      "source": "crossref",
+      "query": "lithium ion battery thermal runaway early warning",
+      "result_count": 3,
+      "error": null,
+      "elapsed_ms": 3620.7709579903167,
+      "completed_at": "2026-12-01T12:24:35.989244Z",
+      "original_query": "lithium ion battery thermal runaway early warning",
+      "provider_query": "lithium ion battery thermal runaway early warning",
+      "strategy": "primary",
+      "skipped": false
+    }
+  ],
+  "status": "partial",
+  "filters": {
+    "start_date": null,
+    "end_date": null
+  },
+  "availability": [
+    {
+      "source": "semantic_scholar",
+      "requests": 1,
+      "successes": 0,
+      "failures": 1,
+      "empty_responses": 0,
+      "skipped": 0,
+      "elapsed_ms": 3447.7420830226038,
+      "error_counts": {
+        "rate_limited": 1
+      },
+      "success_rate": 0.0
+    },
+    {
+      "source": "arxiv",
+      "requests": 1,
+      "successes": 1,
+      "failures": 0,
+      "empty_responses": 0,
+      "skipped": 0,
+      "elapsed_ms": 549.7764169995207,
+      "error_counts": {},
+      "success_rate": 1.0
+    },
+    {
+      "source": "openalex",
+      "requests": 1,
+      "successes": 1,
+      "failures": 0,
+      "empty_responses": 0,
+      "skipped": 0,
+      "elapsed_ms": 15132.299000018975,
+      "error_counts": {},
+      "success_rate": 1.0
+    },
+    {
+      "source": "crossref",
+      "requests": 1,
+      "successes": 1,
+      "failures": 0,
+      "empty_responses": 0,
+      "skipped": 0,
+      "elapsed_ms": 3620.7709579903167,
+      "error_counts": {},
+      "success_rate": 1.0
+    }
+  ],
+  "relevance_calls": [],
+  "relevance_errors": []
+}

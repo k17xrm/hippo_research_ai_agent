@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.62441/nano-ntp.v20is7.7",
+  "method": "exact_doi",
+  "doi": "10.62441/nano-ntp.v20is7.7",
+  "title": "Data-Driven Estimation of Lithium-Ion Battery State-of-Health Prediction Approach Using Machine Learning Algorithm for Enhanced Battery Management Systems",
+  "text": "This research examines the application of machine learning algorithms in predicting the state-of-health of lithium-ion batteries with the goal of improving the Battery Management Systems. Three different kinds of algorithms were tested—AdaBoost, Gaussian Processes, and Convolutional Neural Networks. Performance metrics were assessed across ten iterations. Firstly, AdaBoost demonstrated stable values of accuracy, fluctuating from 0.85 to 0.89. Precision, recall, and F1-score metrics kept in the same measurement filling the range. Secondly, Gaussian Processes indicated that the accuracy was somewhat smaller from 0.80 to 0.86; however, the apparatus of precision, recall, and F1-score remained at a decent level. Finally, Convolutional Neural Network supported stable accuracy from 0.90 to 0.94 and was the best predictor in all core measurements. The main point is that these results confirm the effectiveness of employing machine learning algorithms for estimating battery health with high precision. Moreover, the authors conclude that CNNs can provide better results compared with other alternatives. Overall, through the use of advanced machine learning approaches, BMSs can be developed, which would be capable of enhancing the process of charging and discharging of batteries, prolonging their lifespan, and ensuring the safety of their use in a wide range of applications. In conclusion, this research provides interesting insights into approaches to the optimization of BMS through using machine learning algorithms.",
+  "sha256": "f55ec602d434290739e26d83f0c361d63dcecfec9d98fd7378441cef4f6a1db3",
+  "fetched_at": "2026-11-18T01:47:38.402383Z"
+}

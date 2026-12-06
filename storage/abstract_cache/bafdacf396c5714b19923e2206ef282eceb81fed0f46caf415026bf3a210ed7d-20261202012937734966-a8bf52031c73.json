@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1145/3681771.3699914",
+  "method": "exact_doi",
+  "doi": "10.1145/3681771.3699914",
+  "title": "Human Mobility Prediction using Personalized Spatiotemporal Models",
+  "text": "In this paper, I propose personalized spatiotemporal models based human mobility prediction method. The proposed method consists of three steps. Step1: we sin-cos transform the date and time data, and at the same time create variables representing timeslot from the time data, then use these variables to create node features. At the same time, we create edge features from human mobility trajectory data. Step2: the data prepared in Step1 are given to models that combine the Long Short-Term Memory (LSTM) layer on top of the Graph Neural Network (GNN) and trained. To the loss function during learning we set the cross-entropy. Step3: the output vectors from the trained model are given to Support Vector Classification (SVC) for prediction. At this time, a threshold is set for each city (cityB, cityC, cityD), and if the value of loss when epoch = 0 is greater than the threshold at the time of model training, the date and time data prepared in Step1, which are sin-cos transformed, and the variable representing the timeslot are given to SVC for prediction. Since there were 3,000 prediction targets in each city in this challenge, 9,000 models were created. The proposed method achieved high scores in both GEO-BLEU and Dynamic Time Warping (DTW) metrics for each city, confirming the high performance of personalized spatiotemporal models for prediction models of human mobility. This approach is expected to contribute to human mobility studies that consider the unique behavioral patterns of each individual.",
+  "sha256": "a8bf52031c739d0bcc80714520b276aa2a98f87ff135bcf191608719bad5fa2a",
+  "fetched_at": "2026-12-02T01:29:37.734966Z"
+}

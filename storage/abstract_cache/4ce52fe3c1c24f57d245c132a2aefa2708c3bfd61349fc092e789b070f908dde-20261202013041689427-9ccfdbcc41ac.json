@@ -1,0 +1,10 @@
+{
+  "source": "europe_pmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.tree.2007.10.009%22&format=json&resultType=core&pageSize=1",
+  "method": "exact_doi",
+  "doi": "10.1016/j.tree.2007.10.009",
+  "title": "State–space models of individual animal movement",
+  "text": "Detailed observation of the movement of individual animals offers the potential to understand spatial population processes as the ultimate consequence of individual behaviour, physiological constraints and fine-scale environmental influences. However, movement data from individuals are intrinsically stochastic and often subject to severe observation error. Linking such complex data to dynamical models of movement is a major challenge for animal ecology. Here, we review a statistical approach, state-space modelling, which involves changing how we analyse movement data and draw inferences about the behaviours that shape it. The statistical robustness and predictive ability of state-space models make them the most promising avenue towards a new type of movement ecology that fuses insights from the study of animal behaviour, biogeography and spatial population dynamics.",
+  "sha256": "9ccfdbcc41ac5737b4a0d61d6b8d338fb362b64541893a99d93f9bf5312785e2",
+  "fetched_at": "2026-12-02T01:30:41.689427Z"
+}

@@ -1,0 +1,1280 @@
+[
+  {
+    "query": "battery thermal runaway infrared thermal imaging early warning",
+    "papers": [
+      {
+        "source": "openalex",
+        "source_id": "W7223215870",
+        "title": "Infrared vision-based early warning of thermal runaway in lithium-ion batteries using venting-induced thermal signatures",
+        "abstract": null,
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "zeyu chen",
+          "Shuxin Zhang",
+          "Meng Jiao",
+          "Rui Xiong"
+        ],
+        "year": 2026,
+        "published_date": "2026-01-01",
+        "venue": "SSRN Electronic Journal",
+        "doi": "10.2139/ssrn.7656170",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.2139/ssrn.7656170",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7223215870",
+            "url": "https://doi.org/10.2139/ssrn.7656170",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4411167072",
+        "title": "Early warning of thermal runaway based on state of safety for lithium-ion batteries",
+        "abstract": "Ensuring the safety of lithium-ion power batteries is the primary prerequisite for developing electric vehicles and energy storage systems. The conventional method relies on temperature parameters and only qualitatively assesses the state of safety (SOS), which reduces the warning time of the battery management system (BMS). Here we present a thermal runaway warning method based on SOS. Specifically, we analyze the strain evolution trend of thermal runaway under different abuse conditions and propose the strain trigger point for thermal runaway. Furthermore, multidimensional parameters such as temperature rise, median voltage, capacity, power, and strain are used to quantify the SOS. The SOS is a battery state parameter, with its value ranging from 0% to 100%. Experimental results demonstrate that the presented approach can warn of thermal runaway around 5 h in advance. Ensuring the safety of lithium-ion power batteries is the primary prerequisite for developing electric vehicles and energy storage systems. Xin Gu and colleagues present a thermal runaway warning method based on the state of safety (SOS), which can warn around 5 h in advance.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Xin Gu",
+          "Yunlong Shang",
+          "Jinglun Li",
+          "Yuhao Zhu",
+          "Xuewen Tao",
+          "Hao Geng",
+          "Zhen Zhang",
+          "Chenghui Zhang"
+        ],
+        "year": 2025,
+        "published_date": "2025-06-10",
+        "venue": "Communications Engineering",
+        "doi": "10.1038/s44172-025-00442-1",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1038/s44172-025-00442-1",
+        "citation_count": 95,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4411167072",
+            "url": "https://doi.org/10.1038/s44172-025-00442-1",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7204130193",
+        "title": "Infrared Hotspot-Guided Early Warning of Lithium-Ion Battery Thermal Runaway Under Mechanical Abuse",
+        "abstract": "Mechanical abuse can trigger thermal runaway (TR) in lithium-ion batteries through localized heat generation before sensor signals become decisive. This paper proposes a two-stage early-warning approach that estimates localized thermal instability from infrared hotspot dynamics and then fuses this instability score with mechanical, electrical, thermal, and image-intensity features for a 20-frame warning horizon. Evaluation uses repeated experiment-wise three-fold validation, with out-of-fold Stage-I scores during Stage-II training to prevent stacked-model optimism. Hotspot dynamics alone achieve Stage-I ROC-AUC 0.945, and the two-stage classifier reaches Stage-II ROC-AUC 0.908, exceeding direct multimodal fusion while preserving an interpretable intermediate instability signal. Thermal gradient rise precedes voltage-based detection by 40 frames (4 seconds) on average, enabling earlier battery management system intervention. Lead-time analysis at a fixed 0.5 threshold yields a 14.8-frame mean lead time.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Syed Sajid Ullah",
+          "Salman Khan",
+          "Muhammad Zunair Zamir"
+        ],
+        "year": 2026,
+        "published_date": "2026-06-29",
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2608.20383",
+        "arxiv_id": "2608.20383",
+        "url": "https://arxiv.org/abs/2608.20383",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7204130193",
+            "url": "https://arxiv.org/abs/2608.20383",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4360860504",
+        "title": "Early Warning Method and Fire Extinguishing Technology of Lithium-Ion Battery Thermal Runaway: A Review",
+        "abstract": "Lithium-ion batteries (LIBs) are widely used in electrochemical energy storage and in other fields. However, LIBs are prone to thermal runaway (TR) under abusive conditions, which may lead to fires and even explosion accidents. Given the severity of TR hazards for LIBs, early warning and fire extinguishing technologies for battery TR are comprehensively reviewed in this paper. First, the TR reaction mechanism and hazards of LIBs are discussed. Second, the TR early warning and monitoring methods of LIBs are summarized in five aspects consisting of acoustic, heat, force, electricity, and gas. In addition, to reduce the fire and explosion hazards caused by the TR of LIBs, the highly efficient extinguishing agents for LIBs are summarized. Finally, the early warning technology and fire extinguishing agent are proposed, which provides a reference for the hazard prevention and control of energy storage systems.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Kuo Wang",
+          "Dongxu Ouyang",
+          "Xinming Qian",
+          "Shuai Yuan",
+          "Chongye Chang",
+          "Jianqi Zhang",
+          "Yifan Liu"
+        ],
+        "year": 2023,
+        "published_date": "2023-03-23",
+        "venue": "Energies",
+        "doi": "10.3390/en16072960",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/en16072960",
+        "citation_count": 113,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4360860504",
+            "url": "https://doi.org/10.3390/en16072960",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4404227874",
+        "title": "Bi 2 O 3 Nanosheets for Early Warning Thermal Runaway of Lithium Battery",
+        "abstract": "H 2 and CO are mostly regarded as the signature products before the thermal runaway of lithium batteries. In fact, most small‐molecule gases result from the electrolyte decomposition inside the lithium battery under high temperature. The main component of electrolyte, dimethyl carbonate (DMC) can spill out of the case much earlier than H 2 and CO. Herein, it is studied that the gas production of a lithium battery before its thermal runaway, and verified that gaseous DMC is a much earlier marker to warn thermal runaway. To solve the lack of highly DMC‐sensitive sensors, a novel semiconductor gas sensor is fabricated by Bi 2 O 3 nanosheets. It performs high sensitivity and selectivity toward DMC with ultra‐low limit of detection (50 ppb) and high selectivity (>24 times). Notably, in comparison with temperature measurement and other commercial gas sensors, the as‐prepared Bi 2 O 3 sensor detecting gaseous DMC can provide an early warning over 15 min before a thermal runaway happened. So, this Bi 2 O 3 sensor has a great potential for practical application on warning thermal runaway. The in situ infrared spectroscopy and the in situ Raman spectroscopy are employed to investigate the nature behind the outstanding performances, which is ascribed to the direct interaction between electrolyte molecules and Bi 2 O 3 nanosheets.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Jianbin Pan",
+          "Jifeng Chu",
+          "Lu Zhang",
+          "Kehan Bo",
+          "Aijun Yang",
+          "Huan Yuan",
+          "Mingzhe Rong",
+          "Xiaohua Wang"
+        ],
+        "year": 2024,
+        "published_date": "2024-09-20",
+        "venue": "Advanced Functional Materials",
+        "doi": "10.1002/adfm.202407408",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/adfm.202407408",
+        "citation_count": 62,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4404227874",
+            "url": "https://doi.org/10.1002/adfm.202407408",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4409387187",
+        "title": "Advances in Early Warning of Thermal Runaway in Lithium‐Ion Battery Energy Storage Systems",
+        "abstract": "Thermal runaway is a critical safety concern in lithium‐ion battery energy storage systems. This review comprehensively analyzes state‐of‐the‐art sensing technologies and strategies for early detection and warning of thermal runaway events. The primary inducing factors, evolution mechanism, and characteristic reactions at various stages are discussed. Detectable signals during thermal runaway, including temperature, gas emissions, pressure, strain, and acoustic signals, are examined, along with advancements in corresponding sensing technologies. The importance of sensor implantation, collaboration, and communication within battery cells is highlighted, as well as the development of intelligent algorithms and early warning models. Miniaturized, integrated, and arrayed sensors within battery cells are identified as an inevitable trend in advancing safety monitoring systems. Intrinsically safe design of future battery systems, considering distinct thermal runaway characteristics of emerging technologies, is crucial for enhancing safety and reliability. Future research shall focus on developing advanced sensing technologies for real‐time, in situ monitoring, establishing a new paradigm for thermal runaway diagnosis using intelligent algorithms, and integrating battery models with these algorithms for accurate state estimation and early warnings. This review provides insights to guide the development of advanced sensing and early warning strategies, facilitating the widespread adoption of renewable energy storage technologies.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Duzhao Han",
+          "Juan Wang",
+          "Chengxian Yin",
+          "Yuxin Zhao"
+        ],
+        "year": 2025,
+        "published_date": "2025-04-12",
+        "venue": "Advanced Sensor Research",
+        "doi": "10.1002/adsr.202400165",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/adsr.202400165",
+        "citation_count": 63,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4409387187",
+            "url": "https://doi.org/10.1002/adsr.202400165",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4416253784",
+        "title": "Reversible overcharge threshold and multi-parameter early warning strategy for thermal runaway prevention in lithium-ion batteries",
+        "abstract": null,
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Kang Li",
+          "Haoran Ren",
+          "Hua Zhang",
+          "Qizhong Min",
+          "Jinjun Yan",
+          "Chao Li",
+          "Liaokuo Song",
+          "Qize He",
+          "Soheil Mohtaram"
+        ],
+        "year": 2025,
+        "published_date": "2025-11-16",
+        "venue": "Applied Thermal Engineering",
+        "doi": "10.1016/j.applthermaleng.2025.129083",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1016/j.applthermaleng.2025.129083",
+        "citation_count": 9,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4416253784",
+            "url": "https://doi.org/10.1016/j.applthermaleng.2025.129083",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4384134080",
+        "title": "Optical Fiber‐Based Gas Sensing for Early Warning of Thermal Runaway in Lithium‐Ion Batteries",
+        "abstract": "Owing to constantly increasing energy density and power density, thermal runaway is becoming the most dangerous event in lithium‐ion batteries, while gas sensing can provide the earliest and clearest signals for forewarning the advent of thermal runaway. However, gas‐sensing signals are not included in current battery management systems (BMSs). Especially for the challenging in‐cell sensing, gas sensing demonstrates significant advantages over out‐of‐cell sensing in the aspect of collecting signals precisely and in a timely manner. The integration of gas sensing with batteries is an important and valuable topic. In this review, the necessity and challenge of in‐cell sensing are expounded, the importance and promise of in‐cell gas sensing are highlighted, optical fiber‐based gas sensing technologies for in‐cell applications are summarized, and the engineering issues of integrating sensors with battery system are discussed. The topic of this article deserves more attention and efforts for the development of cell‐level BMSs and safe batteries in future.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Xuanren Chen",
+          "Lin Gan",
+          "Xin Guo"
+        ],
+        "year": 2023,
+        "published_date": "2023-07-12",
+        "venue": "Advanced Sensor Research",
+        "doi": "10.1002/adsr.202300055",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/adsr.202300055",
+        "citation_count": 24,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4384134080",
+            "url": "https://doi.org/10.1002/adsr.202300055",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4412586741",
+        "title": "Thermochromic Gires‐Tournois Resonators with Tellurium for Battery Thermal Runaway Warning",
+        "abstract": "Effective temperature monitoring is crucial for preventing battery fires caused by thermal runaway, ensuring human safety, and providing timely warnings. While thermochromic materials offer intuitive, real-time temperature visualization, their slow response times remain them unsuitable for battery monitoring. A thermochromic Gires-Tournois (GT) resonator specifically designed for rapid and accurate battery temperature detection in the critical range below 80 °C is introduced, where thermal runaway risks can be effectively mitigated. Central to this design is an ultrathin (10 nm) thermo-responsive tellurium film, paired with a protective glass layer and an underlying metallic mirror. This thermochromic GT resonator exhibits reversible temperature detection over multiple cycles, actively responding to temperature changes through partial melting of tellurium, which alters its complex refractive index-a property discovered in the 1960s but now harnessed for this novel application. Notably, the resonator monitors both specific temperature points and overall heat transfer across the battery surface, achieving sub-second response times in an untethered manner. These findings position the thermochromic GT resonator as a promising platform for direct, intuitive, and compact temperature monitoring in energy storage systems.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Hyun Min Kim",
+          "JuHyeong Lee",
+          "Juhwan Kim",
+          "Gyurin Kim",
+          "Jang‐Hwan Han",
+          "Joo Hwan Ko",
+          "Young Min Song",
+          "Hyeon‐Ho Jeong"
+        ],
+        "year": 2025,
+        "published_date": "2025-07-23",
+        "venue": "Advanced Materials",
+        "doi": "10.1002/adma.202511261",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/adma.202511261",
+        "citation_count": 14,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4412586741",
+            "url": "https://doi.org/10.1002/adma.202511261",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7123802062",
+        "title": "A Self-Decoupling Multimodal Sensor for Enhanced Early Warning of Lithium-Ion Battery Thermal Runaway",
+        "abstract": "Lithium-ion batteries (LIBs) are central to sustainable energy systems but are vulnerable to thermal runaway (TR), necessitating robust safety monitoring. Conventional single-sensor systems cannot decouple the coupled electrochemical, thermal, and mechanical processes, while existing multimodal sensors suffer from signal cross-talk and large footprints in practical applications. Here, we introduce an insect-inspired, self-decoupling multimodal sensor, fabricated via maskless laser direct writing, that leverages distinct sensing mechanisms and orthogonal output signals for simultaneous strain, temperature, and gas detection. The sensor achieves reliable intrinsic decoupling of strain and temperature over 20 to 110 °C, along with an independent gas response. Seamlessly integrated onto lithium iron phosphate (LiFePO4) cells, it captures real-time multimodal data during both normal and TR events. Coupled with a bespoke multiphysics model, this platform reconstructs the thermal-mechanical evolution of LIBs. Our work provides a compact and durable strategy for precise real-time monitoring and early warning of battery failure.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Zhenglin Li",
+          "Meiyuan Jiao",
+          "K. Chen",
+          "Yangyang Gao",
+          "Yang Gao",
+          "Cheng Lian",
+          "Jianrui Zhang",
+          "Fuzhen Xuan"
+        ],
+        "year": 2026,
+        "published_date": "2026-01-13",
+        "venue": "Research",
+        "doi": "10.34133/research.1120",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.34133/research.1120",
+        "citation_count": 17,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7123802062",
+            "url": "https://doi.org/10.34133/research.1120",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4391400937",
+        "title": "Early Detection of Li-Ion Battery Thermal Runaway Using Commercial Diagnostic Technologies",
+        "abstract": "The rate of electric vehicle (EV) adoption, powered by the Li-ion battery, has grown exponentially; largely driven by technological advancements, consumer demand, and global initiatives to reduce carbon emissions. As a result, it is imperative to understand the state of stability (SoS) of the cells inside an EV battery pack. That understanding will enable the warning of or prevention against catastrophic failures that can lead to serious injury or even, loss of life. The present work explores rapid electrochemical impedance spectroscopy (EIS) coupled with gas sensing technology as diagnostics to monitor cells and packs for failure markers. These failure markers can then be used for onboard assessment of SoS. Experimental results explore key changes in single cells and packs undergoing thermal or electrical abuse. Rapid EIS showed longer warning times, followed by VOC sensors, and then H 2 sensors. While rapid EIS gives the longest warning time, with the failure marker often appearing before the cell vents, the reliability of identifying impedance changes in single cells within a pack decreases as the pack complexity increases. This provides empirical evidence to support the significant role that cell packaging and battery engineering intricacies play in monitoring the SoS.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Loraine Torres-Castro",
+          "Alex Martin Bates",
+          "Nathan Brenner Johnson",
+          "Genaro Quintana",
+          "Lucas Gray"
+        ],
+        "year": 2024,
+        "published_date": "2024-02-01",
+        "venue": "Journal of The Electrochemical Society",
+        "doi": "10.1149/1945-7111/ad2440",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1149/1945-7111/ad2440",
+        "citation_count": 63,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4391400937",
+            "url": "https://doi.org/10.1149/1945-7111/ad2440",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4407192189",
+        "title": "Research Progress on Thermal Runaway Warning Methods and Fire Extinguishing Technologies for Lithium-Ion Batteries",
+        "abstract": "Lithium-ion batteries (LIBs), valued for their high energy density, long lifespan, and low environmental impact, are widely used in electric vehicles (EVs) and energy storage. However, increased energy density has exacerbated thermal runaway (TR) issues, hindering large-scale applications. This paper systematically analyzes the mechanisms of TR and strategies for early warning and prevention to enhance battery safety. It begins by detailing TR mechanisms and their triggers, then reviews various TR early warning technologies, fire prevention methods, and the effectiveness and mechanisms of novel extinguishing agents such as hydrogels, perfluorohexanone, liquid nitrogen (LN), dry powder, and aqueous vermiculite dispersion (AVD). The study also explores advancements in new fire-retardant coatings for batteries. Finally, it summarizes current challenges and forecasts future research directions in battery technology. This review offers readers a clear, systematic overview of TR mechanisms, warning systems, and prevention technologies, providing comprehensive insights into TR management.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Peicheng Shi",
+          "Hailong Zhu",
+          "Xinlong Dong",
+          "Bin Hai"
+        ],
+        "year": 2025,
+        "published_date": "2025-02-06",
+        "venue": "World Electric Vehicle Journal",
+        "doi": "10.3390/wevj16020081",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/wevj16020081",
+        "citation_count": 31,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4407192189",
+            "url": "https://doi.org/10.3390/wevj16020081",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7133501287",
+        "title": "Thermal Runaway in Lithium-Ion Batteries: A Review of Mechanisms, Prediction Approaches, and Mitigation Strategies",
+        "abstract": "Thermal runaway is one of the most critical safety challenges limiting the widespread deployment of lithium-ion batteries in electric vehicles, energy storage systems, and aerospace applications. With the continuous increase in battery energy density, the fault-to-failure transition becomes increasingly rapid, which makes early detection and effective intervention quite difficult. This review systematically summarizes the fundamental mechanisms underlying thermal runaway that drive the escalation of battery hazards. Existing thermal runaway prediction and early warning approaches are comprehensively classified into electrical, thermal, mechanical/gas, and data-driven categories. The detection principles, performance characteristics, and current limitations are critically analyzed. Furthermore, research progress in mitigation and suppression, including system-level thermal management, material-level approach, and structure modification, is discussed. This work aims to support the development of advanced early-warning technologies and to provide guidance for the design of safer next-generation lithium-ion battery systems.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Zeyu Chen",
+          "Jiakai Zhang",
+          "Chengxin Liu",
+          "Chengyan Yang",
+          "Shuxian Chen"
+        ],
+        "year": 2026,
+        "published_date": "2026-03-03",
+        "venue": "Batteries",
+        "doi": "10.3390/batteries12030088",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/batteries12030088",
+        "citation_count": 49,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7133501287",
+            "url": "https://doi.org/10.3390/batteries12030088",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4416003803",
+        "title": "Closed-Loop Multimodal Framework for Early Warning and Emergency Response for Overcharge-Induced Thermal Runaway in LFP Batteries",
+        "abstract": "The increasing prevalence of lithium-ion batteries in energy storage and electric transportation has led to a rise in overcharge-induced thermal runaway (TR) incidents. Particularly, the TR of Lithium Iron Phosphate (LFP) batteries demonstrates distinct evolutionary stages and multimodal hazard signals. This study investigated the TR process of LFP batteries under various charging rates through five sets of gradient C-rate experiments, collecting multimodal data (temperature, voltage, gas, sound, and deformation). Drawing on the collected data, this study proposes a three-stage evolution model that systematically identifies key characteristic signals and tracks their progression pattern through each stage of TR. Subsequently, fusion-based models (for both single- and multi-rate scenarios) and a time-series-based LSTM model were developed to evaluate their classification accuracy and feature importance in the classification of TR stages. Results indicate that the fusion-based models offer greater generalization, while the LSTM model excels at modeling time-dependent dynamics. These models demonstrate complementary strengths, providing a comprehensive toolkit for risk assessment. Furthermore, for the severe TR stage, this study proposes an innovative three-dimensional dynamic emergency decision matrix comprising a toxicity index (TI), flammability index (FI), and visibility (V) to provide quantitative guidance for rescue operations in the post-accident phase. Ultimately, this study establishes a comprehensive, closed-loop framework for LFP battery safety, extending from multimodal signal acquisition and intelligent early warning to quantified emergency response. This framework provides both a robust theoretical basis and practical tools for managing TR risk throughout the entire battery lifecycle.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Jikai Tian",
+          "Weiwei Qi",
+          "Jiao Wang",
+          "Jun Shen"
+        ],
+        "year": 2025,
+        "published_date": "2025-11-07",
+        "venue": "Fire",
+        "doi": "10.3390/fire8110437",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/fire8110437",
+        "citation_count": 5,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4416003803",
+            "url": "https://doi.org/10.3390/fire8110437",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7224537888",
+        "title": "Non‐Invasive Smart Pressure Sensor for Early‐Stage Thermal Runaway Warning for Cylindrical Batteries",
+        "abstract": "Batteries have been widely applied in various fields due to the advantages such as high energy density, long service life and so on, whereas they are accompanied by frequent thermal runaway incidents and this is a worldwide challenge. However, non-invasive warning methods capable of providing early-stage alerts are missing, especially for non-planar sidewall pressure monitoring of cylindrical batteries. Here, a smart pressure sensor based on shape memory sensing composite is introduced, which enables conformal contact with cylindrical batteries and can continuously monitor the lateral pressure caused by volume expansion during charging-discharging. Moreover, the assembly process, designed based on COMSOL simulations, ensures conformal contact between the sensor and the test interface, effectively preventing uneven stress distribution during the assembly of the multi-layer structure. This smart sensor features impressive stability and recoverability, a broad pressure detection range (50-2340 kPa), excellent hysteresis error (1.17%), high linearity (R2 = 0.99) and a maximum deviation of 1.56% over 20000 cycles. It can monitor radial pressure changes, achieving a warning time ratio of 80%, 84%, 86%, and 79% in thermal runaway tests on 18650, 21700 ternary lithium-ion batteries, 32700 LiFePO4 battery and 18650 sodium-ion battery, respectively. Timely measures after warning can prevent thermal runaway.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Yi Liu",
+          "Ang Wang",
+          "Yingying Xu",
+          "Yaobo Wu",
+          "Yang Shaohua",
+          "邹佑云",
+          "Xinyu Wang",
+          "Yuqi Huang",
+          "Zongrong Wang",
+          "Shaoxing Qu"
+        ],
+        "year": 2026,
+        "published_date": "2026-10-29",
+        "venue": "Small",
+        "doi": "10.1002/smll.76428",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/smll.76428",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7224537888",
+            "url": "https://doi.org/10.1002/smll.76428",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4413252159",
+        "title": "Advances in Thermal Management of Lithium-Ion Batteries: Causes of Thermal Runaway and Mitigation Strategies",
+        "abstract": "With the widespread use of lithium-ion batteries in electric vehicles, energy storage systems, and portable electronic devices, concerns regarding their thermal runaway have escalated, raising significant safety issues. Despite advances in existing thermal management technologies, challenges remain in addressing the complexity and variability of battery thermal runaway. These challenges include the limited heat dissipation capability of passive thermal management, the high energy consumption of active thermal management, and the ongoing optimization of material improvement methods. This paper systematically examines the mechanisms through which three main triggers—mechanical abuse, thermal abuse, and electrical abuse—affect the thermal runaway of lithium-ion batteries. It also reviews the advantages and limitations of passive and active thermal management techniques, battery management systems, and material improvement strategies for enhancing the thermal stability of batteries. Additionally, a comparison of the principles, characteristics, and innovative examples of various thermal management technologies is provided in tabular form. The study aims to offer a theoretical foundation and practical guidance for optimizing lithium-ion battery thermal management technologies, thereby promoting their development for high-safety and high-reliability applications.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Tiansi Wang",
+          "Haoran Liu",
+          "Wanlin Wang",
+          "Weiran Jiang",
+          "Yixiang Xu",
+          "Simeng Zhu",
+          "Qingliang Sheng"
+        ],
+        "year": 2025,
+        "published_date": "2025-08-07",
+        "venue": "Processes",
+        "doi": "10.3390/pr13082499",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/pr13082499",
+        "citation_count": 30,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4413252159",
+            "url": "https://doi.org/10.3390/pr13082499",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7204058057",
+        "title": "Prognostic Approaches for Early Detection of Thermal Runaway in Lithium‐Ion Batteries",
+        "abstract": "Thermal runaway in a lithium‐ion cell is an uncontrollable self‐heating process, which can result in a fire, smoke, or in some cases, an explosion. Since thermal runaway cannot always be prevented, there is interest in detecting it prior to its onset. This paper reviews experimental and modeling studies focused on the early detection of thermal runaway, including methodologies that incorporate voltage, current, impedance, state of charge, temperature, force, strain, pressure, acoustic, and gas‐emission indicators. The paper then compares the methodologies based on their capability to detect thermal runaway triggered by different types of causes (electrical, mechanical, and thermal), the extent of advance warning provided for effective mitigation or evacuation, detection accuracy (minimizing false positives and false negatives), compatibility with different cell chemistries and form factors, implementation complexity, and system‐level practicality. Beyond detection, the paper reviews safety intervention strategies to deploy after anomalies are identified, including battery management system (BMS)‐based protective actions, active cooling approaches, thermal propagation mitigation techniques, and fire‐suppression methods.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Sahithi Maddipatla",
+          "Byoungchul Kwon",
+          "Judith A. Jeevarajan",
+          "Michael G. Pecht"
+        ],
+        "year": 2026,
+        "published_date": "2026-08-23",
+        "venue": "Battery energy",
+        "doi": "10.1002/bte2.70149",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/bte2.70149",
+        "citation_count": 2,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7204058057",
+            "url": "https://doi.org/10.1002/bte2.70149",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7170072813",
+        "title": "Regime-Aware Physics-Guided Early Warning of Lithium-Ion Battery Thermal Runaway Using Thermo-Mechanical Signals",
+        "abstract": "Thermal runaway in lithium-ion batteries poses a major safety risk to electric vehicles and energy storage systems. Current early-warning methods depend mainly on temperature and may therefore miss mechanical precursors that emerge before rapid heating. We introduce a regime-aware, physics-guided framework that integrates temperature, voltage, force, deformation, and state-of-charge measurements for early warning under controlled mechanical abuse. A lightweight convolutional classifier first infers safe, warning, or danger regimes from mechanical signals. These regime estimates then condition a causal temporal convolutional backbone through feature-wise linear modulation, physics-biased attention, and regime-dependent gating. Joint learning unifies regime identification, thermal-runaway detection, and time-to-disaster estimation. We evaluate the framework using leave-one-experiment-out cross-validation on 30 mechanical-abuse tests across state-of-charge levels of 10%, 50%, and 90% and two loading protocols. The method achieves an F1 score of 0.89, a high-temperature prediction root-mean-square error of 12.3 °C, a mean warning lead time of 15.6 s, a detection success rate of 0.92, and an experiment-level false alarm rate of 2.7%. Its lead time exceeds that of the strongest baseline by 69.6%. Removing force reduces the lead time by 60.3%, highlighting the value of mechanical precursors. These results support regime-aware thermo-mechanical fusion as a promising strategy for earlier and more reliable thermal-runaway warning under controlled abuse conditions.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Syed Sajid Ullah",
+          "Muhammad Zunair Zamir",
+          "Salman Khan"
+        ],
+        "year": 2026,
+        "published_date": "2026-07-21",
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2607.18860",
+        "arxiv_id": "2607.18860",
+        "url": "https://arxiv.org/abs/2607.18860",
+        "citation_count": 1,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7170072813",
+            "url": "https://arxiv.org/abs/2607.18860",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7147587008",
+        "title": "Thermal Runaway Analysis and Prevention Strategies for Lithium-Ion Batteries",
+        "abstract": "Lithium-ion batteries have been used in batteries of electric vehicles, consumer electronics, and industrial test devices in a large degree because of their large energy density and their charging ability for many times. Cyclic and repetitive testing Environmental conditions the Charge Discharge Charge (CDC) testing environments expose the batteries to repeated cycling, large current loads, intense and many state-of-charge transitions, and very high thermal and electrochemical stress levels. Such conditions enhance a threat of thermal runaway that is a severe safety issue that involves the uncontrolled heat generation resulting in a fire or an explosion. In this paper, the phenomenon of thermal runaway in the work of lithium-ion batteries in CDC condition has been developed in detail. The experimental assessment was then repeated at various C-rates and ambient temperatures using real-time interactive thermal imaging, embedded thermocouples, and philosophical voltagecurrent in determining the initial signs of C -indication of thermal inconsistency. The paper also suggests a whole set of passive temperature control and active change on the battery management system (BMS), such as the dynamical feedback control on the temperature, active current control and the outlier forecasting etc. The findings indicate that the traditional BMS protection plans cannot be used in long-term situations of CDC testing. The suggested multilayer prevention approach is an efficient tool that will eliminate the threat of thermal runaway and enhance operational safety and test reliability. The results set a practical idea on how to test batteries more safely, and their practical advice can be used in longer-term solutions to a larger-scale approach to improving thermal performance in real-world lithium-ion based battery systems.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "S.D.Johny Davis Franklin",
+          "Raja Kannan",
+          "Surrya Prakash Dillibabu"
+        ],
+        "year": 2026,
+        "published_date": "2026-03-30",
+        "venue": "IARJSET",
+        "doi": "10.17148/iarjset.2026.133111",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.17148/iarjset.2026.133111",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7147587008",
+            "url": "https://doi.org/10.17148/iarjset.2026.133111",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W3189286094",
+        "title": "Thermal Runaway and Fire Suppression Applications for Different Types of Lithium Ion Batteries",
+        "abstract": "With the improvement of lithium-ion battery (LIB) technology, safety is becoming increasingly urgent topic for battery electric vehicles (BEVs). Short circuits, overcharging, high temperatures and overheating can cause thermal runaway reactions and the release of the flammable electrolyte which makes fire suppression very difficult. This study focuses on the mechanism of thermal runaway and fire suppression applications of LIBs. In order to understand this, 10 experiments were carried out. The experiments were divided into as Exp. A and Exp. B. A manual water suppression system was used in Exp. A and an automatic boron-based suppression system (AUT-BOR) was used in Exp. B. LIBs were heated in a controlled manner with a heat source and the effects of thermal runaway and fire suppression were observed. In Exp. A, a large amount of water was required to extinguish the LIB fires. The holes and slits which formed in the LIB after a fire were useful for injecting water. A projectile effect of cylindrical cells was observed in Exp. A. The Exp. B results showed that AUT-BOR mitigates risks effectively and safely. Also, AUT-BOR provides an early fire warning system and spot cooling to prevent thermal runaway reactions while localizing and suppressing the fire. In Exp. B, fire detection and suppression occurred without any explosion.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Çağrı Ün",
+          "Kadir Aydın"
+        ],
+        "year": 2021,
+        "published_date": "2021-08-05",
+        "venue": "Vehicles",
+        "doi": "10.3390/vehicles3030029",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/vehicles3030029",
+        "citation_count": 63,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W3189286094",
+            "url": "https://doi.org/10.3390/vehicles3030029",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7125634142",
+        "title": "Ru‐Ag Dual Atom Sites for Methane Detection Enabling Intelligent Thermal Runaway Warning in Lithium‐Ion Batteries",
+        "abstract": "Early detection of thermal runaway (TR) is essential for lithium‐ion battery (LIB) safety, as unchecked TR risks catastrophic failures in energy storage systems. Gas‐based sensing offers a faster and more direct approach by detecting decomposition products at the molecular level. CH 4, a key early‐emission gas, holds particular promise but remains difficult to detect at room temperature due to its chemical inertness. Here, we report a CH 4 sensor based on atomically co‐doped Ru and Ag on MoS 2, where adjacent single‐atom sites synergistically enhance CH 4 adsorption and activation. The co‐doped sensor exhibits up to 5‐fold higher sensitivity than pristine MoS 2, enabling reliable ppm level detection at ambient conditions. Integrated into a battery module, the sensor delivers an early thermal runaway warning 90 s ahead of temperature and voltage signals. Combined with control elements such as fans and alarms, this platform enables real‐time safety management, significantly improving the reliability of LIBs in electric vehicles and grid storage.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Tianshui Liang",
+          "Weifang Ma",
+          "Yuhang Song",
+          "Wenqi Hou",
+          "Zongke Li",
+          "Jiayi Liu",
+          "Wen Wang",
+          "Yang Jin",
+          "Ronghan Wei",
+          "Qiyan Wang"
+        ],
+        "year": 2025,
+        "published_date": "2025-12-25",
+        "venue": "Rare Metals",
+        "doi": "10.1002/rar2.70098",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/rar2.70098",
+        "citation_count": 3,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7125634142",
+            "url": "https://doi.org/10.1002/rar2.70098",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7224992229",
+        "title": "Multistage Thermally Responsive Aerogel for Full‐Cycle Thermal Protection in Battery Modules to Prevent Thermal Runaway Propagation",
+        "abstract": "Thermal runaway propagation (TRP) remains a critical safety challenge for lithium‐ion batteries (LIBs). However, traditional thermal protection materials cannot address the coupled hazards of heat, flames, and explosion‐induced mechanical impact during TR. Herein, a multistage thermal response aerogel strategy for full‐cycle TR protection was designed. During the controllable stage, the aerogel releases water vapor, which not only reduces the theoretical oxygen mole fraction to 4.07% but also enables early warning through changes in local humidity. During the uncontrollable stage, Co‐BDC‐assisted decomposition sustains the evolution of flame‐retardant gases, enabling prolonged flame suppression. Meanwhile, an in situ ceramization reaction is triggered, generating a dense ceramic layer on the aerogel surface. Together with sustained gas‐phase flame suppression, this condensed‐phase ceramic barrier effectively suppresses flame propagation. The sandwich‐like porous structure of the aerogel creates a tortuous heat‐transfer pathway, suppressing heat transfer. Furthermore, in situ ceramization enhances the compressive strength of the aerogel from 1.25 to 4.5 MPa, enabling resistance against explosion‐induced mechanical impact during TR. TRP experiments conducted on different battery modules confirmed that the aerogel effectively suppresses TRP. This study demonstrates a strategy for thermal protection materials that is tailored to the stages of TR, ensuring the operational safety of battery modules.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Huan Zhong",
+          "Chen Y. Tang",
+          "Zhangwen Xie",
+          "Guoxin Xing",
+          "Wanxing Zheng",
+          "Yufei Tang"
+        ],
+        "year": 2026,
+        "published_date": "2026-10-31",
+        "venue": "Advanced Functional Materials",
+        "doi": "10.1002/adfm.79404",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/adfm.79404",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7224992229",
+            "url": "https://doi.org/10.1002/adfm.79404",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4383347327",
+        "title": "Experimental Investigation of the Thermal Runaway Propagation Characteristics and Thermal Failure Prediction Parameters of Six-Cell Lithium-Ion Battery Modules",
+        "abstract": "Efforts to meet regulations ensuring the safety of lithium-ion battery (LIB) modules in electric vehicles are currently limited in their ability to provide sufficient safe escape times in the event of thermal runaway (TR). Thermal runaway occurs when the heat generation of a battery module exceeds its heat removal capacity, leading to a rapid increase in temperature and uncontrolled heat release. To address this issue, this study focuses on evaluating the cascading thermal failure characteristics of six-cell LIB modules under an air environment in an experimental combustion chamber. Sensors are strategically placed at advantageous locations to capture changes in various characteristic parameters, including LIB temperature, module voltage, module mass, and the concentrations of venting gases in the combustion chamber. Analysis of the variations in these characteristic parameters over time aims to identify effective signals that can predict thermal failure conditions with a maximum warning time. The results demonstrate that monitoring LIB temperature provides the shortest advance warning of TR propagation within the module. However, module voltage measurements offer a warning that is approximately 2% earlier on average. On the other hand, measurements of the module mass and concentrations of venting gases in the combustion chamber allow for warnings of thermal failure that are, on average, approximately 2 min earlier than those based solely on LIB temperature. These findings can serve as guidance for improving the safety of LIBs, enhancing the reliability of fault detection systems, and exceeding the safe escape time requirements set by current global regulations.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Hongxu Li",
+          "Qing Gao",
+          "Yan  Fu WANG"
+        ],
+        "year": 2023,
+        "published_date": "2023-07-05",
+        "venue": "Energies",
+        "doi": "10.3390/en16135172",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/en16135172",
+        "citation_count": 21,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4383347327",
+            "url": "https://doi.org/10.3390/en16135172",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4415220493",
+        "title": "Live-stream infrared perception for lithium-ion battery thermal diagnosis",
+        "abstract": "Accurate thermal fault localization in densely packed lithium-ion battery packs is significantly challenged by mutual cell occlusion, hindering traditional single-perspective monitoring and thermal runaway prevention. To overcome this, we propose a novel two-stage thermal characterization and localization framework. Its core innovation uses real-time camera rotation to capture multi-perspective surface thermal images, effectively circumventing occlusion. Stage 1 uses a detection transformer (DETR) for coarse target characterization via video instance query and frame tracking. Stage 2 achieves precise cell-level fault localization using a 3D incoherent region detector combined with point quadtree-based mask fine-adjustment. Tested on Ansys Fluent-generated battery models under varying ambient temperatures, the system provides robust, accurate end-to-end thermal fault cell positioning under occlusion, achieving 0.78 mAP, 0.75 mAR, and 8.0 FPS inference speed with a 4.5G-parameter model. The refinement of the segmentation boundary in this work makes it clearer and provides a new paradigm for battery fault location using thermal imaging.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Luyu Tian",
+          "Chaoyu Dong",
+          "Huiqing Qi",
+          "Guoyu Fu",
+          "Hongjie Jia"
+        ],
+        "year": 2025,
+        "published_date": "2025-10-15",
+        "venue": "iScience",
+        "doi": "10.1016/j.isci.2025.113774",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1016/j.isci.2025.113774",
+        "citation_count": 7,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4415220493",
+            "url": "https://doi.org/10.1016/j.isci.2025.113774",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7124953975",
+        "title": "A Review of Gas-Sensitive Materials for Lithium-Ion Battery Thermal Runaway Monitoring",
+        "abstract": "Lithium-ion batteries (LIBs) face the safety hazard of thermal runaway (TR). Gas-sensing-based monitoring is one of the viable warning approaches for batteries during operation, and TR warning using semiconductor gas sensors has garnered widespread attention. This review presents a comprehensive analysis of the latest advances in this field. It details the gas release characteristics during the TR failure process and identifies H2, electrolyte vapor, CO, CO2, and CH4 as effective TR warning markers. The core of this review lies in an in-depth critical analysis of gas-sensing materials designed for these target gases, systematically summarizing the design, performance, and application research of semiconductor gas-sensing materials for each aforementioned gas in battery monitoring. We further summarize the current challenges of this technology and provide an outlook on future development directions of gas-sensing materials, including improved selectivity, integration, and intelligent advancement. This review aims to provide a roadmap that directs the rational design of next-generation sensing materials and fast-tracks the implementation of gas-sensing technology for enhanced battery safety.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Jian Zhang",
+          "Zhili Li",
+          "Lei Huang"
+        ],
+        "year": 2026,
+        "published_date": "2026-01-19",
+        "venue": "Molecules",
+        "doi": "10.3390/molecules31020347",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/molecules31020347",
+        "citation_count": 11,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7124953975",
+            "url": "https://doi.org/10.3390/molecules31020347",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4386252821",
+        "title": "Operando monitoring of thermal runaway in commercial lithium-ion cells via advanced lab-on-fiber technologies",
+        "abstract": "Operando monitoring of complex physical and chemical activities inside rechargeable lithium-ion batteries during thermal runaway is critical to understanding thermal runaway mechanisms and giving early warning of safety-related failure. However, most existing sensors cannot survive during such extremely hazardous thermal runaway processes (temperature up to 500 °C accompanied by fire and explosion). To address this, we develop a compact and multifunctional optical fiber sensor (12 mm in length and 125 µm in diameter) capable of insertion into commercial 18650 cells to continuously monitor internal temperature and pressure effects during cell thermal runaway. We observe a stable and reproducible correlation between the cell thermal runaway and the optical response. The sensor's signal shows two internal pressure peaks corresponding to safety venting and initiation of thermal runaway. Further analysis reveals that a scalable solution for predicting imminent thermal runaway is the detection of the abrupt turning range of the differential curves of cell temperature and pressure, which corresponds to an internal transformation between the cell reversible and irreversible reactions. By raising an alert even before safety venting, this new operando measurement tool can provide crucial capabilities in cell safety assessment and warning of thermal runaway.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Wenxin Mei",
+          "Zhi Liu",
+          "Chengdong Wang",
+          "Chuang Wu",
+          "Yubin Liu",
+          "Pengjie Liu",
+          "Xudong Xia",
+          "Xiaobin Xue",
+          "Xile Han",
+          "Jinhua Sun",
+          "Gaozhi George Xiao",
+          "Hwa‐Yaw Tam",
+          "Jacques Albert",
+          "Qingsong Wang",
+          "Tuan Guo"
+        ],
+        "year": 2023,
+        "published_date": "2023-08-29",
+        "venue": "Nature Communications",
+        "doi": "10.1038/s41467-023-40995-3",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1038/s41467-023-40995-3",
+        "citation_count": 480,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4386252821",
+            "url": "https://doi.org/10.1038/s41467-023-40995-3",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4410564644",
+        "title": "Experimental and Simulation-Based Study on Thermal Runaway Characteristics of 18650 Lithium-Ion Batteries and Thermal Propagation Patterns in Battery Packs",
+        "abstract": "The thermal runaway of lithium-ion batteries is a critical factor influencing their safety. Investigating the thermal runaway characteristics is essential for battery safety design. In this study, the thermal runaway characteristics of 18650 lithium-ion batteries under different SOCs were systematically analyzed by experiment and simulation. It was found that at high SOC (100%), the highly lithium state accelerated lattice oxygen release, promoted the formation of LiNiO and intensified electrolytic liquid oxygenation combustion, while at low SOC (20%), the reduction environment dominated, and the metal Ni and residual graphite were significantly enriched. Gas analysis shows that CO2 and H2 account for more than 80%, and their proportion is regulated by SOC. Temperature and pressure monitoring showed that the increase in SOC significantly increased the thermal runaway peak temperature (100% SOC up to 508.4 °C) and pressure (0.531 MPa). The simulation results show that when the battery pack is out of control, the ejection fire and explosion pressure wave are concentrated in the middle and upper region (overpressure up to 0.8 MPa). This study reveals the mechanism by which SOC affects the path of product and gas generation by regulating the oxidation/reduction balance, which lays a theoretical and simulation foundation for the safe design of batteries and the quantitative evaluation of thermal runaway.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Yao Yao",
+          "Xu Peng",
+          "Lei Gao",
+          "Haozhe Xing",
+          "Xiaohui Xu",
+          "Juan Gu",
+          "Lu Liu",
+          "Songlin Yue",
+          "Yanyu Qiu",
+          "Yu Wang",
+          "Zhi Zhang"
+        ],
+        "year": 2025,
+        "published_date": "2025-05-21",
+        "venue": "Batteries",
+        "doi": "10.3390/batteries11050202",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/batteries11050202",
+        "citation_count": 7,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4410564644",
+            "url": "https://doi.org/10.3390/batteries11050202",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4367728565",
+        "title": "Gas Characterization-based Detection of Thermal Runaway Fusion in Lithium-ion Batteries",
+        "abstract": "A novel approach for real-time detection of lithium-ion battery thermal runaway has been proposed to enable the monitoring of thermal runaway states during storage, transportation, and use, and to prevent safety hazards such as fire and explosion. This approach uses the fusion of high-precision, high-sensitivity photoelectric and electrochemical detection techniques based on the dual-wavelength principle. To analyze the thermal runaway mechanism of lithium-ion batteries, four important gas parameters — CO, EX, H2, and CO2 — were obtained to indicate the thermal runaway state, and the characterization of these parameters under different thermal runaway states of lithium-ion batteries was studied. A real-time detection system is designed and validated through experiments involving overcharging, over-discharging, and puncturing of lithium-ion batteries. This method is suitable for the real-time detection of thermal runaway in lithium-ion battery products and can also provide a basis for evaluating the life and reliability of lithium-ion batteries.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Wen LI",
+          "Hao Zhou",
+          "XueKe LUO",
+          "Binbin Lyu",
+          "Sijia Hao"
+        ],
+        "year": 2023,
+        "published_date": "2023-05-02",
+        "venue": "Electrochemistry",
+        "doi": "10.5796/electrochemistry.23-00035",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.5796/electrochemistry.23-00035",
+        "citation_count": 15,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4367728565",
+            "url": "https://doi.org/10.5796/electrochemistry.23-00035",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7233655376",
+        "title": "Early Detection of Thermal Runaway with Advanced Diagnostics",
+        "abstract": null,
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [],
+        "year": 2026,
+        "published_date": "2026-01-01",
+        "venue": "ROSA P",
+        "doi": null,
+        "arxiv_id": null,
+        "url": "https://rosap.ntl.bts.gov/view/dot/88514",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7233655376",
+            "url": "https://rosap.ntl.bts.gov/view/dot/88514",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4394808552",
+        "title": "Experimental analysis and safety assessment of thermal runaway behavior in lithium iron phosphate batteries under mechanical abuse",
+        "abstract": "Mechanical abuse can lead to internal short circuits and thermal runaway in lithium-ion batteries, causing severe harm. Therefore, this paper systematically investigates the thermal runaway behavior and safety assessment of lithium iron phosphate (LFP) batteries under mechanical abuse through experimental research. Mechanical abuse experiments are conducted under different conditions and battery state of charge (SOC), capturing force, voltage, and temperature responses during failure. Subsequently, characteristic parameters of thermal runaway behavior are extracted. Further, mechanical abuse conditions are quantified, and the relationship between experimental conditions and battery characteristic parameters is analyzed. Finally, regression models for battery safety boundaries and the degree of thermal runaway risk are established. The research results indicate that the extracted characteristic parameters effectively reflect internal short circuit (ISC) and thermal runaway behaviors, and the regression models provide a robust description of the battery's safety boundaries and thermal runaway risk degree. This work sheds light on understanding thermal runaway behavior and safety assessment methods for lithium-ion cells under mechanical abuse.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Zhixiong Chai",
+          "Junqiu Li",
+          "Ziming Liu",
+          "Zhengnan Liu",
+          "Xin Jin"
+        ],
+        "year": 2024,
+        "published_date": "2024-04-15",
+        "venue": "Scientific Reports",
+        "doi": "10.1038/s41598-024-58891-1",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1038/s41598-024-58891-1",
+        "citation_count": 75,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4394808552",
+            "url": "https://doi.org/10.1038/s41598-024-58891-1",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4405952934",
+        "title": "Highly Sensitive Non-Dispersive Infrared Gas Sensor with Innovative Application for Monitoring Carbon Dioxide Emissions from Lithium-Ion Battery Thermal Runaway",
+        "abstract": "The safety of power batteries in the automotive industry is of paramount importance and cannot be emphasized enough. As lithium-ion battery technology continues to evolve, the energy density of these batteries increases, thereby amplifying the potential risks linked to battery failures. This study explores pivotal safety challenges within the electric vehicle sector, with a particular focus on thermal runaway and gas emissions originating from lithium-ion batteries. We offer a non-dispersive infrared (NDIR) gas sensor designed to efficiently monitor battery emissions. Notably, carbon dioxide (CO2) gas sensors are emphasized for their ability to enhance early-warning systems, facilitating the timely detection of potential issues and, in turn, improving the overall safety standards of electric vehicles. In this study, we introduce a novel CO2 gas sensor based on the advanced pyroelectric single-crystal lead niobium magnesium titanate (PMNT), which exhibits exceptionally high pyroelectric properties compared to commercially available materials, such as lithium tantalate single crystals and lead zirconate titanate ceramics. The specific detection rate of PMNT single-crystal pyroelectric infrared detectors is more than four times higher than lithium tantalate single-crystal infrared detectors. The PMNT single-crystal NDIR gas detector is used to monitor thermal runaway in lithium-ion batteries, enabling the rapid and highly accurate detection of gases released by the battery. This research offers an in-depth exploration of real-time monitoring for power battery safety, utilizing the cutting-edge pyroelectric single-crystal gas sensor. Beyond providing valuable insights, the study also presents practical recommendations for mitigating the risks of thermal runaway in lithium-ion batteries, with a particular emphasis on the development of effective warning systems.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Liang Luo",
+          "Jianwei Chen",
+          "Aisn Gioronara Hui",
+          "Rongzhen Liu",
+          "Yao Zhou",
+          "Haitong Liang",
+          "Ziyuan Wang",
+          "Haosu Luo",
+          "Fei Yu Fang"
+        ],
+        "year": 2024,
+        "published_date": "2024-12-29",
+        "venue": "Micromachines",
+        "doi": "10.3390/mi16010036",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/mi16010036",
+        "citation_count": 24,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4405952934",
+            "url": "https://doi.org/10.3390/mi16010036",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4415156259",
+        "title": "Research Progress on the Influence of Cathode Materials on Thermal Runaway Behavior of Lithium-Ion Batteries",
+        "abstract": "The structure, chemical composition, thermal stability, and abuse responses of cathode materials are critical to the safety and economy of lithium-ion batteries (LIBs). This review systematically summarizes advances in research on how cathode materials influence LIB thermal runaway (TR) behavior. It analyzes the oxygen release from cathodes in TR mechanisms and the hazards of such oxygen generation during TR, expounds on how differences in cathode structure, chemical composition, and thermal stability affect TR behavior, and summarizes the thermal characteristics of LIBs with different cathodes under mechanical, electrical, and thermal abuse. Results indicate that oxygen released from cathode decomposition during TR oxidizes electrolytes, releasing substantial heat and gas and causing more severe TR hazards. Structural instability of cathodes leads to accelerated release of lattice oxygen, speeding up TR initiation. Chemical composition regulates thermal stability, phase transition pathways, and gas generation rates during TR, while elemental ratios affect the ease of TR triggering. Cathodes with poor thermal stability have lower thermal decomposition onset temperatures, making TR more likely to occur and intensifying reaction severity. All three abuse types trigger inherent risks of cathodes, inducing TR and significantly increasing its occurrence probability. Differences in intrinsic properties further extend to the system level, also influencing thermal runaway propagation and fire dynamics at the module level. Future research focusing on the intrinsic properties of cathodes and external abuse is of great significance for addressing LIB TR behavior.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Yanru Yang",
+          "Yang Gao",
+          "Yu Miao",
+          "Liang Yuan",
+          "Xiaoqiang Ren"
+        ],
+        "year": 2025,
+        "published_date": "2025-10-12",
+        "venue": "Batteries",
+        "doi": "10.3390/batteries11100373",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/batteries11100373",
+        "citation_count": 18,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4415156259",
+            "url": "https://doi.org/10.3390/batteries11100373",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4408320246",
+        "title": "Highly Safe All‐Solid‐State Lithium Metal Battery Enabled by Interface Thermal Runaway Regulation Between Lithium Metal and Solid‐State Electrolyte",
+        "abstract": "All‐solid‐state (ASS) Li‐metal batteries are regarded as promising energy‐storage devices due to their high energy density and improved safety. Recently, the interface thermal runaway issues between reactive Li‐metal and solid‐state electrolytes (SSEs) have attracted increasing attention, but it has been less studied. Here, using in situ high‐resolution thermal imaging, a significant stress‐release period before the interface catches fire and burns between Li metal and Li 1.5 Al 0.5 Ge 1.5 (PO 4) 3 (LAGP) SSE is found that can provide opportunities for early thermal runaway warning for the batteries. Further, a highly safe ASS Li‐metal battery without external pressure package is reported by constructing a stable heterogeneous interface layer (HIL) consisting of ALD‐coated aluminum oxide and PECVD‐deposited amorphous silicon (a‐Si), which significantly reduces the interface exothermic reaction and suppresses the interface thermal runaway both theoretically and experimentally. The ASS Li‐metal symmetric battery shows a long cycling stability both at RT and high temperature over 150 °C being at least 8‐times higher than that of the one without HIL. The assembled Li‐CO 2 battery is capable of 100 stable cycles with <3.2 V low charge potential at 500 mAg −1 at 150 °C. This work paves a way for the development of the next‐generation safe and high‐energy lithium batteries.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Zijie Lin",
+          "Qiushi Yao",
+          "Shi‐Jie Yang",
+          "Hucheng Song",
+          "Zhiqian Yu",
+          "Zhihuan Li",
+          "Shimin Chen",
+          "Min Wang",
+          "Zixu Wang",
+          "Guangbin Zhang",
+          "Linglong Zhang",
+          "Zhongwei Yu",
+          "Xiaoying Song",
+          "Kan Zhou",
+          "Wei Li",
+          "Linwei Yu",
+          "Jun Xu",
+          "Kunji Chen"
+        ],
+        "year": 2025,
+        "published_date": "2025-02-23",
+        "venue": "Advanced Functional Materials",
+        "doi": "10.1002/adfm.202424110",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1002/adfm.202424110",
+        "citation_count": 46,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4408320246",
+            "url": "https://doi.org/10.1002/adfm.202424110",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4415470118",
+        "title": "A transformer guided multi modal learning framework for predictive and causal assessment of thermal runaway in high energy batteries",
+        "abstract": "Machine Learning approaches from the present state either use unimodal data, unable to model elegant long spatial-temporal dependencies in warning systems or create early warning response datasets with limited quantitative interpretability sets. To address these shortcomings, this work introduces T-RUNSAFE, a multi-pronged, machine learning-based predictive prototype for thermal runaway assessment. The framework integrates five specialized modules: (1) ST-Former, a spatiotemporal transformer that encodes thermal gradients from thermal images and sensor logs using temporal self-attention over LSTMs, thus is superior to traditional LSTMs for capturing evolving thermal patterns; (2) FUSE-GEN, adversarial trained dual-encoder variational autoencoder, fusing acoustic emission (AE) signals and thermal embeddings into a shared latent space for early-stage internal degradation detection; (3) DEGRA-GNN, a graph attention network that capitalizes on battery electrode topology to model the spatial propagation of thermal faults; (4) CAUS-RUN, a counterfactual simulation engine employing structural causal models to attribute risk to specific spatial zones for interpretability; and (5) SENSOR-RL, a reinforcement learning module optimizing sensor sampling policies on real-time risk levels that cuts down on sensor power while still holding to detection accuracy. The experimental results show great early prediction accuracy (AUC-ROC > 0.96), high spatial degradation localization accuracy (93.5%), and a 37% decrease in power consumption of sensing. T-RUNSAFE predicts, interprets, and optimizes resource utilization for thermal runaway risk assessment. By integrating deep learning, physics-informed modeling, and causal reasoning, it enables real-time battery safety monitoring. Although challenges remain regarding sensor cost, computational overhead, and chemistry generalization, the study demonstrates the feasibility of advanced onboard battery management systems tailored for next-generation energy applications.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Sameer Sheshrao Gajghate",
+          "M. M. Noor",
+          "Subhash Kumar",
+          "Premendra Janardan Bansod",
+          "Sagar Dnyaneshwar Shelare",
+          "Keval Chandrakant Nikam",
+          "Laxmikant Dattatray Jathar",
+          "Milon Selvam Dennison"
+        ],
+        "year": 2025,
+        "published_date": "2025-10-23",
+        "venue": "Scientific Reports",
+        "doi": "10.1038/s41598-025-20886-x",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.1038/s41598-025-20886-x",
+        "citation_count": 24,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4415470118",
+            "url": "https://doi.org/10.1038/s41598-025-20886-x",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W4412048839",
+        "title": "Investigating the Thermal Runaway Characteristics of the Prismatic Lithium Iron Phosphate Battery Under a Coupled Charge Rate and Ambient Temperature",
+        "abstract": "Optimizing the charging rate is crucial for enhancing lithium iron phosphate (LFP) battery performance. The substantial heat generation during high C-rate charging poses a significant risk of thermal runaway, necessitating advanced thermal management strategies. This study systematically investigates the coupling mechanism between charging rates and ambient temperatures in overcharge-induced thermal runaway, filling the knowledge gaps associated with multi-indicator thermal management approaches. Through experiments on prismatic LFP cells across five operational conditions (1C/35 °C, 1.5C/5 °C, 1.5C/15 °C, 1.5C/25 °C, and 1.5C/35 °C), synchronized infrared thermography and electrochemical monitoring quantitatively characterize the thermal–electric coupling dynamics throughout overcharge-to-runaway transitions. The experimental findings reveal three key observations: (1) Charge rate and temperature have synergistic amplification effects on triggering thermal runaway. (2) Contrary to intuition, while low-current/high-temperature charging enhances safety versus high-current/high-temperature conditions, low-temperature/high-current charging triggers thermal runaway faster than high-temperature/high-current scenarios. (3) Staged multi-indicator lithium battery thermal runaway warning signals would be more accurate (first peaks > 0.5 °C/s temperature rise rate + >10 V/s voltage drop rate). These findings collectively demonstrate the imperative for next-generation battery management systems integrating real-time ambient temperature compensation with adaptive C-rate control, fundamentally advancing beyond conventional single-variable thermal regulation strategies. Intelligent adaptation is critical for mitigating thermal runaway risks in LFP battery operations.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Jikai Tian",
+          "Zhenxiong Wang",
+          "Lingrui Kong",
+          "Fengyang Xu",
+          "Xin Dong",
+          "Jun Shen"
+        ],
+        "year": 2025,
+        "published_date": "2025-07-04",
+        "venue": "Batteries",
+        "doi": "10.3390/batteries11070253",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/batteries11070253",
+        "citation_count": 5,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W4412048839",
+            "url": "https://doi.org/10.3390/batteries11070253",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7114922824",
+        "title": "Multi-Physics Digital Twin Models for Predicting Thermal Runaway and Safety Failures in EV Batteries",
+        "abstract": "The rise in thermal runaway events within electric vehicle (EV) battery systems requires anticipatory models to predict critical safety failures during operation. This investigation develops a multi-physics digital twin framework that links electrochemical, thermal, and structural domains to replicate the internal dynamics of lithium-ion packs in both normal and faulted modes. Coupled simulations distributed among MATLAB 2024a, Python 3.12-powered three-dimensional visualizers, and COMSOL 6.3-style multi-domain solvers supply refined spatial resolution of temperature, stress, and ion concentration profiles. While the digital twin architecture is designed to accommodate different battery chemistries and pack configurations, the numerical results reported in this study correspond specifically to a lithium NMC-based 4S3P cylindrical cell module. Quantitative benchmarks show that the digital twin identifies incipient thermal deviation with 97.4% classification accuracy (area under the curve, AUC = 0.98), anticipates failure onset within a temporal margin of ±6 s, and depicts spatial heat propagation through three-dimensional isothermal surface sweeps surpassing 120 °C. Mechanical models predict casing strain concentrations of 142 MPa, approaching polymer yield strength under stress load perturbations. A unified operator dashboard delivers diagnostic and prognostic feedback with feedback intervals under 1 s, state-of-health (SoH) variance quantified by a root-mean-square error of 0.027, and mission-critical alerts transmitting with a mean latency of 276.4 ms. Together, these results position digital twins as both diagnostic archives and predictive safety envelopes in the evolution of next-generation EV architectures.",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Vinay Kumar Ramesh Babu",
+          "Arigela Satya Veerendra",
+          "Srinivas Gandla",
+          "Yarrigarahalli Reddy Manjunatha"
+        ],
+        "year": 2025,
+        "published_date": "2025-12-12",
+        "venue": "Automation",
+        "doi": "10.3390/automation6040092",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.3390/automation6040092",
+        "citation_count": 15,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7114922824",
+            "url": "https://doi.org/10.3390/automation6040092",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      },
+      {
+        "source": "openalex",
+        "source_id": "W7161590713",
+        "title": "A Comprehensive Review of Thermal Runaway Detection, Prognostics, and Intelligent Safety Management for Lithium-Ion Batteries",
+        "abstract": "Lithium-ion battery technology is the most common energy storage technology for electric vehicles, portable electronics and energy storage systems. The electrochemical performance, long-cycle life, and high energy density make them ideal. The widespread use of high energy battery systems, however, raises the concern of the risk of thermal runaway (TR), which is one of the most significant safety challenges in the case of LIBs. A thermal runaway is an electrochemical chain reaction. They generate heat in a rapid manner, create toxic gases, spread a fire and eventually fire hazard. The conventional battery management system mainly relies on the voltage and temperature monitoring based on a threshold. This hardly gives any prior warning before catastrophic failure. Recently, the battery safety diagnosis and prognosis have been greatly implemented using various sensing technologies, machine learning, hybrid physics-informed modelling, and digital twin frameworks. The aim of this review article is to present early thermal runaway detection and prognostic safety management research in lithium-ion battery system. In the start of the article we have explained key mechanisms for thermal runaway initiation and propagation which are self-heating reactions, internal short circuits (ISC), thermal criticality, abuse condition and fire hazards. This review contains a brief summary of the Li-ion battery and the lithium-ion battery failure mechanisms. The next diagnostic techniques are analysed, electron microscopy, spectroscopy, scattering and X-ray, neutron and magnetic resonance imaging. A systematic review of early-warning signals and sensing technologies follows which includes voltage and current anomalies, embedded temperature sensing, gas evolution sensing, swelling, and force sensing, fibre-optic sensing, multimodal sensor fusion strategies. The review evaluates AI and ML modelling strategies for prognosis acceleration and uses such as conventional ML, deep learning, hybrid AI–physics, transfer learning and digital twin-enabled diagnosis. The final assessment addresses smart battery designs, IoT-enabled oversight, intelligent thermal management frameworks, and upcoming battery safety systems. The future of battery safety systems will be increasingly sophisticated, with safety measures evolving from passive thresholdbased protection to intelligent, self-adaptive, and prognostic safety systems capable of predicting runaway initiation conditions with sufficient warnings. Emerging developments in embedded multidimensional sensing, uncertainty-aware machine learning, digital twins, and state-of-safety methodologies are expected to play a central role in next-generation EV battery safety systems",
+        "abstract_records": [],
+        "abstract_attempts": [],
+        "authors": [
+          "Ronak Rana"
+        ],
+        "year": 2026,
+        "published_date": "2026-05-31",
+        "venue": "International Journal for Research in Applied Science and Engineering Technology",
+        "doi": "10.22214/ijraset.2026.82523",
+        "arxiv_id": null,
+        "url": "https://doi.org/10.22214/ijraset.2026.82523",
+        "citation_count": 0,
+        "search_query": "battery thermal runaway infrared thermal imaging early warning",
+        "provenance": [
+          {
+            "source": "openalex",
+            "source_id": "W7161590713",
+            "url": "https://doi.org/10.22214/ijraset.2026.82523",
+            "search_query": "battery thermal runaway infrared thermal imaging early warning"
+          }
+        ],
+        "matched_task_ids": [],
+        "relevance": []
+      }
+    ]
+  },
+  {
+    "query": "battery thermal runaway infrared thermography detection",
+    "error": "openalex HTTP 429: retry after 34s",
+    "papers": []
+  },
+  {
+    "query": "battery thermal runaway early warning sensor",
+    "error": "openalex cooldown after HTTP 429; skipped without a request (60s remaining)",
+    "papers": []
+  },
+  {
+    "query": "lithium ion battery state of health remaining useful life",
+    "error": "openalex cooldown after HTTP 429; skipped without a request (60s remaining)",
+    "papers": []
+  }
+]

@@ -1,0 +1,291 @@
+{
+  "requested_url": "https://api.crossref.org/works/10.1149/MA2025-023480mtgabs",
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            22
+          ]
+        ],
+        "date-time": "2026-09-22T07:10:27Z",
+        "timestamp": 1790061027143,
+        "version": "4.0.1"
+      },
+      "reference-count": 0,
+      "publisher": "The Electrochemical Society",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2025-11-24T00:00:00Z",
+            "timestamp": 1763942400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://publishingsupport.iopscience.iop.org/iop-standard/v1"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2025-11-24T00:00:00Z",
+            "timestamp": 1763942400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "iopscience.iop.org"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Meet. Abstr."
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ]
+      },
+      "abstract": "<jats:p>\n                    Lithium-ion batteries (LiBs) are a reliable alternative for transportation sector electrification due to their stable specific capacity and reliability [1, 2]. LiBs, with graphitic anodes, are popular due to their high energy density and low self-discharge, but they lack desirable performance during rapid charging. Due to the closer open circuit potential (vs. Li\n                    <jats:sup>+</jats:sup>\n                    /Li) of graphite, Li\n                    <jats:sup>+</jats:sup>\n                    ions in the electrolyte (LiPF\n                    <jats:sub>6</jats:sub>\n                    ) are reduced on the graphite electrode, forming a stable and irreversible solid electrolyte interphase (SEI) layer [3]. This layer grows and becomes much thicker during service due to the continuous deposition of the reaction product. During fast charging (e.g., &gt; 1C), overcharging, or charging at low temperatures, slow anodic kinetics can lead to Li\n                    <jats:sup>+</jats:sup>\n                    ion accumulation near the anode surface, increasing the likelihood of lithium plating [4]. Some parts of plated lithium undergo irreversible reactions and are unavailable for further cycling, resulting in a rapid capacity loss and, in some cases, damage to the separator, leading to thermal runaway of the cell [5]. In order to enhance design safety, it is crucial to incorporate lithium plating-induced failure into the battery model for an accurate assessment of the cell's overall health. Previous research also shows variation in plating tendency with the aging of cells [6, 7]. A physics-informed model that includes various irreversible degradation mechanisms may forecast the cumulative impact of multiple fast charging cycles on cell performance.\n                  </jats:p>\n                  <jats:p>We report an experimentally validated reduced order single particle (SP) model that incorporates the effect of lithium plating and SEI growth in lithium-ion cells (Lithium Cobalt Oxide/Graphite) under various abusive charging conditions, as shown in Figure 1 [8]. The previously developed single-particle model was utilized to mimic the cell behavior, assuming each electrode was made of a single particle [9]. To ascertain the impact of the side reactions on battery performance, we have earlier reported [10-12] the effects of SEI development, irreversible plating, film fracture, and temperature in the SP model. This work employed a multi-level, physics-informed, data-driven optimization approach using experimental measurements such as state of health, coulombic efficiency, and discharge voltage to estimate the critical parameters in the single particle model. The measurements were conducted using commercially available cells subjected to slow and fast charging (0.1-3.5C) repetitive cycling and the state of charge-dependent fast and overcharging cycles at different aging levels. The model parameters, such as the open circuit voltage, dead lithium factor, and film properties, were estimated using the measurements (0.1C and 3.5C). Subsequently, the parametrized model has been corroborated through the measurements conducted at different charge rates (1-3C). The close agreement between model prediction and the experimental response showed that this experimentally validated model could quickly simulate cell behavior at various C rates and aging levels, as shown in Figure 1. This physics-informed model serves as a digital twin for actual cells, forecasting the gradual deterioration of health until the end of life under rapid and overcharging cycles. This digital twin model can predict the severity of plating onset and buildup, which increases the probability of irrevocable battery failure under rapidly changing conditions.</jats:p>\n                  <jats:p>\n                    <jats:bold>References</jats:bold>\n                  </jats:p>\n                  <jats:p>[1] J.T. Frith, M.J. Lacey, U. Ulissi, Nature Communications, 14 (2023) 420.</jats:p>\n                  <jats:p>[2] Y. Liu, R. Zhang, J. Wang, Y. Wang, iScience, 24 (2021) 102332.</jats:p>\n                  <jats:p>[3] J.B. Goodenough, K.-S. Park, Journal of the American Chemical Society, 135 (2013) 1167-1176.</jats:p>\n                  <jats:p>[4] L.E. Downie, L.J. Krause, J.C. Burns, L.D. Jensen, V.L. Chevrier, J.R. Dahn, Journal of The Electrochemical Society, 160 (2013) A588-A594.</jats:p>\n                  <jats:p>[5] S. Das, P. Shrotriya, in: Energies, 2024.</jats:p>\n                  <jats:p>[6] A. Sarkar, P. Shrotriya, I.C. Nlebedim, Acs Applied Energy Materials, 5 (2022) 3179-3188.</jats:p>\n                  <jats:p>[7] P.M. Attia, A. Bills, F. Brosa Planella, P. Dechent, G. dos Reis, M. Dubarry, P. Gasper, R. Gilchrist, S. Greenbank, D. Howey, O. Liu, E. Khoo, Y. Preger, A. Soni, S. Sripad, A.G. Stefanopoulou, V. Sulzer, Journal of The Electrochemical Society, 169 (2022) 060517.</jats:p>\n                  <jats:p>[8] M. Doyle, J. Newman, A.S. Gozdz, C.N. Schmutz, J.M. Tarascon, Journal of The Electrochemical Society, 143 (1996) 1890-1903.</jats:p>\n                  <jats:p>[9] G. Ning, B.N. Popov, Journal of The Electrochemical Society, 151 (2004) A1584.</jats:p>\n                  <jats:p>[10] A. Sarkar, I.C. Nlebedim, P. Shrotriya, Journal of Power Sources, 502 (2021) 229145.</jats:p>\n                  <jats:p>[11] S. Das, M. Behtash, S. Navidi, A. Sarkar, C. Hu, P. Shrotriya, ECS Meeting Abstracts, MA2024-01 (2024) 469.</jats:p>\n                  <jats:p>[12] S. Das, in, Iowa State University, United States -- Iowa, 2024, pp. 52.</jats:p>\n                  <jats:p>\n                    <jats:inline-formula/>\n                  </jats:p>\n                  <jats:p>Figure 1</jats:p>\n                  <jats:p/>",
+      "DOI": "10.1149/ma2025-023480mtgabs",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2025-11-24T07:49:46Z",
+        "timestamp": 1763970586000
+      },
+      "page": "480-480",
+      "update-policy": "https://doi.org/10.1088/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 1,
+      "title": [
+        "Physics-Informed Digital Twin Model for Lithium-Ion Batteries"
+      ],
+      "prefix": "10.1149",
+      "volume": "MA2025-02",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-6997-1698",
+          "authenticated-orcid": false,
+          "given": "Sourav",
+          "family": "Das",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sina",
+          "family": "Navidi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pranav",
+          "family": "Shrotriya",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "77",
+      "container-title": [
+        "ECS Meeting Abstracts"
+      ],
+      "original-title": [],
+      "link": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-023480mtgabs",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-023480mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-023480mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-023480mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2025-11-24T07:49:46Z",
+        "timestamp": 1763970586000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-023480mtgabs"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "3",
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              24
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1149/ma2025-023480mtgabs",
+      "relation": {},
+      "ISSN": [
+        "2151-2043"
+      ],
+      "issn-type": [
+        {
+          "value": "2151-2043",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Physics-Informed Digital Twin Model for Lithium-Ion Batteries",
+          "name": "article_title",
+          "label": "Article Title"
+        },
+        {
+          "value": "ECS Meeting Abstracts",
+          "name": "journal_title",
+          "label": "Journal Title"
+        },
+        {
+          "value": "paper",
+          "name": "article_type",
+          "label": "Article Type"
+        },
+        {
+          "value": "© 2025 ECS - The Electrochemical Society",
+          "name": "copyright_information",
+          "label": "Copyright Information"
+        },
+        {
+          "name": "date_received",
+          "label": "Date Received",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "name": "date_accepted",
+          "label": "Date Accepted",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "name": "date_epub",
+          "label": "Online publication date",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        }
+      ]
+    }
+  }
+}

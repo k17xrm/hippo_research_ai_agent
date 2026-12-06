@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1145/3544109.3544125",
+  "method": "exact_doi",
+  "doi": "10.1145/3544109.3544125",
+  "title": "Effect analysis of ceramic fiber with different thickness on thermal runaway propagation of lithium-ion battery",
+  "text": "research-article Effect analysis of ceramic fiber with different thickness on thermal runaway propagation of lithium-ion battery Authors: Wentian Zhu Civil Aviation Flight University of China, China Civil Aviation Flight University of China, ChinaView Profile , Quanyi Liu Civil Aviation Flight University of China, China Civil Aviation Flight University of China, ChinaView Profile , Xiaoying Yi Civil Aviation Flight University of China, China Civil Aviation Flight University of China, ChinaView Profile , Qian Zhu Civil Aviation Flight University of China, China Civil Aviation Flight University of China, ChinaView Profile Authors Info & Claims IPEC '22: Proceedings of the 3rd Asia-Pacific Conference on Image Processing, Electronics and ComputersApril 2022Pages 88–93https://doi.org/10.1145/3544109.3544125Published:18 July 2022Publication History 0citation24DownloadsMetricsTotal Citations0Total Downloads24Last 12 Months24Last 6 weeks2 Get Citation AlertsNew Citation Alert added! This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited. To manage your alert preferences, click on the button below. Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteGet Access",
+  "sha256": "d150cab98557510d33d8571c3dcc215c13022dc2689f727c6980c9b1d966853e",
+  "fetched_at": "2026-12-02T00:18:34.286349Z"
+}

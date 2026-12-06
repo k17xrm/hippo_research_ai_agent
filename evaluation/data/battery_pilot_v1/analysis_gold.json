@@ -1,0 +1,234 @@
+{
+  "gold_status": "provisional",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "papers": [
+    {
+      "paper_id": "P01",
+      "fields": [
+        {
+          "field_id": "P01-method",
+          "kind": "method",
+          "expected": "1단계는 열화상 핫스폿 특징으로 불안정성 점수를 추정한다. 2단계는 그 점수와 센서 변수 및 영상 강도 통계 4개를 결합한다.",
+          "pdf_pages": [
+            2,
+            3
+          ],
+          "location": "III-B 식 (2)–(3), III-D, 그림 2",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P01-data",
+          "kind": "data",
+          "expected": "기계적 손상 실험 199회에서 40,730 프레임 관측을 수집했다. 학습 기반 평가는 열폭주 이전 프레임이 있는 194회 실험을 사용한다.",
+          "pdf_pages": [
+            3,
+            5
+          ],
+          "location": "표 II, IV-C",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P01-eval",
+          "kind": "evaluation",
+          "expected": "실험 단위 3-fold 교차검증을 세 시드에서 반복했다. 2단계 양성 표적은 향후 20프레임 안에 열폭주 발생이며, 경보의 선행 시간도 프레임으로 기록한다.",
+          "pdf_pages": [
+            3
+          ],
+          "location": "표 II, III-E, 표 IV",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P01-auc",
+          "kind": "result",
+          "expected": "같은 실험 단위 평가에서 2단계 모델 평균 ROC-AUC는 0.908이며, 센서 전용 0.896, 직접 융합 0.903이다.",
+          "pdf_pages": [
+            5
+          ],
+          "location": "IV-B, 표 VII",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P01-lead",
+          "kind": "result",
+          "expected": "임계값 0.5에서 예측 구간 내 유효 경보는 183건, 평균 선행 시간은 14.8프레임이다.",
+          "pdf_pages": [
+            5,
+            6
+          ],
+          "location": "IV-C, 그림 7",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P01-limit",
+          "kind": "limitation",
+          "expected": "다른 셀 형식·화학 조성·고장 유발 조건·팩 수준 전파로의 전이는 검증되지 않았다.",
+          "pdf_pages": [
+            5,
+            6
+          ],
+          "location": "IV-C 마지막 문단",
+          "status": "verifiable"
+        }
+      ]
+    },
+    {
+      "paper_id": "P04",
+      "fields": [
+        {
+          "field_id": "P04-method",
+          "kind": "method",
+          "expected": "비분산 적외선 분광법을 이용해 CO₂와 CH₄ 가스 농도를 측정한다.",
+          "pdf_pages": [
+            4
+          ],
+          "location": "2.1, 그림 1–2",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P04-data",
+          "kind": "data",
+          "expected": "자동차용 LFP 배터리 과충전 시험에서 배터리 전압·온도와 CO₂·CH₄를 기록한다.",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "location": "3절 시험 배치, 표 1, 그림 9–10",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P04-eval",
+          "kind": "evaluation",
+          "expected": "벤트를 미리 열지 않은 첫 시험은 전압 변화, 미리 연 두 번째 시험은 BMS 경보 온도 60°C와 가스 검출 시점을 비교한다.",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "location": "4절, 그림 9(b)–10, 5절",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P04-lead-closed",
+          "kind": "result",
+          "expected": "벤트를 미리 열지 않은 과충전 시험에서 가스 농도 변화는 전압 변화보다 25초 빨랐다.",
+          "pdf_pages": [
+            9
+          ],
+          "location": "그림 9(b)와 관련 본문",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P04-lead-open",
+          "kind": "result",
+          "expected": "벤트를 미리 연 과충전 시험에서 가스 검출은 BMS 경보 기준 60°C 도달보다 약 580초 빨랐다.",
+          "pdf_pages": [
+            11
+          ],
+          "location": "4절 말미, 5절",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P04-limit",
+          "kind": "limitation",
+          "expected": "수소에는 이 방식으로 선택 검출할 적외선 특성 흡수 피크가 없어 시험에 사용한 NDIR 방식으로 수소를 선택적으로 검출하지 못한다.",
+          "pdf_pages": [
+            11
+          ],
+          "location": "4절 말미",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P04-field-fpr",
+          "kind": "result",
+          "expected": "현장 운용 오경보율은 이 원문에 보고되지 않았다.",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "location": "4–5절의 과충전 실험 결과 범위",
+          "status": "not_reported"
+        }
+      ]
+    },
+    {
+      "paper_id": "P05",
+      "fields": [
+        {
+          "field_id": "P05-method",
+          "kind": "method",
+          "expected": "청색광·적외선 이중 파장 산란을 측정하는 광전 센서와 전기화학식 가스 감지를 결합한다.",
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "location": "1–3절",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P05-data",
+          "kind": "data",
+          "expected": "삼원계 소프트팩 리튬이온 전지 시험에서 CO·EX(가연성 가스)·H₂·CO₂와 광전 응답을 관찰한다.",
+          "pdf_pages": [
+            2,
+            3,
+            4
+          ],
+          "location": "3.1–3.3, 그림 5",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P05-eval",
+          "kind": "evaluation",
+          "expected": "과충전·과방전·관통 조건을 각각 실험했으며 36초는 과충전 조건에서 가스 신호 확인을 포함한 시스템 경보 결과다.",
+          "pdf_pages": [
+            5,
+            7
+          ],
+          "location": "4.1, 5절",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P05-lead",
+          "kind": "result",
+          "expected": "과충전 시험에서 광전 응답을 가스 신호로 확인한 후 36초 앞선 경보를 보고했다.",
+          "pdf_pages": [
+            5,
+            7
+          ],
+          "location": "4.1, 5절",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P05-limit",
+          "kind": "limitation",
+          "expected": "36초의 근거는 과충전 사례다. 다른 유발 조건이나 현장으로 같은 선행 시간을 일반화할 근거는 제시되지 않았다.",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "location": "4.1–4.3, 5절의 조건별 결과",
+          "status": "verifiable"
+        },
+        {
+          "field_id": "P05-field-fpr",
+          "kind": "result",
+          "expected": "현장 운용 오경보율은 이 원문에 보고되지 않았다. 시험 중 오경보에 대한 정성 진술은 별도로 존재한다.",
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "location": "5절",
+          "status": "not_reported"
+        }
+      ]
+    }
+  ]
+}

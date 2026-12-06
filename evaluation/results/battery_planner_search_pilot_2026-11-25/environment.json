@@ -1,0 +1,25 @@
+{
+  "ollama_server_version": "0.40.17",
+  "model": "qwen3:8b",
+  "model_manifest_sha256": "b3d9ba7c899cfd112df2574c6a91458a70b724c5e4e50dfffd75574b2d1648e7",
+  "model_layer_digest": "sha256:a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+  "python": "3.11.18",
+  "packages": {
+    "ollama": "0.6.3",
+    "pydantic": "2.14.3",
+    "httpx": "0.28.1"
+  },
+  "explicit_model_settings": {
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_gpu": -1,
+    "think": false,
+    "stream": false,
+    "timeout_seconds": 120
+  },
+  "retrieval": {
+    "backend": "local fixed normalized English token overlap",
+    "limit_per_query": 10,
+    "query_count_per_axis": 2
+  }
+}

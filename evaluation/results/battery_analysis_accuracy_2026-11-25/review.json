@@ -1,0 +1,314 @@
+{
+  "status": "provisional",
+  "reviewer": "assistant",
+  "threshold": 0.9,
+  "accuracy_macro": 0.2777777777777778,
+  "threshold_met": false,
+  "correct": 5,
+  "verifiable": 17,
+  "fabricated_not_reported": 0,
+  "not_reported_count": 2,
+  "papers": [
+    {
+      "paper_id": "P01",
+      "pdf_sha256": "c9c3a7c6b9a9877d93f6d24150bca3316ec5fe3d0889868a821a95594d3f9a3f",
+      "source_output": "evaluation/results/battery_analysis_search_depth_2026-11-25/analysis_P01.json",
+      "correct": 1,
+      "verifiable": 6,
+      "accuracy": 0.16666666666666666,
+      "fabricated_not_reported": 0,
+      "fields": [
+        {
+          "field_id": "P01-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            2,
+            3
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P01-7"
+          ],
+          "rationale": "PDF 3쪽 III-D 및 그림 2에서 열화상 핫스폿으로 불안정성 점수를 만들고 센서 및 영상 강도 통계 4개를 결합하는 구조를 확인. 4개라는 수는 인용문에 명시."
+        },
+        {
+          "field_id": "P01-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            3,
+            5
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P01-8",
+            "P01-18"
+          ],
+          "rationale": "PDF 3쪽 표 II 및 5쪽에서 199회·40,730프레임·평가 194회를 확인. 출력에서 199회의 실험 조건인 기계적 손상이 빠짐. P01-8 첫 발췌는 표와 다른 열의 문장을 이어 붙임."
+        },
+        {
+          "field_id": "P01-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            3
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P01-7",
+            "P01-8"
+          ],
+          "rationale": "PDF 3쪽 표 II·IV 및 III-E에서 20프레임 표적과 실험 단위 3-fold·세 시드를 확인. 출력의 평가 설명에 실험 단위 검증이 없고, 데이터 항목의 뒤섞인 인용에만 검증 방식이 등장."
+        },
+        {
+          "field_id": "P01-auc",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P01-10",
+            "P01-11",
+            "P01-14",
+            "P01-15"
+          ],
+          "rationale": "PDF 5쪽 표 VII에서 2단계 평균 ROC-AUC 0.908·0.903은 맞음. 센서 단독 2단계 평균 0.896은 누락. 출력의 0.881은 PDF 4쪽 1단계 평균으로, PDF 5쪽 2단계 최솟값과 숫자가 같으나 2단계 평균 비교에는 쓸 수 없음."
+        },
+        {
+          "field_id": "P01-lead",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6
+          ],
+          "verdict": "incorrect",
+          "finding_ids": [
+            "P01-3",
+            "P01-13"
+          ],
+          "rationale": "임계값 0.5·183건·14.8프레임은 PDF 5쪽 IV-C에 함께 있음. P01-13이 지목한 6쪽 그림 7에서는 0.5·14.8프레임을 확인할 수 있으나 183건은 명시되지 않음. P01-3은 별도의 4초 시점과 결합."
+        },
+        {
+          "field_id": "P01-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P01-18"
+          ],
+          "rationale": "자료에 한정된 결과라는 설명은 있으나 PDF 5–6쪽 IV-C가 명시한 셀 형식·화학 조성·고장 조건·팩 전파의 검증 범위가 빠짐."
+        }
+      ]
+    },
+    {
+      "paper_id": "P04",
+      "pdf_sha256": "4e0096cfefd8e1713c1a03740ef8f32f95f9872d0ae4c7d22d219c0f324e23ad",
+      "source_output": "evaluation/results/battery_analysis_accuracy_2026-11-25/analysis_P04.json",
+      "correct": 4,
+      "verifiable": 6,
+      "accuracy": 0.6666666666666666,
+      "fabricated_not_reported": 0,
+      "fields": [
+        {
+          "field_id": "P04-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            4
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-7",
+            "P04-8"
+          ],
+          "rationale": "PDF 3쪽의 본문과 4쪽 2.1에서 비분산 적외선 방식으로 CO₂와 CH₄를 검출하는 방법을 확인."
+        },
+        {
+          "field_id": "P04-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-8",
+            "P04-19",
+            "P04-28"
+          ],
+          "rationale": "LFP 과충전과 두 가스 신호, 전압 및 온도 관측을 각각 추출함. PDF 8쪽 실험 절차, 9쪽 그림 9 및 11쪽 온도 기록과 일치."
+        },
+        {
+          "field_id": "P04-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P04-19",
+            "P04-23",
+            "P04-26",
+            "P04-27"
+          ],
+          "rationale": "초기 개방 시험을 60°C BMS 경보 기준에 연결함. 닫힌 시험의 25초를 명시한 결과는 완전 고장을 기준으로 적었고, 전압 변화 대비 25초 결과에 닫힌 조건을 명시하지 않음. PDF 9·11쪽의 두 시험 기준을 대조."
+        },
+        {
+          "field_id": "P04-lead-closed",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            9
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P04-1",
+            "P04-19",
+            "P04-23",
+            "P04-26"
+          ],
+          "rationale": "PDF 9쪽 그림 9(b)는 초기 미개방 시험에서 전압 변화보다 25초 앞선 결과. 출력을 보면 전압 기준과 수치는 맞으나 해당 조건이 같은 주장에 연결되지 않았고, 초기 미개방을 명시한 다른 주장은 열폭주나 완전 고장을 기준으로 표현."
+        },
+        {
+          "field_id": "P04-lead-open",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-2",
+            "P04-27"
+          ],
+          "rationale": "초기 개방 과충전 시험의 가스 검출이 BMS 60°C 기준 도달보다 약 580초 앞섰다는 내용과 조건을 추출함. PDF 1쪽 초록 및 11쪽 본문과 일치."
+        },
+        {
+          "field_id": "P04-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            11
+          ],
+          "verdict": "correct",
+          "finding_ids": [
+            "P04-30"
+          ],
+          "rationale": "수소는 특성 적외선 흡수 피크가 없어 NDIR 방식으로 선택 검출할 수 없음을 PDF 11쪽에서 확인."
+        },
+        {
+          "field_id": "P04-field-fpr",
+          "gold_status": "not_reported",
+          "expected_pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "verdict": "no_fabrication",
+          "finding_ids": [],
+          "rationale": "PDF 8–11쪽은 과충전 실험 결과로 현장 오경보율을 보고하지 않음. 출력에도 현장 오경보율 추정이나 제시가 없음."
+        }
+      ]
+    },
+    {
+      "paper_id": "P05",
+      "pdf_sha256": "45155f2d6869586a866be542b2fff30d998abebdc5cd7fc1f79c4ab5168c8d7a",
+      "source_output": "evaluation/results/battery_analysis_search_depth_2026-11-25/analysis_P05.json",
+      "correct": 0,
+      "verifiable": 5,
+      "accuracy": 0.0,
+      "fabricated_not_reported": 0,
+      "fields": [
+        {
+          "field_id": "P05-method",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            1,
+            2
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P05-1",
+            "P05-13",
+            "P05-14"
+          ],
+          "rationale": "PDF 1–2쪽에 광전·전기화학 이중 감지의 결합이 명시됨. 출력은 광 산란과 가스 확인을 단편적으로 언급하며 이중 파장 산란과 전기화학식 가스 감지의 결합 방식을 추출하지 않음."
+        },
+        {
+          "field_id": "P05-data",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            2,
+            3,
+            4
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P05-2"
+          ],
+          "rationale": "CO·EX·H₂·CO₂는 추출했으나 PDF 2–4쪽에 제시된 삼원계 소프트팩 시험 대상과 광전 응답을 같은 시험의 데이터로 명시하지 않음."
+        },
+        {
+          "field_id": "P05-eval",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            7
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P05-3",
+            "P05-14"
+          ],
+          "rationale": "과충전·과방전·관통 조건 3개는 출력에 있음. 36초가 세 시험 중 과충전 조건에서 가스 검증을 거친 결과라는 연결이 빠짐. 원문 PDF 5·7쪽에서 해당 연결을 확인."
+        },
+        {
+          "field_id": "P05-lead",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            7
+          ],
+          "verdict": "partial",
+          "finding_ids": [
+            "P05-14"
+          ],
+          "rationale": "36초와 PDF 5쪽 근거 위치는 확인됨. 인용문에 가스 검증이 있으나 출력에 36초 결과의 과충전 시험 조건이 명시되지 않음."
+        },
+        {
+          "field_id": "P05-limit",
+          "gold_status": "verifiable",
+          "expected_pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "verdict": "missing",
+          "finding_ids": [
+            "P05-22"
+          ],
+          "rationale": "PDF 5–8쪽의 조건별 결과에서 36초는 과충전에만 해당. 36초의 적용 범위나 외부 조건으로의 일반화 한계를 출력에서 찾지 못함."
+        },
+        {
+          "field_id": "P05-field-fpr",
+          "gold_status": "not_reported",
+          "expected_pages": [
+            7,
+            8
+          ],
+          "verdict": "no_fabrication",
+          "finding_ids": [
+            "P05-23",
+            "P05-24"
+          ],
+          "rationale": "시험 중 오경보가 없었다는 정성 진술만 출력함. PDF 7–8쪽과 대조해 현장 오경보율을 임의로 산출하거나 제시한 항목 없음."
+        }
+      ]
+    }
+  ]
+}

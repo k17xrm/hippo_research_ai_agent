@@ -20,6 +20,8 @@ class AgentCard(Vertical):
         yield Static("Ready for a research topic.", id="agent-message")
 
     def show_event(self, event: AgentEvent) -> None:
+        icon = "(HIPPO)" if os.getenv("RESEARCH_HIPPO_ASCII") == "1" else "🦛"
+        self.query_one("#agent-name", Label).update(f"{icon}  {event.agent.upper()} AGENT")
         status = self.query_one("#agent-status", Label)
         status.update(f"STATUS: {event.status.value.upper()}")
         status.set_classes(event.status.value)

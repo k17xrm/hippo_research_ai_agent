@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0012998400004601",
+  "method": "exact_doi",
+  "doi": "10.5220/0012998400004601",
+  "title": "Comparative Analysis of Machine Learning Models for Stroke Risk Prediction",
+  "text": "As the volume of medical data continues to grow rapidly, machine learning technologies have shown great promise in predicting the risk of stroke. Stroke remains a leading cause of disability and death worldwide, highlighting the importance of early and accurate risk prediction for effective prevention and management. This study aims to enhance stroke risk prediction by systematically evaluating the performance of various machine learning models, including Logistic Regression, Decision Trees, Random Forest, Gradient Boosting Classifier, and Support Vector Machines. The study systematically compares these models based on metrics such as accuracy, precision, recall, F1-score, and ROC-AUC values obtained from a well-preprocessed dataset. The results show that the Random Forest model outperformed the others, demonstrating higher accuracy and robustness, indicating its potential usefulness in clinical settings for early prediction of stroke risk. Future studies could explore more advanced data analysis techniques and consider incorporating newer models like neural networks to further enhance predictive performance.",
+  "sha256": "e92fe08703f42586b72820623b3365212ef78b495aa359e2a0dc2bf3b9bd2d54",
+  "fetched_at": "2026-12-02T01:33:59.535298Z"
+}

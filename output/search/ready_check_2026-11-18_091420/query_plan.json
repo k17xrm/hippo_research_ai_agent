@@ -1,0 +1,43 @@
+{
+  "tasks": [
+    {
+      "task_id": "task1",
+      "queries": [
+        "vision transformer medical image classification",
+        "medical image classification vision transformer"
+      ]
+    },
+    {
+      "task_id": "task2",
+      "queries": [
+        "vision transformer medical image classification medical image dataset characteristics limitations",
+        "medical image classification impact dataset bias noise vision transformer performance"
+      ]
+    },
+    {
+      "task_id": "task3",
+      "queries": [
+        "vision transformer vs resnet medical image classification",
+        "medical image classification performance comparison vision transformer efficientnet medical imaging"
+      ]
+    },
+    {
+      "task_id": "task4",
+      "queries": [
+        "medical image classification optimization strategies vision transformer medical imaging",
+        "structural modifications vision transformer medical image classification"
+      ]
+    },
+    {
+      "task_id": "task5",
+      "queries": [
+        "clinical vision transformer medical image classification",
+        "medical image classification ethical considerations collaboration vision transformer medical imaging"
+      ]
+    }
+  ],
+  "subject_terms": [
+    "vision transformer",
+    "medical image classification"
+  ]
+}

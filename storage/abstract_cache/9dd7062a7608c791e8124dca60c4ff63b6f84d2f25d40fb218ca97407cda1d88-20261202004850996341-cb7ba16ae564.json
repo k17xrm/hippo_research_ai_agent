@@ -1,0 +1,10 @@
+{
+  "source": "semantic_scholar",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.apgeog.2020.102154?fields=title%2Cabstract%2CexternalIds",
+  "method": "exact_doi",
+  "doi": "10.1016/j.apgeog.2020.102154",
+  "title": "Using GPS tracking to understand the impact of management interventions on visitor densities and bird populations",
+  "text": "To manage the potential conflict between outdoor recreation and nature conservation, managers of nature areas need information to select effective interventions. For large nature areas information on visitor use is often lacking and managers often make decisions based on expert judgement. In this paper we use monitoring data gathered with GPS devices to develop a tool and derive rules of thumb managers can use to estimate the impact of management actions on visitor densities. Using a dataset of 1563 tracks from the New Forest, UK, we developed a random forest model and identified which landscape and environmental features account for the spatial variation in visitor densities. The random forest model shows that distance to car park, distance to roads and openness are the most important factors for predicting visitor densities. The model was used as a tool to assess the impact of potential management interventions on the population of Nightjar. As developing this type of tool requires a lot of data we also derived rules of thumb and a simple algorithm that managers of other nature areas can use to estimate the impact of their interventions on visitor densities. The derived rules of thumb show that changing the location of car parks in relation to tarmac roads can help managers to reduce local visitor densities by 80%. Further research in other nature areas should verify the feasibility of these rules of thumb and the simple algorithm.",
+  "sha256": "cb7ba16ae564258f4e47fcd067a974a269b697a9d7083de80629a411964bc8b8",
+  "fetched_at": "2026-12-02T00:48:50.996341Z"
+}

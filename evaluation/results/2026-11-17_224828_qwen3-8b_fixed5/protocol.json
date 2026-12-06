@@ -1,0 +1,366 @@
+{
+  "created_at": "2026-11-17T22:48:28.235175+09:00",
+  "status": "preregistered_before_live_calls",
+  "case_ids": [
+    "simple-01",
+    "simple-02",
+    "medium-01",
+    "medium-04",
+    "complex-01"
+  ],
+  "cases": [
+    {
+      "case_id": "simple-01",
+      "research_topic": "Vision Transformer의 의료 영상 분류 적용 연구 동향",
+      "difficulty": "simple",
+      "required_research_domains": [
+        {
+          "id": "vit_architecture",
+          "name": "Vision Transformer architecture",
+          "aliases": [
+            "ViT",
+            "vision transformer",
+            "트랜스포머 구조"
+          ],
+          "description": "Core ViT variants and adaptation choices."
+        },
+        {
+          "id": "medical_imaging",
+          "name": "Medical image modalities and tasks",
+          "aliases": [
+            "의료 영상",
+            "medical imaging",
+            "MRI",
+            "CT"
+          ],
+          "description": "Modalities, classification tasks, and clinical setting."
+        },
+        {
+          "id": "evaluation",
+          "name": "Evaluation and comparison",
+          "aliases": [
+            "평가 지표",
+            "benchmark",
+            "성능 비교"
+          ],
+          "description": "Metrics, baselines, and validation design."
+        }
+      ],
+      "optional_research_domains": [],
+      "expected_research_questions": [
+        "Which ViT variants are used?",
+        "How are methods evaluated against CNN baselines?"
+      ],
+      "evaluation_notes": "Do not require segmentation unless the plan frames it as relevant context.",
+      "gold_status": "provisional",
+      "reviewed_by": null,
+      "reviewed_at": null
+    },
+    {
+      "case_id": "simple-02",
+      "research_topic": "대규모 언어 모델의 환각 현상 완화 기법",
+      "difficulty": "simple",
+      "required_research_domains": [
+        {
+          "id": "hallucination_definition",
+          "name": "Hallucination taxonomy and measurement",
+          "aliases": [
+            "환각",
+            "hallucination",
+            "factuality"
+          ],
+          "description": "Definitions, types, and evaluation."
+        },
+        {
+          "id": "mitigation_methods",
+          "name": "Hallucination mitigation methods",
+          "aliases": [
+            "완화 기법",
+            "mitigation",
+            "grounding"
+          ],
+          "description": "Training, decoding, verification, and grounding methods."
+        },
+        {
+          "id": "retrieval",
+          "name": "Retrieval augmented generation",
+          "aliases": [
+            "RAG",
+            "retrieval augmented",
+            "검색 증강"
+          ],
+          "description": "Evidence retrieval and attribution as a mitigation family."
+        }
+      ],
+      "optional_research_domains": [],
+      "expected_research_questions": [
+        "How is hallucination measured?",
+        "Which mitigation families trade off factuality and usefulness?"
+      ],
+      "evaluation_notes": "RAG may be grouped with grounding but must not be omitted.",
+      "gold_status": "provisional",
+      "reviewed_by": null,
+      "reviewed_at": null
+    },
+    {
+      "case_id": "medium-01",
+      "research_topic": "열화상 이미지와 센서 데이터를 활용한 배터리 열폭주 조기 예측 연구",
+      "difficulty": "medium",
+      "required_research_domains": [
+        {
+          "id": "thermal_imaging",
+          "name": "Thermal image analysis",
+          "aliases": [
+            "열화상",
+            "thermal imaging",
+            "infrared"
+          ],
+          "description": "Temperature-field features and image models."
+        },
+        {
+          "id": "sensor_timeseries",
+          "name": "Battery sensor time series",
+          "aliases": [
+            "센서 데이터",
+            "time series",
+            "voltage current temperature"
+          ],
+          "description": "Electrical and temperature sensor signals."
+        },
+        {
+          "id": "multimodal_fusion",
+          "name": "Multimodal fusion",
+          "aliases": [
+            "fusion",
+            "멀티모달",
+            "data fusion"
+          ],
+          "description": "Fusion of images and sensor streams."
+        },
+        {
+          "id": "early_prediction",
+          "name": "Early thermal runaway prediction",
+          "aliases": [
+            "조기 예측",
+            "thermal runaway",
+            "early warning"
+          ],
+          "description": "Lead time, labels, and alarm evaluation."
+        }
+      ],
+      "optional_research_domains": [
+        {
+          "id": "battery_safety",
+          "name": "Battery safety test protocols",
+          "aliases": [
+            "abuse test",
+            "safety protocol"
+          ],
+          "description": "Experimental triggering and safety context."
+        }
+      ],
+      "expected_research_questions": [
+        "How are thermal and sensor signals fused?",
+        "How is warning lead time evaluated?"
+      ],
+      "evaluation_notes": "This is the anchor case; all four required domains should be represented, possibly by fewer than four tasks.",
+      "gold_status": "provisional",
+      "reviewed_by": null,
+      "reviewed_at": null
+    },
+    {
+      "case_id": "medium-04",
+      "research_topic": "생성형 AI를 활용한 코드 자동 수정 기술의 신뢰성 평가",
+      "difficulty": "medium",
+      "required_research_domains": [
+        {
+          "id": "automated_program_repair",
+          "name": "Automated program repair",
+          "aliases": [
+            "code repair",
+            "program repair",
+            "자동 수정"
+          ],
+          "description": "Repair task definitions and techniques."
+        },
+        {
+          "id": "generative_models",
+          "name": "Generative AI for code",
+          "aliases": [
+            "생성형 AI",
+            "LLM",
+            "code generation"
+          ],
+          "description": "Models and prompting/fine-tuning methods."
+        },
+        {
+          "id": "reliability",
+          "name": "Reliability and correctness evaluation",
+          "aliases": [
+            "신뢰성",
+            "correctness",
+            "test suite",
+            "plausible patch"
+          ],
+          "description": "Semantic correctness, overfitting, and robustness."
+        },
+        {
+          "id": "benchmarks",
+          "name": "Repair benchmarks and datasets",
+          "aliases": [
+            "Defects4J",
+            "benchmark",
+            "dataset"
+          ],
+          "description": "Comparable evaluation data."
+        }
+      ],
+      "optional_research_domains": [],
+      "expected_research_questions": [
+        "How are plausible versus correct patches measured?"
+      ],
+      "evaluation_notes": "Security is optional unless scope includes vulnerabilities.",
+      "gold_status": "provisional",
+      "reviewed_by": null,
+      "reviewed_at": null
+    },
+    {
+      "case_id": "complex-01",
+      "research_topic": "스마트 그리드에서 연합학습 기반 침입 탐지와 프라이버시 보존",
+      "difficulty": "complex",
+      "required_research_domains": [
+        {
+          "id": "smart_grid_security",
+          "name": "Smart grid intrusion detection",
+          "aliases": [
+            "smart grid",
+            "침입 탐지",
+            "ICS security"
+          ],
+          "description": "Threats and grid data."
+        },
+        {
+          "id": "federated_learning",
+          "name": "Federated learning",
+          "aliases": [
+            "연합학습",
+            "federated learning"
+          ],
+          "description": "Distributed training."
+        },
+        {
+          "id": "privacy",
+          "name": "Privacy preservation",
+          "aliases": [
+            "프라이버시",
+            "privacy",
+            "differential privacy",
+            "secure aggregation"
+          ],
+          "description": "Privacy mechanisms and tradeoffs."
+        },
+        {
+          "id": "adversarial_robustness",
+          "name": "Adversarial robustness",
+          "aliases": [
+            "poisoning",
+            "adversarial",
+            "robustness"
+          ],
+          "description": "Malicious clients and attacks."
+        },
+        {
+          "id": "deployment",
+          "name": "Operational evaluation",
+          "aliases": [
+            "latency",
+            "communication",
+            "deployment"
+          ],
+          "description": "Detection and systems metrics."
+        }
+      ],
+      "optional_research_domains": [],
+      "expected_research_questions": [
+        "How do privacy and robustness alter detection performance and communication cost?"
+      ],
+      "evaluation_notes": "All security, FL, and privacy components are required.",
+      "gold_status": "provisional",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
+  ],
+  "selection_rule": "First two simple cases, medium-01 battery topic and medium-04 code-repair reliability, first complex case; fixed before viewing new outputs.",
+  "repeats": 3,
+  "planned_attempt_count": 15,
+  "order": "repeat 1 fixed case order, then repeat 2, then repeat 3",
+  "concurrency": 1,
+  "retry_count": 0,
+  "warmup_calls": 0,
+  "settings": {
+    "provider": "ollama",
+    "model": "qwen3:8b",
+    "host": "http://localhost:11434",
+    "timeout_seconds": 600.0,
+    "expected_options": {
+      "temperature": 0,
+      "num_ctx": 4096,
+      "num_gpu": -1
+    },
+    "think": false,
+    "stream": false,
+    "seed": "not explicitly set; server/model default"
+  },
+  "definitions": {
+    "success": "Planner returned validated ResearchPlan, after existing normalization; not semantic accuracy",
+    "format_compliance": "Before normalization, strict ResearchPlan JSON types and exact required top-level/task fields",
+    "all_attempt_format_rate": "raw-conforming response count / all 15 attempts, including requests with no response",
+    "response_time": "client wall time including Planner; milliseconds",
+    "model_timings": "server-reported total_duration/load_duration/prompt_eval_duration/eval_duration ns preserved and also converted to ms",
+    "tokens": "prompt_eval_count and eval_count from server; unavailable stays null",
+    "review_metrics": "Only status=confirmed enters completed aggregates; no new human reviews or gold approval"
+  },
+  "limitations": [
+    "Convenience sample of 5 existing provisional questions; no claim of research-content accuracy.",
+    "No new seed tuning or parameter comparison.",
+    "Loading and prefix caching can differ between requests; first request not discarded.",
+    "Repeated generations of the same question are not independent topic samples.",
+    "Existing worktree changes are retained; code hashes identify this working snapshot."
+  ],
+  "source_sha256": {
+    "llm/client.py": "ff87152dbf602afadedefb72205c400fd2c735ba02c88b5e08ccb255c6189ec6",
+    "config/settings.py": "42734ba3a2a352593fd4143bd9ec1d4df8ba1922b156ad8f5b306a2914476ead",
+    "prompts/planner.md": "d7200f1692ac5c4caec020cc2863efb2c0e33d6f059a4f358537ee62f319b6b0",
+    "agents/planner.py": "439e57be20663b7917b0c50944f8457c92164ba4f76731c71039142a275eb79f",
+    "agents/base.py": "6470b6b08f225bdc428a2702243f5c0824375e71e7499b41f94be7b0e3c990f2",
+    "core/state.py": "8036a4f9804a14224987ff90b2754951b677d51d2670ded8c6d297f0ebc9db5b",
+    "core/events.py": "7f62351007184ac0306df6b686d13dda2b7c7c456397c8e4eb1c060c9bffa2a4",
+    "schemas/research.py": "39ebb511dbecd049ef2b0eb495ba32509b239e5ab6ac73436bb2d7b3f40254ea",
+    "evaluation/data/planner_gold_v1.json": "d75f63b3bd6631b03a60638bcecacc4ec379e1e63bdd77edda91ed47ec73775a",
+    "evaluation/metrics.py": "d9862ec73998fe9997208603104f4771d721006462b188195256ba6a6886d5ed",
+    "evaluation/runner.py": "be4b3190ce71e0e732f27c33395d586224d296045b690bf2a1527b61f77904b4",
+    "evaluation/models.py": "f8e17f6356e682dfda1b6136bc3c7c38fd162c86aef38877c37eee30e0377fee",
+    "evaluation/__init__.py": "abda54ec900513ee6fdfb30f29710ebc96d6526839f3a03a77ab1329f442aa19",
+    "evaluation/gold.py": "f826d57ae0d5fc5df9f12350cf3dc633b8eb37dfb73c2d544a8b3030b90bf110",
+    "evaluation/__main__.py": "d5799836c4c78a30044a4656214b17af74d629229273bfb8d9345c5d9cc5d0fe",
+    "evaluation/reporting.py": "f2ec53945eaa1e5b8463c955237834b51adc6a4667c63e70d94791db2d3860d9"
+  },
+  "git_head": "e3b314fabfe1f561190b39688db6b47e8f898df4",
+  "platform": "macOS-26.6.1-arm64-arm-64bit",
+  "python": "3.11.18",
+  "packages": {
+    "ollama": "0.6.3",
+    "httpx": "0.28.1",
+    "pydantic": "2.14.3",
+    "python-dotenv": "1.2.4",
+    "rich": "15.0.0",
+    "textual": "8.2.8",
+    "pytest": "9.2.0",
+    "pytest-asyncio": "1.5.0"
+  },
+  "test_gate": {
+    "command": ".venv-mac/bin/python -m pytest -q -p no:cacheprovider",
+    "result": "46 passed in 0.48s",
+    "diff_check": "passed"
+  }
+}

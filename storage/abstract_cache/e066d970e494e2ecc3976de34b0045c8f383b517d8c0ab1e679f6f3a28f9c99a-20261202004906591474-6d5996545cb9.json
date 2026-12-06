@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063657.2016.1271395",
+  "method": "exact_doi",
+  "doi": "10.1080/00063657.2016.1271395",
+  "title": "Apparent survival rates of adult Lesser Spotted Eagle Clanga pomarina estimated by GPS-tracking, colour rings and wing-tags",
+  "text": "Capsule: In the migratory Lesser Spotted Eagle Clanga pomarina, colour rings and Global Positioning System transmitters indicated annual survival rates similar to other large raptors, but the rate suggested by wing-tags was significantly lower due to the higher rate of tag loss.",
+  "sha256": "6d5996545cb9c2f75faa30c137a1e40bf801497bacc4b8c26aac26ad1f4534ff",
+  "fetched_at": "2026-12-02T00:49:06.591474Z"
+}

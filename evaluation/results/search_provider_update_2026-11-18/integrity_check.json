@@ -1,0 +1,17 @@
+{
+  "original_files_checked": 141,
+  "changed_existing_files": [
+    "agents/search.py",
+    "core/orchestrator.py",
+    "schemas/paper.py",
+    "tools/arxiv.py",
+    "tools/search_availability.py",
+    "tools/semantic_scholar.py",
+    "tools/base.py",
+    "ui/search_results.py",
+    "ui/cli.py",
+    "ui/tui/app.py"
+  ],
+  "unexpected_changes": [],
+  "protected_files_unchanged": true
+}

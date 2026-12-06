@@ -1,0 +1,120 @@
+{
+  "input_hashes_unchanged": true,
+  "checks": [
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-14",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-4",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-5",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-6",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-7",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-9",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-10",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-12",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-13",
+      "warnings": []
+    },
+    {
+      "paper_id": "P01",
+      "finding_id": "P01-source-14",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-2",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-3",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-4",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-5",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-7",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-9",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-10",
+      "warnings": []
+    },
+    {
+      "paper_id": "P04",
+      "finding_id": "P04-source-13",
+      "warnings": []
+    },
+    {
+      "paper_id": "P05",
+      "finding_id": "P05-source-6",
+      "warnings": []
+    },
+    {
+      "paper_id": "P05",
+      "finding_id": "P05-source-7",
+      "warnings": []
+    },
+    {
+      "paper_id": "P05",
+      "finding_id": "P05-source-8",
+      "warnings": []
+    },
+    {
+      "paper_id": "P05",
+      "finding_id": "P05-source-9",
+      "warnings": []
+    },
+    {
+      "paper_id": "P05",
+      "finding_id": "P05-source-11",
+      "warnings": []
+    }
+  ]
+}

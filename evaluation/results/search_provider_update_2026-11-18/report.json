@@ -1,0 +1,134 @@
+{
+  "completed_at": "2026-11-18T09:48:06.571049+09:00",
+  "scope": "Search query strategy, source adapters, rate-limit cooldown, request accounting and Search presentation only",
+  "tests": {
+    "command": ".venv-mac/bin/python -m pytest -q",
+    "passed": 125,
+    "failed": 0,
+    "exit_code": 0,
+    "last_duration_seconds": 0.78
+  },
+  "enabled_default_sources": [
+    "semantic_scholar",
+    "arxiv",
+    "openalex",
+    "crossref"
+  ],
+  "optional_source": {
+    "name": "ieee",
+    "enabled_when": "IEEE_XPLORE_API_KEY is set",
+    "live_verified": false,
+    "offline_request_response_tests_passed": true
+  },
+  "changes": [
+    "arXiv required topic groups, synonym OR groups and task-facet OR group",
+    "One normal-empty fallback retaining all topic terms and explicit dates; duplicate fallback suppressed within a task",
+    "429 cooldown and Retry-After; skipped requests kept out of availability denominator",
+    "Crossref API type filtering, OpenAlex abstract reconstruction, IEEE optional metadata adapter",
+    "Deduplication retains all retrieval origins; UI separates publication venue from search service"
+  ],
+  "live_smoke": {
+    "public_query": "battery thermal runaway prediction",
+    "original_user_query_or_cell_data_sent": false,
+    "results": [
+      {
+        "source": "arxiv",
+        "phase": "initial",
+        "papers": 0,
+        "attempts": [
+          {
+            "query": "battery thermal runaway prediction",
+            "api_query": "all:\"battery\" AND all:\"thermal\" AND all:\"runaway\" AND ((all:\"prediction\" OR all:\"predictive\" OR all:\"forecasting\"))",
+            "strategy": "primary",
+            "original_query": "battery thermal runaway prediction",
+            "error": "arxiv network request failed: URLError",
+            "error_type": "RuntimeError"
+          }
+        ],
+        "elapsed_ms": 30023.53274999996
+      },
+      {
+        "source": "semantic_scholar",
+        "phase": "initial",
+        "papers": 0,
+        "attempts": [
+          {
+            "query": "battery thermal runaway prediction",
+            "api_query": null,
+            "strategy": "primary",
+            "original_query": "battery thermal runaway prediction",
+            "error": "semantic_scholar HTTP 429",
+            "error_type": "RuntimeError"
+          }
+        ],
+        "elapsed_ms": 3347.7532080000856
+      },
+      {
+        "source": "openalex",
+        "phase": "initial",
+        "papers": 0,
+        "attempts": [
+          {
+            "query": "battery thermal runaway prediction",
+            "api_query": null,
+            "strategy": "primary",
+            "original_query": "battery thermal runaway prediction",
+            "error": "openalex HTTP 429",
+            "error_type": "RuntimeError"
+          }
+        ],
+        "elapsed_ms": 4548.747290999927
+      },
+      {
+        "source": "crossref",
+        "phase": "initial",
+        "papers": 0,
+        "attempts": [
+          {
+            "query": "battery thermal runaway prediction",
+            "api_query": null,
+            "strategy": "primary",
+            "original_query": "battery thermal runaway prediction",
+            "result_count": 0
+          }
+        ],
+        "elapsed_ms": 3850.08737499993
+      },
+      {
+        "source": "crossref",
+        "phase": "after_api_type_filter",
+        "papers": 2,
+        "attempts": [
+          {
+            "query": "battery thermal runaway prediction",
+            "api_query": null,
+            "strategy": "primary",
+            "original_query": "battery thermal runaway prediction",
+            "result_count": 2
+          }
+        ],
+        "elapsed_ms": 15068.505041999742
+      }
+    ],
+    "model_calls": 0,
+    "relevance_benchmark": false,
+    "conclusion": "Crossref final request returned 2 parsed candidates. Semantic Scholar/OpenAlex were rate-limited and arXiv failed to connect; those live paths remain unconfirmed. Query fallback and cooldown were validated with controlled offline tests."
+  },
+  "preservation": {
+    "original_files_checked": 141,
+    "changed_existing_files": [
+      "agents/search.py",
+      "core/orchestrator.py",
+      "schemas/paper.py",
+      "tools/arxiv.py",
+      "tools/search_availability.py",
+      "tools/semantic_scholar.py",
+      "tools/base.py",
+      "ui/search_results.py",
+      "ui/cli.py",
+      "ui/tui/app.py"
+    ],
+    "unexpected_changes": [],
+    "planner_llm_settings_and_existing_results_unchanged": true
+  }
+}

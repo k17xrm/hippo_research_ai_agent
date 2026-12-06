@@ -1,0 +1,50 @@
+{
+  "captured_at": "2026-11-17T22:49:32.090887+09:00",
+  "server_version": {
+    "version": "0.40.15"
+  },
+  "installed_models": {
+    "models": [
+      {
+        "model": "qwen3:8b",
+        "modified_at": "2026-10-25T18:08:17.080896+09:00",
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "size": 5225388164,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M"
+        }
+      }
+    ]
+  },
+  "selected_model": {
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M"
+    },
+    "model_info": null,
+    "parameters": "repeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"\ntemperature                    0.6\ntop_k                          20\ntop_p                          0.95",
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  "loaded_models_before": {
+    "models": []
+  },
+  "chip": "Apple M5 Pro",
+  "memory_bytes": 25769803776
+}

@@ -1,0 +1,1123 @@
+[
+  {
+    "paper_id": "P04",
+    "page_count": 13,
+    "model_calls": 6,
+    "before": 17,
+    "after": 14,
+    "findings": [
+      {
+        "id": "P04-1",
+        "kind": "result",
+        "claim": "The target gas was detected 25 s in advance before the battery TR when the battery vent was closed.",
+        "measurement": {
+          "value": "25",
+          "unit": "s",
+          "conditions": [
+            "battery vent was closed"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          1
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-2",
+        "kind": "result",
+        "claim": "The target gas was detected about 580 s before the battery temperature reached the common alarm temperature (60 ◦ C) of the battery management system (BMS).",
+        "measurement": {
+          "value": "580",
+          "unit": "s",
+          "conditions": [
+            "battery vent was opened",
+            "battery temperature reached the common alarm temperature (60 ◦ C) of the battery management system (BMS)"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          1
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-3",
+        "kind": "result",
+        "claim": "The new Electrical Vehicle Safety—Global Technical Regulation (EVS-GTR) requires that a warning be provided to passengers at least five minutes before a serious incident.",
+        "measurement": {
+          "value": "5",
+          "unit": "minutes",
+          "conditions": [
+            "EVS-GTR"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "발췌에서 같은 수치를 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-4",
+        "kind": "result",
+        "claim": "The authors found that a sharp drop in voltage always precedes the rapid rise in temperature before thermal runaway.",
+        "measurement": {
+          "value": "sharp drop in voltage",
+          "unit": "null",
+          "conditions": [
+            "before thermal runaway"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "발췌에서 같은 수치를 확인하지 못했습니다.",
+          "발췌에서 같은 단위를 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-5",
+        "kind": "result",
+        "claim": "The production of these gases was related to the reaction of electrolytes.",
+        "measurement": {
+          "value": "related to the reaction of electrolytes",
+          "unit": "null",
+          "conditions": [
+            "gas production in normally operating lithium-ion batteries"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "발췌에서 같은 수치를 확인하지 못했습니다.",
+          "발췌에서 같은 단위를 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-6",
+        "kind": "limitation",
+        "claim": "The study did not mention any limitations.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-7",
+        "kind": "method",
+        "claim": "The NDIR gas sensor system is based on a pyroelectric infrared detector with high accuracy and temperature stability, developed from a previously developed high-performance pyroelectric infrared detector.",
+        "measurement": null,
+        "pages": [
+          3,
+          3
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-8",
+        "kind": "result",
+        "claim": "The NDIR gas sensor system can detect CO2 and CH4 during an overcharging test on LFP batteries and provide an early warning for the battery TR process.",
+        "measurement": null,
+        "pages": [
+          3
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-9",
+        "kind": "method",
+        "claim": "The NDIR gas sensor system uses an ARM microprocessor as the controller, with a power management circuit, light source driving circuit, infrared light source, pyroelectric detector, secondary amplification and filtering circuit, signal acquisition circuit, and external interface.",
+        "measurement": null,
+        "pages": [
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P04-10",
+        "kind": "result",
+        "claim": "The NDIR gas sensor system can detect the gas production process of batteries safely due to its optical principles.",
+        "measurement": null,
+        "pages": [
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-11",
+        "kind": "method",
+        "claim": "The NDIR gas sensor system uses optical filters with center wavelengths of 4.26 μm and 3.31 μm for CO2 and CH4 sensors, respectively, to avoid water vapor interference and cross-interference from other gases.",
+        "measurement": null,
+        "pages": [
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-12",
+        "kind": "result",
+        "claim": "The NDIR gas sensor system can detect the gas production process of batteries with high accuracy and stability, offering better selectivity for detecting gases compared to MOx gas sensors.",
+        "measurement": null,
+        "pages": [
+          3
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-13",
+        "kind": "result",
+        "claim": "The maximum change of the detector was 0.02%.",
+        "measurement": null,
+        "pages": [
+          7
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-14",
+        "kind": "result",
+        "claim": "The error between the respiratory rate test and the actual value of the four detectors is far less than the allowable error within the specified concentration range.",
+        "measurement": null,
+        "pages": [
+          6
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 6쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-15",
+        "kind": "result",
+        "claim": "When the concentration is at 15%, the maximum deviation is 1.75, and the maximum actual error is less than 4%.",
+        "measurement": null,
+        "pages": [
+          6
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-16",
+        "kind": "result",
+        "claim": "When the concentration is lower than 10%, the error of the four detectors is about 1%.",
+        "measurement": null,
+        "pages": [
+          6
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 6쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-17",
+        "kind": "result",
+        "claim": "The change rates of the four detectors increased with an increase in temperature, with change rates of 4%, 3.8%, 4.1%, and 4.1%, respectively.",
+        "measurement": null,
+        "pages": [
+          6
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 6쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-18",
+        "kind": "result",
+        "claim": "The NDIR module we developed has high accuracy, and the designed range is very suitable for battery failure gas production experiments.",
+        "measurement": null,
+        "pages": [
+          7
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 7쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-19",
+        "kind": "result",
+        "claim": "The battery voltage dropped sharply after a sharp increase in CO2 and CH4 concentrations for 25 s, demonstrating that the developed NDIR gas sensor enabled the early detection of battery failure.",
+        "measurement": {
+          "value": "25",
+          "unit": "s",
+          "conditions": [
+            "CO2 and CH4 concentrations"
+          ],
+          "comparator": "ahead of voltage change time"
+        },
+        "pages": [
+          9
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-20",
+        "kind": "result",
+        "claim": "The temperature of the battery’s negative electrode and the temperature of the battery vent decreased significantly at about 1600 s, indicating that a large amount of gas had accumulated inside the battery, reaching the critical value for the vent to open.",
+        "measurement": {
+          "value": "1600",
+          "unit": "s",
+          "conditions": [
+            "temperature of the battery’s negative electrode",
+            "temperature of the battery vent"
+          ],
+          "comparator": "time of significant temperature decrease"
+        },
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 8쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-21",
+        "kind": "result",
+        "claim": "The temperature of the battery gradually increased as the overcharging reaction progressed, with the overall temperature concentrated in the positive electrode and the center of the battery.",
+        "measurement": {
+          "value": "1600",
+          "unit": "s",
+          "conditions": [
+            "temperature of the battery’s negative electrode",
+            "temperature of the battery vent"
+          ],
+          "comparator": "time of significant temperature decrease"
+        },
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 8쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-22",
+        "kind": "result",
+        "claim": "The NDIR gas sensor algorithm had a correction range of less than 80 °C, allowing the influence of temperature on the concentration change in the detector to be excluded.",
+        "measurement": {
+          "value": "80",
+          "unit": "°C",
+          "conditions": [
+            "NDIR gas sensor algorithm"
+          ],
+          "comparator": "correction range"
+        },
+        "pages": [
+          9
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 9쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-23",
+        "kind": "result",
+        "claim": "The gas concentration change time was 25 s ahead of the voltage change time, indicating the early detection capability of the NDIR gas sensor.",
+        "measurement": {
+          "value": "25",
+          "unit": "s",
+          "conditions": [
+            "gas concentration change time",
+            "voltage change time"
+          ],
+          "comparator": "ahead of voltage change time"
+        },
+        "pages": [
+          9
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-24",
+        "kind": "limitation",
+        "claim": "The timing of gas signal testing by the sensors was not much earlier than that of the voltage testing in the experiment.",
+        "measurement": null,
+        "pages": [
+          9
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-25",
+        "kind": "result",
+        "claim": "The time from the first peak value collected by the gas sensor to the battery alarm was about 580 s faster than expected.",
+        "measurement": {
+          "value": "580",
+          "unit": "s",
+          "conditions": [
+            "battery alarm",
+            "first peak value collected by the gas sensor"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          11
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-26",
+        "kind": "result",
+        "claim": "The system was able to detect the target gas 25 s before the battery failed completely, when the explosion vent of the automotive battery was not opened.",
+        "measurement": {
+          "value": "25",
+          "unit": "s",
+          "conditions": [
+            "battery failed completely",
+            "explosion vent of the automotive battery was not opened"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          11
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P04-27",
+        "kind": "result",
+        "claim": "The battery management system’s alarm temperature was reached when the temperature reached 60 °C.",
+        "measurement": {
+          "value": "60",
+          "unit": "°C",
+          "conditions": [
+            "battery management system’s alarm temperature"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          11
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 11쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-28",
+        "kind": "result",
+        "claim": "The temperature rise rate in the third stage was 2.91 °C/min.",
+        "measurement": {
+          "value": "2.91",
+          "unit": "°C/min",
+          "conditions": [
+            "third stage"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          11
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 11쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-29",
+        "kind": "result",
+        "claim": "The battery voltage increased rapidly to 14 V in the fourth stage.",
+        "measurement": {
+          "value": "14",
+          "unit": "V",
+          "conditions": [
+            "fourth stage"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          11
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 11쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-30",
+        "kind": "limitation",
+        "claim": "The NDIR gas sensor cannot selectively detect hydrogen gas because hydrogen gas does not have an infrared characteristic peak.",
+        "measurement": null,
+        "pages": [
+          11
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P04-31",
+        "kind": "method",
+        "claim": "The study employs gas sensing technology for the early detection of battery thermal runaway, focusing on the identification of gases such as CO and CO2 as early warning signals.",
+        "measurement": null,
+        "pages": [
+          13,
+          13
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": [
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-32",
+        "kind": "data",
+        "claim": "The study references existing literature on gas sensing for thermal runaway detection, including the use of CO and CO2 as indicators.",
+        "measurement": null,
+        "pages": [
+          13,
+          13
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": [
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-33",
+        "kind": "evaluation",
+        "claim": "The study evaluates the feasibility of using gas sensing for early warning of thermal runaway, highlighting the importance of detecting gases such as CO and CO2.",
+        "measurement": null,
+        "pages": [
+          13,
+          13
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": [
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-34",
+        "kind": "result",
+        "claim": "The study identifies CO and CO2 as key gases for early warning of thermal runaway in lithium-ion batteries.",
+        "measurement": null,
+        "pages": [
+          13,
+          13
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": [
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-35",
+        "kind": "result",
+        "claim": "The study highlights the importance of detecting gases such as CO and CO2 as early indicators of thermal runaway in lithium-ion batteries.",
+        "measurement": null,
+        "pages": [
+          13,
+          13
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": [
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P04-36",
+        "kind": "limitation",
+        "claim": "The study does not provide specific experimental results or quantitative data on the performance of the gas sensing method for thermal runaway detection.",
+        "measurement": null,
+        "pages": [
+          13
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 13쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      }
+    ]
+  },
+  {
+    "paper_id": "P01",
+    "page_count": 6,
+    "model_calls": 3,
+    "before": 2,
+    "after": 9,
+    "findings": [
+      {
+        "id": "P01-1",
+        "kind": "result",
+        "claim": "Hotspot dynamics alone achieve Stage-I ROC-AUC 0.945, and the two-stage classifier reaches Stage-II ROC-AUC 0.908, exceeding direct multimodal fusion while preserving an interpretable intermediate instability signal.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-2",
+        "kind": "result",
+        "claim": "Thermal gradient rise precedes voltage-based detection by 40 frames (4 seconds) on average, enabling earlier battery management system intervention.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P01-3",
+        "kind": "result",
+        "claim": "Lead-time analysis at a fixed 0.5 threshold yields a 14.8-frame mean lead time, corresponding to 4 seconds of advance warning before voltage-based detection.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-4",
+        "kind": "result",
+        "claim": "Surface temperature can rise by over 150◦ C during the stable stage, well before voltage collapse becomes detectable.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P01-5",
+        "kind": "result",
+        "claim": "The Stage-I target merges precursor and localized-instability frames into one positive instability class against stable frames.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P01-6",
+        "kind": "result",
+        "claim": "The proposed two-stage design targets interpretability and leakage-controlled evaluation while improving operating-threshold performance over direct multimodal fusion.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-7",
+        "kind": "method",
+        "claim": "The study employs a two-stage architecture for early warning, where Stage I maps hotspot dynamics to an instability score, and Stage II fuses that score with sensor and image-intensity features for 20-frame-ahead thermal runaway (TR) warning.",
+        "measurement": null,
+        "pages": [
+          3,
+          3
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P01-8",
+        "kind": "data",
+        "claim": "The dataset includes 40,730 frame-level observations, 199 experiments, and 38 columns, with 12,425 pre-runaway rows used for training.",
+        "measurement": null,
+        "pages": [
+          3,
+          3
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 3쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 3쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-9",
+        "kind": "result",
+        "claim": "Thermal gradient rise provides the earliest warning with a mean lead of 40.3 frames before thermal runaway, compared to 21.0 frames for voltage drop below 3.5 V.",
+        "measurement": null,
+        "pages": [
+          4,
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-10",
+        "kind": "result",
+        "claim": "The proposed two-stage model achieves a ROC-AUC of 0.908 for Stage II, outperforming the Direct multimodal fusion model with a ROC-AUC of 0.903.",
+        "measurement": null,
+        "pages": [
+          4,
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-11",
+        "kind": "result",
+        "claim": "Sensor-only detection achieves a ROC-AUC of 0.881, while Hotspot-only detection achieves a ROC-AUC of 0.945, confirming the importance of combining sensor and hotspot data.",
+        "measurement": null,
+        "pages": [
+          4,
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다.",
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-12",
+        "kind": "limitation",
+        "claim": "The study acknowledges that the proposed model's performance is not universally applicable, as the voltage threshold-based detection only identifies pre-runaway anomalies in 74 of 199 experiments.",
+        "measurement": null,
+        "pages": [
+          4,
+          4
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 4쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-13",
+        "kind": "result",
+        "claim": "The model produces 183 valid in-horizon warnings with a mean lead time of 14.8 frames at threshold 0.5.",
+        "measurement": null,
+        "pages": [
+          6
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 6쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P01-14",
+        "kind": "result",
+        "claim": "The proposed two-stage model achieves a ROC-AUC of 0.908 and an AP mean of 0.796.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P01-15",
+        "kind": "result",
+        "claim": "The direct multimodal model achieves a ROC-AUC of 0.903 and an AP mean of 0.795.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P01-16",
+        "kind": "result",
+        "claim": "The best mean F1 occurs at a threshold of 0.55, but its gain over 0.5 is below 0.001.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P01-17",
+        "kind": "result",
+        "claim": "The thermal signatures (temperature, gradient, hotspot area) precede voltage collapse by up to 40 frames on average.",
+        "measurement": null,
+        "pages": [
+          6
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P01-18",
+        "kind": "limitation",
+        "claim": "The results remain dataset-specific, as the learning-based evaluation uses 194 experiments with pre-runaway frames, and the earliest handcrafted cue appears in 143 of 199 experiments rather than all cases.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      }
+    ]
+  },
+  {
+    "paper_id": "P05",
+    "page_count": 8,
+    "model_calls": 4,
+    "before": 3,
+    "after": 14,
+    "findings": [
+      {
+        "id": "P05-1",
+        "kind": "method",
+        "claim": "A novel approach for real-time detection of lithium-ion battery thermal runaway has been proposed to enable the monitoring of thermal runaway states during storage, transportation, and use, and to prevent safety hazards such as fire and explosion.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P05-2",
+        "kind": "data",
+        "claim": "Four important gas parameters — CO, EX, H2, and CO2 — were obtained to indicate the thermal runaway state.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P05-3",
+        "kind": "evaluation",
+        "claim": "A real-time detection system is designed and validated through experiments involving overcharging, over-discharging, and puncturing of lithium-ion batteries.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "evidence_matched",
+        "warnings": []
+      },
+      {
+        "id": "P05-4",
+        "kind": "result",
+        "claim": "The method is suitable for the real-time detection of thermal runaway in lithium-ion battery products.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-5",
+        "kind": "result",
+        "claim": "The power of scattered light Pn detected by an acceptable aperture at a certain scattering angle can be expressed as follows:18",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-6",
+        "kind": "limitation",
+        "claim": "Existing electrochemical principle sensors and semiconductor sensors are susceptible to low detection accuracy and cross-interference.",
+        "measurement": null,
+        "pages": [
+          1
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 1쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-7",
+        "kind": "result",
+        "claim": "During the overcharging experiment, the lithium-ion battery caught fire and exploded, resulting in complete failure.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 2쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-8",
+        "kind": "result",
+        "claim": "The temperature of the lithium-ion battery increased steadily during overcharging, with a noticeable acceleration at t = 353 s, when a large amount of smoke was released and the temperature reached 80.86 °C.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 2쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-9",
+        "kind": "result",
+        "claim": "The lithium-ion battery was completely destroyed at t = 372 s, with the current dropping to 0.1 A, voltage rising to 9.9 V, and the surface temperature exceeding 100 °C, which resulted in flames.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 2쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-10",
+        "kind": "result",
+        "claim": "The H2 sensor reached a maximum of 100 mg/L 16 s later, followed by the CO sensor reaching its maximum of 1000 mg/L at t = 366 s, which began to decrease after 28 s.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 2쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-11",
+        "kind": "result",
+        "claim": "The EX-concentration also reached its maximum of 100 mg/L at t = 371 s, before sharply dropping.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 2쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-12",
+        "kind": "result",
+        "claim": "The CO2 concentration began to increase significantly after relative time t = 389 s, reaching its maximum at t = 431 s.",
+        "measurement": null,
+        "pages": [
+          2
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 2쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-13",
+        "kind": "result",
+        "claim": "The photoelectric sensor detected the first significant peak signal at t = 326 s, with a high infrared light scattering signal of 121.48 nW/mW and a high blue light scattering signal of 104.37 nW/mW.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-14",
+        "kind": "result",
+        "claim": "An early warning was issued 36 s in advance before the reaction chamber emitted a substantial amount of smoke.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-15",
+        "kind": "result",
+        "claim": "The CO concentration peaked at 733.9 mg/L at t = 549 s, then rapidly decreased.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-16",
+        "kind": "result",
+        "claim": "The EX-concentration peaked at 580.8 mg/L at t = 552 s and then gradually stabilized.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-17",
+        "kind": "result",
+        "claim": "The H2 concentration was detected at t = 586 s and reached its maximum range 5 seconds later.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-18",
+        "kind": "result",
+        "claim": "The ratio of blue light response to infrared response ranged from a minimum of 0.995 to a maximum of 1.065, indicating that the median particle size of the smoke particles detected did not diﬀer signiﬁcantly.",
+        "measurement": null,
+        "pages": [
+          5
+        ],
+        "previous_status": "unverified",
+        "warnings": [
+          "PDF 5쪽에서 발췌문을 확인하지 못했습니다."
+        ]
+      },
+      {
+        "id": "P05-19",
+        "kind": "result",
+        "claim": "The blue/infrared signal response ratio of the detection system during the puncture experiment ranges from 1.06 to 1.56.",
+        "measurement": {
+          "value": "1.06 to 1.56",
+          "unit": null,
+          "conditions": [
+            "puncture experiment"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-20",
+        "kind": "result",
+        "claim": "The blue/infrared signal response ratio of the detection system during the overcharging experiment ranges from 0.82 to 0.89.",
+        "measurement": {
+          "value": "0.82 to 0.89",
+          "unit": null,
+          "conditions": [
+            "overcharging experiment"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-21",
+        "kind": "result",
+        "claim": "The blue/infrared signal response ratio of the detection system during the over-discharging experiment ranges from 0.99 to 1.06.",
+        "measurement": {
+          "value": "0.99 to 1.06",
+          "unit": null,
+          "conditions": [
+            "over-discharging experiment"
+          ],
+          "comparator": null
+        },
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-22",
+        "kind": "result",
+        "claim": "The fusion detection technology provides a new method for thermal runaway warning of lithium-ion batteries with fast response, high reliability, and a wide application range.",
+        "measurement": null,
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-23",
+        "kind": "result",
+        "claim": "The detection system does not produce false alarms during the puncture experiment.",
+        "measurement": null,
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      },
+      {
+        "id": "P05-24",
+        "kind": "result",
+        "claim": "The detection system produces no false alarms during the overcharging and over-discharging experiments.",
+        "measurement": null,
+        "pages": [
+          8
+        ],
+        "previous_status": "unverified",
+        "warnings": []
+      }
+    ]
+  }
+]

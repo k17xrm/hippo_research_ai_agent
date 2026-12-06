@@ -1,0 +1,17 @@
+{
+  "completed_at": "2026-11-18T01:31:57.278648+09:00",
+  "elapsed_ms_excluding_frozen_llm": 249963.51020794827,
+  "task_count": 5,
+  "source_query_count": 20,
+  "source_query_success_count": 8,
+  "raw_paper_count": 23,
+  "per_task_dedup_paper_count": 23,
+  "global_unique_papers": 23,
+  "task_statuses": {
+    "task1": "failed",
+    "task2": "partial",
+    "task3": "partial",
+    "task4": "partial",
+    "task5": "partial"
+  }
+}

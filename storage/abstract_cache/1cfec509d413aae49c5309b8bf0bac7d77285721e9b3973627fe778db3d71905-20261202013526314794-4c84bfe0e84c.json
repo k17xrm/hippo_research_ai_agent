@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.47059/revistageintec.v11i3.1926",
+  "method": "exact_doi",
+  "doi": "10.47059/revistageintec.v11i3.1926",
+  "title": "Machine Learning Models Applied for Rainfall Prediction",
+  "text": "Predicting rainfall is an important step in generating data for climate impact studies. Rainfall predictions are a key process for providing climate impact assessments with inputs. A consistent rainfall pattern is typically good for normal plants; nevertheless, too much or too little rainfall can be disastrous to crops, even deadly. Drought can damage plants and lead to erosion, while heavy rainfall can encourage the growth of destructive fungi. Machine Learning (ML) can be helpful in overcoming such issues; for example, ML can be used to predict rainfall and apply it to foresee crop health and yield. Predictive analysis is a subset of data mining that forecasts future probabilities and patterns. Various sectors like the Agricultural Produce Markets Committee (APMC), Kisaan call centre, etc., can use proposed method, enabling the sector and farmers to obtain information on future precipitation, crop yields and crop health.",
+  "sha256": "4c84bfe0e84cb36150bd4b066732491eb5da40bda19cb72f8ddd0c8ecc2ce599",
+  "fetched_at": "2026-12-02T01:35:26.314794Z"
+}

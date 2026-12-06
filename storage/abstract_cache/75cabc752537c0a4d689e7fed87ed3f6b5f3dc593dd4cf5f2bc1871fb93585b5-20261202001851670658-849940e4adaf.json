@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/icip42928.2021.9506186",
+  "method": "exact_doi",
+  "doi": "10.1109/icip42928.2021.9506186",
+  "title": "Rate Estimation Techniques for Encoder Parallelization",
+  "text": "In this paper, we present a novel rate estimation technique for rate control with frame parallelization in video encoding. The proposed rate control accounts for internal delay in the frame encoder pipeline, which is suitable for multithreaded or faster software (SW) encoders and custom hardware or ASIC (HW) encoders. It includes an accurate frame size prediction model based on a complete set of first-pass statistics data for every frame. Using better prediction models with linear and nonlinear model functions, we achieve improved accuracy, with respect to encoding quality as well as improving rate control bits-per-frame planning.",
+  "sha256": "849940e4adafccd1e4a132eb207cd938fd3839c7e7c47ce4fbbde6c175ddacee",
+  "fetched_at": "2026-12-02T00:18:51.670658Z"
+}

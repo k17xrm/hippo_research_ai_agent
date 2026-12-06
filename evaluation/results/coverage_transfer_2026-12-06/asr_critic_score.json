@@ -1,0 +1,33 @@
+{
+  "status": "provisional",
+  "gold_status": "provisional",
+  "true_positives": 1,
+  "false_positives": 0,
+  "reference_errors": 2,
+  "correct_actions": 1,
+  "precision": 1.0,
+  "recall": 0.5,
+  "action_accuracy": 1.0,
+  "thresholds": {
+    "precision": 0.8,
+    "recall": 0.9,
+    "action_accuracy": 0.85
+  },
+  "threshold_met": false,
+  "rows": [
+    {
+      "case_id": "ASR02",
+      "claim_id": "bad-unit",
+      "reference_error_type": "unit_mismatch",
+      "found": false
+    },
+    {
+      "case_id": "ASR03",
+      "claim_id": "bad-citation",
+      "predicted_error_type": "false_citation",
+      "action": "reanalyze",
+      "true_positive": true,
+      "action_correct": true
+    }
+  ]
+}

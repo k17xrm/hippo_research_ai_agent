@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/vcip.2013.6706414",
+  "method": "exact_doi",
+  "doi": "10.1109/vcip.2013.6706414",
+  "title": "Analysis and approximation of SAO estimation for CTU-level HEVC encoder",
+  "text": "In the HEVC standardization process & HM test model implementation, it's been indicated that SAO operation can be executed only at frame level. But for the purpose of low-latency, better memory-bandwidth efficiency and cache performance, it is needed to implement SAO filter at CTU level, along with other encode modules, for majority applications. As well, if any ASIC to be developed for HEVC, all modules are very much expected to execute at CTU/CU level for better pipeline performance. In this paper, we present two methods to carry out SAO offset estimation at CTU level. The proposed two methods are very suitable for the realization in pipe-lined architectures including both software and hardware solutions. Our experimentation results demonstrate that, the proposed two methods produce similar results as SAO frame level results, for both video quality & bit-rate by improving the memory bandwidth and cache performance efficiency.",
+  "sha256": "e64af6397717e0019f3d96d132886e8e2940fd533757adc022ad3a2545b0fd27",
+  "fetched_at": "2026-12-02T00:18:59.133794Z"
+}

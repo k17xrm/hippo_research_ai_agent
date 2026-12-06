@@ -9,6 +9,7 @@ description = "A terminal-first multi-agent research assistant MVP"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+  "anthropic>=2.15.0",
   "ollama>=0.6.0",
   "pydantic>=2.7.0",
   "python-dotenv>=1.0.0",
@@ -24,5 +25,5 @@ asyncio_mode = "auto"
 testpaths = ["tests"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["agents", "config", "core", "llm", "schemas", "ui"]
+packages = ["agents", "config", "core", "evaluation", "llm", "schemas", "tools", "ui"]
 

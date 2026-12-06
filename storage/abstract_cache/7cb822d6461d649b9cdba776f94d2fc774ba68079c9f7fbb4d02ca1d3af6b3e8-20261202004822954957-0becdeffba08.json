@@ -1,0 +1,10 @@
+{
+  "source": "publisher",
+  "url": "https://www.nature.com/articles/d44148-026-00145-5?error=cookies_not_supported&code=5a0bb97d-61e7-4126-8e64-d099a1bbc27b",
+  "method": "html_meta",
+  "doi": "10.1038/d44148-026-00145-5",
+  "title": "Tracking the future of South Africa’s ‘5-cent bird’",
+  "text": "Conservation scientist Christie Craig uses tracking data and aerial surveys to understand why Blue Crane numbers are declining.",
+  "sha256": "0becdeffba08527e79b2550c51dbc950bc4ef4d48f8f4fabe3487b049b48be24",
+  "fetched_at": "2026-12-02T00:48:22.954957Z"
+}

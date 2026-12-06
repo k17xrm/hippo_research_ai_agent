@@ -1,0 +1,73 @@
+{
+  "status": "provisional",
+  "gold_status": "provisional",
+  "true_positives": 5,
+  "false_positives": 1,
+  "reference_errors": 6,
+  "correct_actions": 5,
+  "precision": 0.8333333333333334,
+  "recall": 0.8333333333333334,
+  "action_accuracy": 1.0,
+  "thresholds": {
+    "precision": 0.8,
+    "recall": 0.9,
+    "action_accuracy": 0.85
+  },
+  "threshold_met": false,
+  "rows": [
+    {
+      "case_id": "C02",
+      "claim_id": "a",
+      "predicted_error_type": "endpoint_mismatch",
+      "action": "reanalyze",
+      "true_positive": true,
+      "action_correct": true
+    },
+    {
+      "case_id": "C03",
+      "claim_id": "a",
+      "predicted_error_type": "unit_mismatch",
+      "action": "reanalyze",
+      "true_positive": true,
+      "action_correct": true
+    },
+    {
+      "case_id": "C04",
+      "claim_id": "a",
+      "predicted_error_type": "missing_comparison_evidence",
+      "action": "search_again",
+      "true_positive": true,
+      "action_correct": true
+    },
+    {
+      "case_id": "C06",
+      "claim_id": "a",
+      "predicted_error_type": "insufficient_evidence_after_budget",
+      "action": "defer",
+      "true_positive": true,
+      "action_correct": true
+    },
+    {
+      "case_id": "C07",
+      "claim_id": "a",
+      "predicted_error_type": "unit_mismatch",
+      "action": "reanalyze",
+      "true_positive": false,
+      "action_correct": false
+    },
+    {
+      "case_id": "C07",
+      "claim_id": "a",
+      "reference_error_type": "invalid_cross_study_comparison",
+      "found": false
+    },
+    {
+      "case_id": "C08",
+      "claim_id": "b",
+      "predicted_error_type": "false_citation",
+      "action": "reanalyze",
+      "true_positive": true,
+      "action_correct": true
+    }
+  ]
+}

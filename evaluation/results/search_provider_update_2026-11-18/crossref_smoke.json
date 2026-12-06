@@ -1,0 +1,24 @@
+{
+  "source": "crossref",
+  "elapsed_ms": 3850.08737499993,
+  "attempts": [
+    {
+      "query": "battery thermal runaway prediction",
+      "api_query": null,
+      "strategy": "primary",
+      "original_query": "battery thermal runaway prediction",
+      "result_count": 0
+    }
+  ],
+  "http_reads": [
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=battery+thermal+runaway+prediction&rows=2&sort=relevance",
+      "api_key_header_present": false,
+      "response_file": "crossref_response_0.txt",
+      "response_sha256": "015c7d818901ff7b292ed324207878719357344c87ea4e0e5627c012fba9d9f9",
+      "elapsed_ms": 3847.9658750002272
+    }
+  ],
+  "papers": [],
+  "independent_relevance_review": false
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-20",
+  "symptom": "Search-query generation failed at tasks.1.queries and tasks.2.queries with English/160-character validation error",
+  "original_error_response_available": false,
+  "diagnosis": "Reproduced length overflow after adding required subject phrases; the previous model JSON schema omitted string length constraints and format correction omitted the failed response. These code defects are confirmed; the exact original invalid query is unavailable.",
+  "changed_runtime_files": [
+    "llm/search.py",
+    "schemas/search.py",
+    "prompts/search.md"
+  ],
+  "other_changes": [
+    "tests/test_search_queries.py",
+    "docs/search_relevance_update.md"
+  ],
+  "validation": {
+    "regression_before_fix": "2 failed, 13 passed; confirmed missing model length schema and missing prior assistant response in correction",
+    "full_suite_after_fix": "151 passed in 1.10s",
+    "smoke_success": true,
+    "smoke_calls": 1,
+    "smoke_tasks": 5,
+    "smoke_query_count": 10,
+    "smoke_max_final_query_length": 120,
+    "smoke_wall_ms": 11869.880583981285,
+    "smoke_scope": "Saved 5-task battery plan, local Ollama only; not the original screenshot session or a retrieval-quality evaluation"
+  },
+  "integrity": {
+    "snapshotted_files": 110,
+    "changed_snapshot_files": [
+      "llm/search.py",
+      "schemas/search.py",
+      "prompts/search.md",
+      "tests/test_search_queries.py"
+    ],
+    "old_raw_result_files_checked_unchanged": 73,
+    "unexpected_changes": []
+  },
+  "limits": [
+    "At most one format correction remains; invalid plans are still rejected after two calls",
+    "No silent truncation or removal of subject constraints",
+    "No search API, relevance, abstract or Planner behavior change"
+  ]
+}

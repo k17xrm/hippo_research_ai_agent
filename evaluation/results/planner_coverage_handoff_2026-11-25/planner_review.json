@@ -1,0 +1,152 @@
+{
+  "gold_status": "provisional",
+  "reviewer": "assistant",
+  "proposal_threshold": 0.9,
+  "question_count": 4,
+  "macro": {
+    "coverage": 0.9375,
+    "executability": 0.9
+  },
+  "cases": [
+    {
+      "case_id": "medium-01",
+      "coverage": [
+        3,
+        4
+      ],
+      "executability": [
+        6,
+        6
+      ],
+      "covered_tasks_by_domain": {
+        "thermal_imaging": [
+          "T3"
+        ],
+        "sensor_timeseries": [
+          "T4"
+        ],
+        "multimodal_fusion": [
+          "T1",
+          "T6"
+        ],
+        "early_prediction": []
+      },
+      "execution_pass_task_ids": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "coverage_note": "T2는 예측 시점과 기간을 조사하지만, 경보 시점을 재는 데 필요한 열폭주 시작 및 경보 발령 기준을 묻지 않아 조기 예측 축은 미충족으로 기록했다.",
+      "query_call_count": 2,
+      "query_error": null
+    },
+    {
+      "case_id": "simple-01",
+      "coverage": [
+        3,
+        3
+      ],
+      "executability": [
+        4,
+        5
+      ],
+      "covered_tasks_by_domain": {
+        "vit_architecture": [
+          "T1"
+        ],
+        "medical_imaging": [
+          "T1",
+          "T4"
+        ],
+        "evaluation": [
+          "T2",
+          "T3"
+        ]
+      },
+      "execution_pass_task_ids": [
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "coverage_note": "모델 구조, 의료 영상 유형과 분류 작업, 지표와 검증 설계를 조사한다.",
+      "query_call_count": 2,
+      "query_error": null
+    },
+    {
+      "case_id": "simple-02",
+      "coverage": [
+        3,
+        3
+      ],
+      "executability": [
+        4,
+        5
+      ],
+      "covered_tasks_by_domain": {
+        "hallucination_definition": [
+          "task_1"
+        ],
+        "mitigation_methods": [
+          "task_3",
+          "task_4"
+        ],
+        "retrieval": [
+          "task_3"
+        ]
+      },
+      "execution_pass_task_ids": [
+        "task_1",
+        "task_2",
+        "task_4",
+        "task_5"
+      ],
+      "coverage_note": "T3가 검색 증강 생성의 작동 방식과 효과 평가를 명시한다.",
+      "query_call_count": 2,
+      "query_error": null
+    },
+    {
+      "case_id": "medium-05",
+      "coverage": [
+        4,
+        4
+      ],
+      "executability": [
+        6,
+        6
+      ],
+      "covered_tasks_by_domain": {
+        "remote_sensing": [
+          "task_1",
+          "task_3"
+        ],
+        "crop_yield": [
+          "task_4"
+        ],
+        "spatiotemporal_models": [
+          "task_2",
+          "task_3",
+          "task_6"
+        ],
+        "agricultural_validation": [
+          "task_4",
+          "task_5"
+        ]
+      },
+      "execution_pass_task_ids": [
+        "task_1",
+        "task_2",
+        "task_3",
+        "task_4",
+        "task_5",
+        "task_6"
+      ],
+      "coverage_note": "T4가 시간 범위와 공간 단위를, T5가 지역과 시기별 일반화 검증을 조사한다. T2·T3·T6은 시계열 모델과 위성 영상 특징 및 결합 방법을 다룬다.",
+      "query_call_count": 1,
+      "query_error": null
+    }
+  ]
+}

@@ -1,0 +1,798 @@
+{
+  "url": "https://api.crossref.org/works/10.3390/en16135172",
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            13
+          ]
+        ],
+        "date-time": "2026-11-13T07:33:19Z",
+        "timestamp": 1794555199665,
+        "version": "4.9.1"
+      },
+      "reference-count": 35,
+      "publisher": "MDPI AG",
+      "issue": "13",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                7,
+                5
+              ]
+            ],
+            "date-time": "2023-07-05T00:00:00Z",
+            "timestamp": 1688515200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "National Natural Science Foundation of China",
+          "award": [
+            "52207240"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "52207240"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Natural Science Foundation of China",
+          "award": [
+            "ZR2022QE099"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ZR2022QE099"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Natural Science Foundation of China",
+          "award": [
+            "21201910260000023"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "21201910260000023"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Natural Science Foundation of China",
+          "award": [
+            "KFY2221"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "KFY2221"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Shandong Province Science and Technology Foun-dation",
+          "award": [
+            "52207240"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "52207240"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Shandong Province Science and Technology Foun-dation",
+          "award": [
+            "ZR2022QE099"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ZR2022QE099"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Shandong Province Science and Technology Foun-dation",
+          "award": [
+            "21201910260000023"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "21201910260000023"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Shandong Province Science and Technology Foun-dation",
+          "award": [
+            "KFY2221"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "KFY2221"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Joint Science Foundation of Guangdong Province",
+          "award": [
+            "52207240"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "52207240"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Joint Science Foundation of Guangdong Province",
+          "award": [
+            "ZR2022QE099"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ZR2022QE099"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Joint Science Foundation of Guangdong Province",
+          "award": [
+            "21201910260000023"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "21201910260000023"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Joint Science Foundation of Guangdong Province",
+          "award": [
+            "KFY2221"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "KFY2221"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tsinghua University",
+          "award": [
+            "52207240"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "52207240"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tsinghua University",
+          "award": [
+            "ZR2022QE099"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ZR2022QE099"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tsinghua University",
+          "award": [
+            "21201910260000023"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "21201910260000023"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tsinghua University",
+          "award": [
+            "KFY2221"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "KFY2221"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Energies"
+      ],
+      "abstract": "<jats:p>Efforts to meet regulations ensuring the safety of lithium-ion battery (LIB) modules in electric vehicles are currently limited in their ability to provide sufficient safe escape times in the event of thermal runaway (TR). Thermal runaway occurs when the heat generation of a battery module exceeds its heat removal capacity, leading to a rapid increase in temperature and uncontrolled heat release. To address this issue, this study focuses on evaluating the cascading thermal failure characteristics of six-cell LIB modules under an air environment in an experimental combustion chamber. Sensors are strategically placed at advantageous locations to capture changes in various characteristic parameters, including LIB temperature, module voltage, module mass, and the concentrations of venting gases in the combustion chamber. Analysis of the variations in these characteristic parameters over time aims to identify effective signals that can predict thermal failure conditions with a maximum warning time. The results demonstrate that monitoring LIB temperature provides the shortest advance warning of TR propagation within the module. However, module voltage measurements offer a warning that is approximately 2% earlier on average. On the other hand, measurements of the module mass and concentrations of venting gases in the combustion chamber allow for warnings of thermal failure that are, on average, approximately 2 min earlier than those based solely on LIB temperature. These findings can serve as guidance for improving the safety of LIBs, enhancing the reliability of fault detection systems, and exceeding the safe escape time requirements set by current global regulations.</jats:p>",
+      "DOI": "10.3390/en16135172",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            6
+          ]
+        ],
+        "date-time": "2023-07-06T00:54:41Z",
+        "timestamp": 1688604881000
+      },
+      "page": "5172",
+      "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 19,
+      "title": [
+        "Experimental Investigation of the Thermal Runaway Propagation Characteristics and Thermal Failure Prediction Parameters of Six-Cell Lithium-Ion Battery Modules"
+      ],
+      "prefix": "10.3390",
+      "volume": "16",
+      "author": [
+        {
+          "given": "Hongxu",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Automotive Engineering, Jilin University, Changchun 130025, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qing",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Automotive Engineering, Jilin University, Changchun 130025, China"
+            },
+            {
+              "name": "State Key Laboratory of Automotive Simulation and Control, Jilin University, Changchun 130025, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8329-1349",
+          "authenticated-orcid": false,
+          "given": "Yan",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Mechanical and Automotive Engineering, Qingdao University of Technology, Qingdao 266525, China"
+            },
+            {
+              "name": "State Key Laboratory of Automotive Safety and Energy, Tsinghua University, Beijing 100084, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "1968",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            5
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "ref_1",
+          "doi-asserted-by": "crossref",
+          "first-page": "100649",
+          "DOI": "10.1016/j.est.2019.01.012",
+          "article-title": "Thermal runaway and thermal runaway propagation in batteries: What do we talk about?",
+          "volume": "24",
+          "author": "Mertens",
+          "year": "2019",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "ref_2",
+          "doi-asserted-by": "crossref",
+          "first-page": "246",
+          "DOI": "10.1016/j.ensm.2017.05.013",
+          "article-title": "Thermal runaway mechanism of lithium ion battery for electric vehicles: A review",
+          "volume": "10",
+          "author": "Feng",
+          "year": "2018",
+          "journal-title": "Energy Storage Mater."
+        },
+        {
+          "key": "ref_3",
+          "doi-asserted-by": "crossref",
+          "first-page": "103992",
+          "DOI": "10.1016/j.jlp.2019.103992",
+          "article-title": "Lower explosion limit of the vented gases from Li-ion batteries thermal runaway in high temperature condition",
+          "volume": "63",
+          "author": "Chen",
+          "year": "2020",
+          "journal-title": "J. Loss Prev. Process Ind."
+        },
+        {
+          "key": "ref_4",
+          "doi-asserted-by": "crossref",
+          "first-page": "1135",
+          "DOI": "10.1002/batt.202100023",
+          "article-title": "Insights Into Thermal Runaway of Li–Ion Cells by Accelerating Rate Calorimetry Coupled with External Sensors and Online Gas Analysis",
+          "volume": "4",
+          "author": "Sichler",
+          "year": "2021",
+          "journal-title": "Batter. Supercaps"
+        },
+        {
+          "key": "ref_5",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Zhu, M.H., Yao, J.J., Qian, F.Y., Luo, W.Y., Chen, Y., Zhao, L.Y., and Chen, M.Y. (2023). Study on Thermal Runaway Propagation Characteristics of Lithium Iron Phosphate Battery Pack under Different SOCs. Electronics, 12.",
+          "DOI": "10.3390/electronics12010200"
+        },
+        {
+          "key": "ref_6",
+          "doi-asserted-by": "crossref",
+          "first-page": "28096",
+          "DOI": "10.1021/acsomega.0c03713",
+          "article-title": "Study on the Flammability Limits of Lithium-Ion Battery Vent Gas under Different Initial Conditions",
+          "volume": "5",
+          "author": "Ma",
+          "year": "2020",
+          "journal-title": "ACS Omega"
+        },
+        {
+          "key": "ref_7",
+          "doi-asserted-by": "crossref",
+          "first-page": "1647",
+          "DOI": "10.1002/ese3.895",
+          "article-title": "Safety challenges and safety measures of Li-ion batteries",
+          "volume": "9",
+          "author": "Chen",
+          "year": "2021",
+          "journal-title": "Energy Sci. Eng."
+        },
+        {
+          "key": "ref_8",
+          "doi-asserted-by": "crossref",
+          "first-page": "411",
+          "DOI": "10.1002/ese3.283",
+          "article-title": "Study on the fire risk associated with a failure of large-scale commercial LiFePO4/graphite and LiNixCoyMn1-x-yO2/graphite batteries",
+          "volume": "7",
+          "author": "Wang",
+          "year": "2019",
+          "journal-title": "Energy Sci. Eng."
+        },
+        {
+          "key": "ref_9",
+          "doi-asserted-by": "crossref",
+          "first-page": "230065",
+          "DOI": "10.1016/j.jpowsour.2021.230065",
+          "article-title": "Model and experiments to investigate thermal runaway characterization of lithium-ion batteries induced by external heating method",
+          "volume": "504",
+          "author": "Jin",
+          "year": "2021",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "ref_10",
+          "doi-asserted-by": "crossref",
+          "first-page": "394",
+          "DOI": "10.1007/s11630-021-1419-2",
+          "article-title": "A Review on Thermal Design of Liquid Droplet Radiator System",
+          "volume": "30",
+          "author": "Chong",
+          "year": "2021",
+          "journal-title": "J. Therm. Sci."
+        },
+        {
+          "key": "ref_11",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Ouyang, D.X., Chen, M.Y., Huang, Q., Weng, J.W., Wang, Z., and Wang, J. (2019). A Review on the Thermal Hazards of the Lithium-Ion Battery and the Corresponding Countermeasures. Appl. Sci., 9.",
+          "DOI": "10.3390/app9122483"
+        },
+        {
+          "key": "ref_12",
+          "doi-asserted-by": "crossref",
+          "first-page": "106",
+          "DOI": "10.1016/j.jpowsour.2018.03.034",
+          "article-title": "Identification and quantification of gases emitted during abuse tests by overcharge of a commercial Li-ion battery",
+          "volume": "389",
+          "author": "Fernandes",
+          "year": "2018",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "ref_13",
+          "doi-asserted-by": "crossref",
+          "first-page": "527",
+          "DOI": "10.1016/j.jpowsour.2017.12.050",
+          "article-title": "Probing the heat sources during thermal runaway process by thermal analysis of different battery chemistries",
+          "volume": "378",
+          "author": "Zheng",
+          "year": "2018",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "ref_14",
+          "doi-asserted-by": "crossref",
+          "first-page": "116661",
+          "DOI": "10.1016/j.applthermaleng.2021.116661",
+          "article-title": "Numerical investigation of thermal runaway behavior of lithium-ion batteries with different battery materials and heating conditions",
+          "volume": "189",
+          "author": "Kong",
+          "year": "2021",
+          "journal-title": "Appl. Therm. Eng."
+        },
+        {
+          "key": "ref_15",
+          "doi-asserted-by": "crossref",
+          "first-page": "A1905",
+          "DOI": "10.1149/2.0921509jes",
+          "article-title": "Experimental Analysis of Thermal Runaway and Propagation in Lithium-Ion Battery Modules",
+          "volume": "162",
+          "author": "Lopez",
+          "year": "2015",
+          "journal-title": "J. Electrochem. Soc."
+        },
+        {
+          "key": "ref_16",
+          "doi-asserted-by": "crossref",
+          "first-page": "117244",
+          "DOI": "10.1016/j.applthermaleng.2021.117244",
+          "article-title": "Experimental analysis of lengthwise/transversal thermal characteristics and jet flow of large-format prismatic lithium-ion battery",
+          "volume": "195",
+          "author": "Zhou",
+          "year": "2021",
+          "journal-title": "Appl. Therm. Eng."
+        },
+        {
+          "key": "ref_17",
+          "doi-asserted-by": "crossref",
+          "first-page": "100034",
+          "DOI": "10.1016/j.etran.2019.100034",
+          "article-title": "A comparative investigation of aging effects on thermal runaway behavior of lithium-ion batteries",
+          "volume": "2",
+          "author": "Ren",
+          "year": "2019",
+          "journal-title": "eTransportation"
+        },
+        {
+          "key": "ref_18",
+          "doi-asserted-by": "crossref",
+          "first-page": "122087",
+          "DOI": "10.1016/j.energy.2021.122087",
+          "article-title": "Mitigation effects on thermal runaway propagation of structure-enhanced phase change material modules with flame retardant additives",
+          "volume": "239",
+          "author": "Weng",
+          "year": "2022",
+          "journal-title": "Energy"
+        },
+        {
+          "key": "ref_19",
+          "doi-asserted-by": "crossref",
+          "first-page": "183",
+          "DOI": "10.1080/10407782.2019.1580956",
+          "article-title": "Numerical investigation of thermal runaway propagation in a Li-ion battery module using the heat pipe cooling system",
+          "volume": "75",
+          "author": "Li",
+          "year": "2019",
+          "journal-title": "Numer. Heat Transf. Part A-Appl."
+        },
+        {
+          "key": "ref_20",
+          "doi-asserted-by": "crossref",
+          "first-page": "102546",
+          "DOI": "10.1016/j.est.2021.102546",
+          "article-title": "Experimental investigation into the use of emergency spray on suppression of battery thermal runaway",
+          "volume": "38",
+          "author": "Huang",
+          "year": "2021",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "ref_21",
+          "doi-asserted-by": "crossref",
+          "first-page": "122708",
+          "DOI": "10.1016/j.jclepro.2020.122708",
+          "article-title": "An experimental investigation of the degradation and combustion behaviors associated with lithium ion batteries after different aging treatments",
+          "volume": "272",
+          "author": "Wang",
+          "year": "2020",
+          "journal-title": "J. Clean. Prod."
+        },
+        {
+          "key": "ref_22",
+          "doi-asserted-by": "crossref",
+          "first-page": "102894",
+          "DOI": "10.1016/j.est.2021.102894",
+          "article-title": "Study on mechanical properties and failure mechanism of 18650 Lithium-ion battery using digital image correlation and acoustic emission",
+          "volume": "41",
+          "author": "Hao",
+          "year": "2021",
+          "journal-title": "J. Energy Storage"
+        },
+        {
+          "key": "ref_23",
+          "doi-asserted-by": "crossref",
+          "first-page": "103417",
+          "DOI": "10.1016/j.firesaf.2021.103417",
+          "article-title": "Experimental study on thermal runaway behaviors of 18650 li-ion battery under enclosed and ventilated conditions",
+          "volume": "125",
+          "author": "Zhao",
+          "year": "2021",
+          "journal-title": "Fire Saf. J."
+        },
+        {
+          "key": "ref_24",
+          "doi-asserted-by": "crossref",
+          "first-page": "114972",
+          "DOI": "10.1016/j.apenergy.2020.114972",
+          "article-title": "Simulating onset and evolution of thermal runaway in Li-ion cells using a coupled thermal and venting model",
+          "volume": "268",
+          "author": "Ostanek",
+          "year": "2020",
+          "journal-title": "Appl. Energy"
+        },
+        {
+          "key": "ref_25",
+          "doi-asserted-by": "crossref",
+          "first-page": "95",
+          "DOI": "10.1016/j.pecs.2019.03.002",
+          "article-title": "A review of lithium ion battery failure mechanisms and fire prevention strategies",
+          "volume": "73",
+          "author": "Wang",
+          "year": "2019",
+          "journal-title": "Prog. Energy Combust. Sci."
+        },
+        {
+          "key": "ref_26",
+          "doi-asserted-by": "crossref",
+          "first-page": "230340",
+          "DOI": "10.1016/j.jpowsour.2021.230340",
+          "article-title": "Alleviation on battery thermal runaway propagation: Effects of oxygen level and dilution gas",
+          "volume": "509",
+          "author": "Weng",
+          "year": "2021",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "ref_27",
+          "doi-asserted-by": "crossref",
+          "first-page": "261",
+          "DOI": "10.1016/j.jpowsour.2014.11.017",
+          "article-title": "Characterization of penetration induced thermal runaway propagation process within a large format lithium ion battery module",
+          "volume": "275",
+          "author": "Feng",
+          "year": "2015",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "ref_28",
+          "doi-asserted-by": "crossref",
+          "first-page": "659",
+          "DOI": "10.1016/j.apenergy.2016.08.160",
+          "article-title": "Experimental and modeling analysis of thermal runaway propagation over the large format energy storage battery module with Li4Ti5O12 anode",
+          "volume": "183",
+          "author": "Huang",
+          "year": "2016",
+          "journal-title": "Appl. Energy"
+        },
+        {
+          "key": "ref_29",
+          "doi-asserted-by": "crossref",
+          "first-page": "A2909",
+          "DOI": "10.1149/2.0111813jes",
+          "article-title": "A Thermo-Kinetic Model of Thermally-Induced Failure of a Lithium Ion Battery: Development, Validation and Application",
+          "volume": "165",
+          "author": "Liu",
+          "year": "2018",
+          "journal-title": "J. Electrochem. Soc."
+        },
+        {
+          "key": "ref_30",
+          "doi-asserted-by": "crossref",
+          "first-page": "060555",
+          "DOI": "10.1149/1945-7111/ac0a20",
+          "article-title": "Investigation of the Impact of Flow of Vented Gas on Propagation of Thermal Runaway in a Li-Ion Battery Pack",
+          "volume": "168",
+          "author": "Mishra",
+          "year": "2021",
+          "journal-title": "J. Electrochem. Soc."
+        },
+        {
+          "key": "ref_31",
+          "doi-asserted-by": "crossref",
+          "first-page": "229496",
+          "DOI": "10.1016/j.jpowsour.2021.229496",
+          "article-title": "Modeling cell venting and gas-phase reactions in 18650 lithium ion batteries during thermal runaway",
+          "volume": "489",
+          "author": "Kim",
+          "year": "2021",
+          "journal-title": "J. Power Sources"
+        },
+        {
+          "key": "ref_32",
+          "doi-asserted-by": "crossref",
+          "first-page": "116054",
+          "DOI": "10.1016/j.apenergy.2020.116054",
+          "article-title": "Experimental and modeling analysis of jet flow and fire dynamics of 18650-type lithium-ion battery",
+          "volume": "281",
+          "author": "Mao",
+          "year": "2021",
+          "journal-title": "Appl. Energy"
+        },
+        {
+          "key": "ref_33",
+          "doi-asserted-by": "crossref",
+          "first-page": "100100",
+          "DOI": "10.1016/j.etran.2020.100100",
+          "article-title": "Detection of Li-ion battery failure and venting with Carbon Dioxide sensors",
+          "volume": "7",
+          "author": "Cai",
+          "year": "2021",
+          "journal-title": "eTransportation"
+        },
+        {
+          "key": "ref_34",
+          "unstructured": "(2006). Single Burning Item Test for Building Materials and Products (Standard No. GB/T20284-2006). (In Chinese)."
+        },
+        {
+          "key": "ref_35",
+          "doi-asserted-by": "crossref",
+          "first-page": "978",
+          "DOI": "10.1016/j.jpowsour.2013.09.146",
+          "article-title": "A detailed thermal study of a Li[Ni0.33Co0.33Mn0.33]O2/LiMn2O4-based lithium ion cell by accelerating rate and differential scanning calorimetry",
+          "volume": "248",
+          "author": "Baba",
+          "year": "2014",
+          "journal-title": "J. Power Sources"
+        }
+      ],
+      "container-title": [
+        "Energies"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/1996-1073/16/13/5172/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            10
+          ]
+        ],
+        "date-time": "2025-10-10T20:06:31Z",
+        "timestamp": 1760126791000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.mdpi.com/1996-1073/16/13/5172"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            5
+          ]
+        ]
+      },
+      "references-count": 35,
+      "journal-issue": {
+        "issue": "13",
+        "published-online": {
+          "date-parts": [
+            [
+              2023,
+              7
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "en16135172"
+      ],
+      "URL": "https://doi.org/10.3390/en16135172",
+      "relation": {},
+      "ISSN": [
+        "1996-1073"
+      ],
+      "issn-type": [
+        {
+          "value": "1996-1073",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            5
+          ]
+        ]
+      }
+    }
+  }
+}

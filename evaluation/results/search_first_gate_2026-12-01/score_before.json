@@ -1,0 +1,182 @@
+{
+  "gold_status": "provisional",
+  "scored_axes": 4,
+  "axes": [
+    {
+      "axis_id": "thermal_imaging",
+      "key_count": 3,
+      "candidate_count": 6,
+      "relevant_count": 3,
+      "max_possible_precision_at_10": 0.3,
+      "candidate_key_hits": 3,
+      "key_missing_before_ranking": [],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 1.0,
+      "precision_at_10": 0.3,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P02",
+        "P08",
+        "P07",
+        "P03"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "direct",
+        "P02": "direct",
+        "P08": "background",
+        "P07": "background",
+        "P03": "unassessed"
+      },
+      "unassessed": 1,
+      "relevant_direct": [
+        "P01",
+        "P02",
+        "P06"
+      ],
+      "other_direct": [],
+      "call_errors": {},
+      "relevance_errors": []
+    },
+    {
+      "axis_id": "sensor_timeseries",
+      "key_count": 8,
+      "candidate_count": 5,
+      "relevant_count": 10,
+      "max_possible_precision_at_10": 1.0,
+      "candidate_key_hits": 3,
+      "key_missing_before_ranking": [
+        "P02",
+        "P04",
+        "P05",
+        "P09",
+        "P10"
+      ],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 0.375,
+      "precision_at_10": 0.5,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P03",
+        "P07",
+        "P08"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "direct",
+        "P03": "direct",
+        "P07": "background",
+        "P08": "unassessed"
+      },
+      "unassessed": 1,
+      "relevant_direct": [
+        "P01",
+        "P03",
+        "P06"
+      ],
+      "other_direct": [],
+      "call_errors": {
+        "assessment:partial_decision_validation": 1
+      },
+      "relevance_errors": [
+        "sensor_timeseries: invalid relevance decision for p1"
+      ]
+    },
+    {
+      "axis_id": "multimodal_fusion",
+      "key_count": 1,
+      "candidate_count": 6,
+      "relevant_count": 1,
+      "max_possible_precision_at_10": 0.1,
+      "candidate_key_hits": 1,
+      "key_missing_before_ranking": [],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 1.0,
+      "precision_at_10": 0.1,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P08",
+        "P07",
+        "P03",
+        "P04"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "background",
+        "P08": "unassessed",
+        "P07": "unassessed",
+        "P03": "unassessed",
+        "P04": "unassessed"
+      },
+      "unassessed": 4,
+      "relevant_direct": [
+        "P01"
+      ],
+      "other_direct": [],
+      "call_errors": {},
+      "relevance_errors": []
+    },
+    {
+      "axis_id": "early_prediction",
+      "key_count": 6,
+      "candidate_count": 6,
+      "relevant_count": 7,
+      "max_possible_precision_at_10": 0.7,
+      "candidate_key_hits": 3,
+      "key_missing_before_ranking": [
+        "P04",
+        "P05",
+        "P09"
+      ],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 0.5,
+      "precision_at_10": 0.4,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P03",
+        "P02",
+        "P07",
+        "P08"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "direct",
+        "P03": "direct",
+        "P02": "direct",
+        "P07": "background",
+        "P08": "unassessed"
+      },
+      "unassessed": 1,
+      "relevant_direct": [
+        "P01",
+        "P03",
+        "P06"
+      ],
+      "other_direct": [
+        "P02"
+      ],
+      "call_errors": {
+        "assessment:partial_decision_validation": 1
+      },
+      "relevance_errors": [
+        "early_prediction: invalid relevance decision for p1"
+      ]
+    }
+  ],
+  "macro_recall_at_10": 0.71875,
+  "macro_precision_at_10": 0.325,
+  "max_possible_macro_precision_at_10": 0.525,
+  "first_gate": {
+    "evaluated_all_axes": true,
+    "recall_threshold": 0.8,
+    "precision_threshold": 0.7,
+    "recall_met": false,
+    "precision_met": false,
+    "status": "not_evaluable",
+    "reason": "The fixed corpus cannot reach Precision@10 >= 0.7."
+  }
+}

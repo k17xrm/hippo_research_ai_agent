@@ -1,0 +1,10 @@
+{
+  "source": "europe_pmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41597-026-07857-1%22&format=json&resultType=core&pageSize=1",
+  "method": "exact_doi",
+  "doi": "10.1038/s41597-026-07857-1",
+  "title": "Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules",
+  "text": "This study provides a multi-modal thermal runaway (TR) dataset for pristine and aged lithium-ion battery cells and modules. The novel specialized experimental frameworks, including an airtight canister and force measurement testbench, were designed to capture thermal and mechanical dynamics during TR. Rigorous uncertainty analysis validated the reliability of the experimental setup and dataset. The dataset comprises synchronized temperature, pressure, and force evolution data across nickel-manganese-cobalt (NMC) cylindrical, pouch cells and pouch modules for fresh and aged state of health (SOH). This multi-modal dataset characterizes SOH-dependent TR kinetics by integrating internal peak pressure, venting timing, and intervals from venting to peak expansion force. Consequently, this new dataset enables the systematic parametrization of SOH-informed TR models across scales from cell to modules, facilitating high-fidelity design-enabling solutions for real-world applications by providing critical metrics for the optimization degradation-informed mitigation protocols for lithium-ion battery systems.",
+  "sha256": "82ca1ffd7673b347a7c26de93eb8dad980fb580f94cdf1605ef566e182ce9b63",
+  "fetched_at": "2026-11-18T01:47:17.619897Z"
+}

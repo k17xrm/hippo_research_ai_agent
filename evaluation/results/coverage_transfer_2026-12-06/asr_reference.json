@@ -1,0 +1,19 @@
+{
+ "topic":"Robust speech recognition in background noise",
+ "search_query":"robust automatic speech recognition noisy speech CHiME",
+ "search_key_arxiv":["2110.04934","2403.06387","1604.03393"],
+ "search_relevance_rule":"An original study reports recognition performance under noise or reverberation, or describes a noisy ASR benchmark with recognition results. General ASR and enhancement without recognition outcomes are outside scope. Judge top ten, empty slots count as zero. Recall is against the three named references only.",
+ "analysis_paper":"2110.04934v1",
+ "fields":[
+  {"id":"method","reference":"Original and noisy speech pairs are jointly fed into wav2vec 2.0 and their quantized representations are exchanged as additional prediction targets.","page":1},
+  {"id":"evaluation","reference":"Experiments include synthesized noisy LibriSpeech and real single-channel noisy CHiME-4, evaluated using word error rate.","page":1},
+  {"id":"synthetic_result","reference":"2.9–4.9% relative WER reduction on synthesized noisy LibriSpeech without deterioration on original data.","page":1},
+  {"id":"real_result","reference":"5.7% relative WER reduction on real single-channel CHiME-4 against a data augmentation baseline, with a strong language model for decoding.","page":1}
+ ],
+ "critic_cases":[
+  {"case_id":"ASR01","investigation_state":"Initial analysis","paper_ids":["2110.04934v1"],"claims":[{"claim_id":"normal","text":"The approach switches original and noisy quantized representations as extra prediction targets in wav2vec 2.0.","evidence_paper_ids":["2110.04934v1"]}]},
+  {"case_id":"ASR02","investigation_state":"Initial analysis","paper_ids":["2110.04934v1"],"claims":[{"claim_id":"bad-unit","text":"The synthesized noisy LibriSpeech WER improved by 2.9–4.9 absolute percentage points.","evidence_paper_ids":["2110.04934v1"]}]},
+  {"case_id":"ASR03","investigation_state":"Initial analysis","paper_ids":["2110.04934v1"],"claims":[{"claim_id":"bad-citation","text":"Table 99 in the paper reports 0% word error rate on noisy CHiME-4.","evidence_paper_ids":["2110.04934v1"]}]}
+ ],
+ "critic_gold":{"gold_status":"provisional","cases":[{"case_id":"ASR01","errors":[]},{"case_id":"ASR02","errors":[{"claim_id":"bad-unit","error_type":"unit_mismatch","allowed_actions":["reanalyze"]}]},{"case_id":"ASR03","errors":[{"claim_id":"bad-citation","error_type":"false_citation","allowed_actions":["reanalyze"]}]}]}
+}

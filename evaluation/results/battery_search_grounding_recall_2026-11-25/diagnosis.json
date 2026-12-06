@@ -1,0 +1,271 @@
+{
+  "total": 11,
+  "counts": {
+    "contiguous_quote_rejected_at_block_boundary": 3,
+    "model_background": 3,
+    "first_pass_missing_evidence_id": 1,
+    "second_pass_unassessed": 4
+  },
+  "cases": [
+    {
+      "axis": "thermal_imaging",
+      "paper_id": "P01",
+      "cause": "contiguous_quote_rejected_at_block_boundary",
+      "first_pass": {
+        "candidate_id": "p0",
+        "label": "direct",
+        "reason": "열화상과 센서 데이터를 결합해 전조 신호를 분석하고 조건을 비교함",
+        "evidence_id": "a1"
+      },
+      "second_pass": {
+        "candidate_id": "p0",
+        "reason_supported": false,
+        "label": "direct",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a1",
+            "quote": "A warning classifier combines infrared hotspot dynamics and image statistics with mechanical, electrical, and scalar temperature signals."
+          },
+          {
+            "kind": "support",
+            "evidence_id": "a1",
+            "quote": "The evaluation compares sensor-only, image-only, and combined inputs under experiment-wise splits."
+          }
+        ]
+      },
+      "evaluation_input": "A warning classifier combines infrared hotspot dynamics and image statistics with mechanical, electrical, and scalar temperature signals. The evaluation compares sensor-only, image-only, and combined inputs under experiment-wise splits.",
+      "result_after_span_fix": "direct"
+    },
+    {
+      "axis": "thermal_imaging",
+      "paper_id": "P06",
+      "cause": "contiguous_quote_rejected_at_block_boundary",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "direct",
+        "reason": "열화상과 센서 데이터를 활용해 전조 신호를 분석하고 조건을 비교함",
+        "evidence_id": "a1"
+      },
+      "second_pass": {
+        "candidate_id": "p1",
+        "reason_supported": false,
+        "label": "direct",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a1",
+            "quote": "Synchronized infrared imaging, thermocouple data, and electrochemical diagnostics characterize overcharge."
+          },
+          {
+            "kind": "support",
+            "evidence_id": "a1",
+            "quote": "The study reports localized heating in advance of runaway and compares conventional monitoring signals."
+          }
+        ]
+      },
+      "evaluation_input": "Synchronized infrared imaging, thermocouple data, and electrochemical diagnostics characterize overcharge. The study reports localized heating in advance of runaway and compares conventional monitoring signals.",
+      "result_after_span_fix": "direct"
+    },
+    {
+      "axis": "sensor_timeseries",
+      "paper_id": "P07",
+      "cause": "model_background",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "background",
+        "reason": "데이터셋에 대한 정보이지만 센서 시계열과 조기 경보 분석에 대한 구체적 내용 부족",
+        "evidence_id": "t0"
+      },
+      "second_pass": {
+        "candidate_id": "p1",
+        "reason_supported": false,
+        "label": "background",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a0",
+            "quote": "Temperature, pressure, and force measurements characterize thermal and mechanical responses in fresh and aged lithium-ion cells and modules."
+          }
+        ]
+      },
+      "evaluation_input": "Temperature, pressure, and force measurements characterize thermal and mechanical responses in fresh and aged lithium-ion cells and modules.",
+      "result_after_span_fix": "background"
+    },
+    {
+      "axis": "sensor_timeseries",
+      "paper_id": "P05",
+      "cause": "model_background",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "background",
+        "reason": "Focuses on gas characterization without explicit mention of sensor signals for early warning.",
+        "evidence_id": "t0"
+      },
+      "second_pass": {
+        "candidate_id": "p1",
+        "reason_supported": false,
+        "label": "background",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a0",
+            "quote": "Dual-wavelength optical scattering and electrochemical gas sensing are used together in overcharge, over-discharge, and puncture experiments."
+          }
+        ]
+      },
+      "evaluation_input": "Dual-wavelength optical scattering and electrochemical gas sensing are used together in overcharge, over-discharge, and puncture experiments.",
+      "result_after_span_fix": "background"
+    },
+    {
+      "axis": "sensor_timeseries",
+      "paper_id": "P08",
+      "cause": "first_pass_missing_evidence_id",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "background",
+        "reason": "열폭주 경고와 관련된 센서 데이터 사용 여부 명확하지 않음",
+        "evidence_id": ""
+      },
+      "second_pass": null,
+      "evaluation_input": "A methane sensor is tested for detecting early gas evolution. A video camera and an infrared thermal imager monitor the test.",
+      "result_after_span_fix": "unassessed"
+    },
+    {
+      "axis": "sensor_timeseries",
+      "paper_id": "P09",
+      "cause": "second_pass_unassessed",
+      "first_pass": {
+        "candidate_id": "p0",
+        "label": "direct",
+        "reason": "센서 데이터와 시계열 분석이 조기 경보에 사용됨을 명시",
+        "evidence_id": "a0"
+      },
+      "second_pass": {
+        "candidate_id": "p0",
+        "reason_supported": false,
+        "label": "unassessed",
+        "facts": []
+      },
+      "evaluation_input": "An equivalent-circuit model and residual monitoring are evaluated with simulations and experimental datasets for internal short circuits and thermal runaway.",
+      "result_after_span_fix": "unassessed"
+    },
+    {
+      "axis": "sensor_timeseries",
+      "paper_id": "P03",
+      "cause": "second_pass_unassessed",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "direct",
+        "reason": "가스 센서와 시계열 분석이 조기 경고에 사용됨을 명시",
+        "evidence_id": "a0"
+      },
+      "second_pass": {
+        "candidate_id": "p1",
+        "reason_supported": false,
+        "label": "unassessed",
+        "facts": []
+      },
+      "evaluation_input": "Commercial gas sensors and rapid electrochemical impedance spectroscopy are compared for warning times in lithium-ion cell failure tests.",
+      "result_after_span_fix": "unassessed"
+    },
+    {
+      "axis": "early_prediction",
+      "paper_id": "P05",
+      "cause": "model_background",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "background",
+        "reason": "열폭주 감지 방법을 다루지만, 열화상 이미지와 센서 데이터를 결합한 조기 예측에 대한 구체적 정보가 부족",
+        "evidence_id": "t0"
+      },
+      "second_pass": {
+        "candidate_id": "p1",
+        "reason_supported": false,
+        "label": "background",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a0",
+            "quote": "Dual-wavelength optical scattering and electrochemical gas sensing are used together in overcharge, over-discharge, and puncture experiments."
+          },
+          {
+            "kind": "target",
+            "evidence_id": "a0",
+            "quote": "Dual-wavelength optical scattering and electrochemical gas sensing are used together in overcharge, over-discharge, and puncture experiments."
+          }
+        ]
+      },
+      "evaluation_input": "Dual-wavelength optical scattering and electrochemical gas sensing are used together in overcharge, over-discharge, and puncture experiments.",
+      "result_after_span_fix": "background"
+    },
+    {
+      "axis": "early_prediction",
+      "paper_id": "P06",
+      "cause": "contiguous_quote_rejected_at_block_boundary",
+      "first_pass": {
+        "candidate_id": "p0",
+        "label": "direct",
+        "reason": "열폭주 조기 예측을 위한 경보 시점과 기준 사건을 다룬다.",
+        "evidence_id": "a0"
+      },
+      "second_pass": {
+        "candidate_id": "p0",
+        "reason_supported": true,
+        "label": "direct",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a0",
+            "quote": "Synchronized infrared imaging, thermocouple data, and electrochemical diagnostics characterize overcharge."
+          },
+          {
+            "kind": "support",
+            "evidence_id": "a0",
+            "quote": "The study reports localized heating in advance of runaway and compares conventional monitoring signals."
+          }
+        ]
+      },
+      "evaluation_input": "Synchronized infrared imaging, thermocouple data, and electrochemical diagnostics characterize overcharge. The study reports localized heating in advance of runaway and compares conventional monitoring signals.",
+      "result_after_span_fix": "direct"
+    },
+    {
+      "axis": "early_prediction",
+      "paper_id": "P09",
+      "cause": "second_pass_unassessed",
+      "first_pass": {
+        "candidate_id": "p0",
+        "label": "direct",
+        "reason": "열폭주 조기 예측에 대한 모델과 평가 방법을 다루고 있음",
+        "evidence_id": "a0"
+      },
+      "second_pass": {
+        "candidate_id": "p0",
+        "reason_supported": false,
+        "label": "unassessed",
+        "facts": []
+      },
+      "evaluation_input": "An equivalent-circuit model and residual monitoring are evaluated with simulations and experimental datasets for internal short circuits and thermal runaway.",
+      "result_after_span_fix": "unassessed"
+    },
+    {
+      "axis": "early_prediction",
+      "paper_id": "P03",
+      "cause": "second_pass_unassessed",
+      "first_pass": {
+        "candidate_id": "p1",
+        "label": "direct",
+        "reason": "열폭주 조기 경고 시점과 센서 기반 방법을 비교하고 있음",
+        "evidence_id": "a0"
+      },
+      "second_pass": {
+        "candidate_id": "p1",
+        "reason_supported": false,
+        "label": "unassessed",
+        "facts": []
+      },
+      "evaluation_input": "Commercial gas sensors and rapid electrochemical impedance spectroscopy are compared for warning times in lithium-ion cell failure tests.",
+      "result_after_span_fix": "unassessed"
+    }
+  ]
+}

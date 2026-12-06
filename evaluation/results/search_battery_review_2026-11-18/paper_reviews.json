@@ -1,0 +1,44 @@
+[
+  {
+    "rank": 1,
+    "source_id": "82a97671a250856312e4e686bf7bd6818f32c558",
+    "doi": "10.3390/thermo5030023",
+    "venue": "Thermo",
+    "document_kind": "journal article",
+    "application_label": "direct",
+    "assistant_overall_goal_assessment": "partial_reference",
+    "assistant_task4_assessment": "useful_evaluation_reference",
+    "reason": "Tabular battery failure-cause classification, class imbalance, model comparison and evaluation are relevant references. The inspected methods do not establish thermal-image/sensor fusion or prediction before an event at a defined warning horizon. A task4 reference is not proof of satisfying the complete design request.",
+    "reading_depth": "Publisher abstract and selected full-text methods/results/conclusion sections; not a full scientific validity review",
+    "primary_sources": ["https://www.mdpi.com/2673-7264/5/3/23"],
+    "scientific_accuracy_verified": false
+  },
+  {
+    "rank": 2,
+    "source_id": "f020d03ab1439436da2bbe06754cd16b6ad0c609",
+    "doi": "10.1149/ma2025-01271514mtgabs",
+    "venue": "ECS Meeting Abstracts",
+    "document_kind": "meeting abstract; distinguish from a detailed full research article despite Crossref type journal-article",
+    "application_label": "background",
+    "assistant_overall_goal_assessment": "background_reference",
+    "assistant_task4_assessment": "insufficient_direct_evaluation_evidence",
+    "reason": "Publisher-deposited abstract combines a thermal physics model, HPPC-derived equivalent circuit and reduced-order digital twin. It mentions protective actions for runaway prevention, but does not establish the requested image/sensor fusion predictor or matching early-warning evaluation.",
+    "reading_depth": "Publisher-deposited abstract via Crossref; author institution publication listing",
+    "primary_sources": ["https://api.crossref.org/works/10.1149/MA2025-01271514mtgabs", "https://www.vut.cz/en/people/marek-sedlarik-203338/publikacni-vysledky"],
+    "scientific_accuracy_verified": false
+  },
+  {
+    "rank": 3,
+    "source_id": "4cf0508275e4ee914cb6c54e789f238650508112",
+    "doi": "10.1149/ma2025-023480mtgabs",
+    "venue": "ECS Meeting Abstracts",
+    "document_kind": "meeting abstract; distinguish from a detailed full research article despite Crossref type journal-article",
+    "application_label": "unassessed",
+    "assistant_overall_goal_assessment": "background_reference",
+    "assistant_task4_assessment": "insufficient_direct_evaluation_evidence",
+    "reason": "Publisher-deposited abstract concerns a reduced-order single-particle model, lithium plating, SEI growth and capacity degradation under charging. This is mechanistic background; matching thermal-image/sensor fusion and event early-warning evaluation were not established in the inspected abstract. This external review does not replace the application's original unassessed record.",
+    "reading_depth": "Publisher-deposited abstract via Crossref",
+    "primary_sources": ["https://api.crossref.org/works/10.1149/MA2025-023480mtgabs"],
+    "scientific_accuracy_verified": false
+  }
+]

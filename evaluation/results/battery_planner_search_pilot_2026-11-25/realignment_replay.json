@@ -1,0 +1,32 @@
+{
+  "mode": "offline_replay_of_original_grounding_responses",
+  "restored_validation_cases": [
+    {
+      "axis_id": "sensor_timeseries",
+      "paper_id": "P06",
+      "label": "unassessed",
+      "evidence_ids": [
+        "a0",
+        "a0",
+        "a1"
+      ]
+    },
+    {
+      "axis_id": "early_prediction",
+      "paper_id": "P06",
+      "label": "unassessed",
+      "evidence_ids": [
+        "a0",
+        "a0",
+        "a1"
+      ]
+    }
+  ],
+  "remaining_validation_failures": [
+    {
+      "axis_id": "multimodal_fusion",
+      "paper_id": "P02",
+      "reason": "Extracted fact is not a verbatim span of one source block."
+    }
+  ]
+}

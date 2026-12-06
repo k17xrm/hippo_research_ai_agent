@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063657.2017.1314449",
+  "method": "exact_doi",
+  "doi": "10.1080/00063657.2017.1314449",
+  "title": "Space use and flight attributes of breeding Lesser Kestrels Falco naumanni revealed by GPS tracking",
+  "text": "Capsule: Space use and flight attributes of Lesser Kestrels were revealed by global positioning system tagging at two breeding colonies in Italy. Foraging flight distances and home-range sizes were both intermediate in comparison to previous studies in higher and lower quality habitats.",
+  "sha256": "63e3ffc0ce3cc1c5ab2d034ad23d27cad113b3dfde8b74a6489b2673dbc90ff8",
+  "fetched_at": "2026-12-02T00:49:05.112304Z"
+}

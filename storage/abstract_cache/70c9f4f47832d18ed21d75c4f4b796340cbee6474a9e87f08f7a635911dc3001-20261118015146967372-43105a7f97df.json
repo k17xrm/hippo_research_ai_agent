@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/etfa65518.2025.11205613",
+  "method": "exact_doi",
+  "doi": "10.1109/etfa65518.2025.11205613",
+  "title": "Prediction of Vehicle Battery Thermal Runaway Events",
+  "text": "In this work, we present a practical approach to the prediction of thermal runaway (TR) events of lithium-ion batteries in electric vehicles (EVs). Our solution is powered by a machine learning model and is applicable to any connected car that can expose a sufficient amount of telemetry data that describe the recent history of battery state, vehicle usage, and environmental conditions. Besides describing the technical details of how the model is trained and evaluated on retrospective data, we also provide valuable insights on how it can be configured in a real-life setting to prevent further accidents at minimal cost of vehicle recall. Finally, explainability of the model is highlighted to demonstrate its usefulness in TR risk mitigation and root cause analysis.",
+  "sha256": "43105a7f97df9c989fefde26f945617a7553ba8625283cb6f34c8c6e6095df81",
+  "fetched_at": "2026-11-18T01:51:46.967372Z"
+}

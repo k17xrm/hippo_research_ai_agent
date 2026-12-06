@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-20",
+  "scope": "Search query length schema and bounded format correction only",
+  "symptom": "tasks.1.queries / tasks.2.queries rejected by English/nonempty/160-character validator",
+  "original_failure_response_available": false,
+  "diagnosed_paths": [
+    "160-character runtime rule missing from model JSON schema",
+    "adding subject anchors can lengthen a raw query past the rule",
+    "format correction omits failed assistant response"
+  ],
+  "validation": [
+    "Schema exposes the same length cap as runtime",
+    "Whitespace normalization still precedes the cap",
+    "Correction receives previous response and preserves topic/task IDs",
+    "One correction only; never silently truncate topic or constraints",
+    "One localhost query-generation smoke if Ollama is available; no Planner or search API rerun"
+  ],
+  "preserve": [
+    "Planner",
+    "model settings",
+    "search providers and retrieval strategy",
+    "abstract and relevance code",
+    "previous raw evaluation records"
+  ]
+}

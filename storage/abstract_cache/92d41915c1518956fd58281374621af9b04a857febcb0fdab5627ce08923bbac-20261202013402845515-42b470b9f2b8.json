@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0012464500003636",
+  "method": "exact_doi",
+  "doi": "10.5220/0012464500003636",
+  "title": "I-AM-Bird: A Deep Learning Approach to Detect Amazonian Bird Species in Residential Environments",
+  "text": "The Amazon presents several challenges, such as recognizing and monitoring its birdlife. It is known that bird records are shared by many bird watchers in citizen science initiatives, including by residents who observe birds feeding at their home feeders. In this context, the work proposed an approach based on deep learning to automatically detect species of Amazonian birds that frequent residential feeders. To this end, a data set consisting of 940 images captured by 3 webcams installed in a residential feeder was collected. In total, 1,836 birds of 5 species were recorded and annotated. Then, we used the dataset to train different configurations of the Faster R-CNN detector. Considering the IoU threshold at 50%, the best model achieved an mAP of 98.33%, an mean precision of 95.96%, and an mean recall of 98.82%. The results also allow us to drive future works to develop a monitoring system for these species in a citizen science initiative.",
+  "sha256": "42b470b9f2b8df7d660a4c0fa169af1055312b0aed0c0e2313a2b0ccab0813ed",
+  "fetched_at": "2026-12-02T01:34:02.845515Z"
+}

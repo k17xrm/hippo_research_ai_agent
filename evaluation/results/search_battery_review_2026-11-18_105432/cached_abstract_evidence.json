@@ -1,0 +1,86 @@
+[
+  {
+    "path": "storage/abstract_cache/341d762dc44e32222e2135de6b4a68d77492c2a104a3976e64ecd3eebbfe4486-20261118014949327343-ece70995e156.json",
+    "file_sha256": "5f0650fd5a1f2c6eab61b8770d8794623c8cac697692ec7e1f400c13c96d5980",
+    "record": {
+      "source": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/icmtim65484.2025.11040430",
+      "method": "exact_doi",
+      "doi": "10.1109/icmtim65484.2025.11040430",
+      "title": "Multi-Data Fusion Detection for Lithium Battery Thermal Runaway Based on GRU Neural Network",
+      "text": "In current lithium battery thermal runaway detection, traditional neural networks suffer from insufficient temporal feature extraction capability, leading to low accuracy. To address this issue, this paper proposes a multi-data fusion detection method based on Gated Recurrent Unit (GRU) networks, which can effectively extract temporal features for precise detection. First, the thermal runaway process of lithium batteries is simulated using Pyrosim to collect data on five characteristic parameters: CO, H2, VOC, temperature, and smoke. Subsequently, a GRU neural network model is designed on the Matlab platform to perform multi-data fusion detection for the five types of data generated during lithium battery thermal runaway. Experimental results demonstrate that the proposed method achieves an accuracy of 98% in thermal runaway detection by leveraging temporal features, representing an improvement of 4.9019% compared to BP neural networks. This study provides a novel technical approach for accurate lithium battery thermal runaway detection.",
+      "sha256": "ece70995e156613a39e870a98c3372b096b4817822448544fae7aab3c3de3326",
+      "fetched_at": "2026-11-18T01:49:49.327343Z"
+    }
+  },
+  {
+    "path": "storage/abstract_cache/70c9f4f47832d18ed21d75c4f4b796340cbee6474a9e87f08f7a635911dc3001-20261118015146967372-43105a7f97df.json",
+    "file_sha256": "e552fb7317c8eaee66718ff9384b26215e23793bc15ac339aede79c9220629e9",
+    "record": {
+      "source": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/etfa65518.2025.11205613",
+      "method": "exact_doi",
+      "doi": "10.1109/etfa65518.2025.11205613",
+      "title": "Prediction of Vehicle Battery Thermal Runaway Events",
+      "text": "In this work, we present a practical approach to the prediction of thermal runaway (TR) events of lithium-ion batteries in electric vehicles (EVs). Our solution is powered by a machine learning model and is applicable to any connected car that can expose a sufficient amount of telemetry data that describe the recent history of battery state, vehicle usage, and environmental conditions. Besides describing the technical details of how the model is trained and evaluated on retrospective data, we also provide valuable insights on how it can be configured in a real-life setting to prevent further accidents at minimal cost of vehicle recall. Finally, explainability of the model is highlighted to demonstrate its usefulness in TR risk mitigation and root cause analysis.",
+      "sha256": "43105a7f97df9c989fefde26f945617a7553ba8625283cb6f34c8c6e6095df81",
+      "fetched_at": "2026-11-18T01:51:46.967372Z"
+    }
+  },
+  {
+    "path": "storage/abstract_cache/786ce826e686755a7a9163f8ef953de15eac1f8ade8aebe498ae4c0e89ca5532-20261118014940620390-e5468e9d8fbf.json",
+    "file_sha256": "c37f39bccfdd8fc9fc9e8552b2672eba1a9eeaa91260cc9c1ca65132edac5e2a",
+    "record": {
+      "source": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.14293/apmc13-2025-0312",
+      "method": "exact_doi",
+      "doi": "10.14293/apmc13-2025-0312",
+      "title": "A Multi-Modal and Correlative Look at Battery Cathodes",
+      "text": "Continued demand for electrification of transport, portable consumer electronics and even grid level storage continues to drive rapid developments of battery technology. Although each use case has its own relative performance criteria there is an overall need to increase charge and power density, cell cycle lifetime and safety while continuing to decrease cost per cell. For NMC cathodes particle size and material consistency has a large impact on final cell performance. Material inconsistencies decrease lifetime and can even result in catastrophic failure. Rapidly determining consistency while performing detailed characterisation of identified irregularities enables significant improvements in the next generation of materials. Here we show how using multiple techniques can deliver both that rapid assessment as well as detailed understanding of the material. However, it can be difficult and time consuming to know where on the sample to begin analysis. The first step is to create an overview of the sample, which can subsequently be used to identify areas for further analysis. A rapid (~2 min) survey using backscatter electron and x-ray (BEX) imaging identified areas of titanium (Ti) and sulphur (S), as shown in fig.1. Where the chemistry was sufficiently divergent from NMC, that further analysis was required. Once an interesting area with both Ti and S containing phases was selected, further detailed analysis was carried out. In this sample, it was the larger particles that were of interest to understand the chemical consistency. As some of the features identified in the BEX image were small and lithium is present, analysis at reduced electron energy (low kV) is preferred; firstly, to improve spatial resolution and surface sensitivity and secondly, to reduce beam damage of the sample. Fig. 1. BEX layered map used for identifying regions of interest for further analysis. Red is Si, blue is Al, pink is Ti, green is S and turquois is Ni. The white box indicates an area of interest targeted for further analysis",
+      "sha256": "e5468e9d8fbf7e7e73e674a83b1ec643c95be1a40d3f987472a0c2d1cec089b4",
+      "fetched_at": "2026-11-18T01:49:40.620390Z"
+    }
+  },
+  {
+    "path": "storage/abstract_cache/96895c6429df8ee2fc582949eab83d8526dcaea2ed59fdfe249554dca2c8cff7-20261118014738402383-f55ec602d434.json",
+    "file_sha256": "461f722d55e62a70bcfb4ba375c282d4fb345084b6b38c55fa1559c7c914b0c2",
+    "record": {
+      "source": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.62441/nano-ntp.v20is7.7",
+      "method": "exact_doi",
+      "doi": "10.62441/nano-ntp.v20is7.7",
+      "title": "Data-Driven Estimation of Lithium-Ion Battery State-of-Health Prediction Approach Using Machine Learning Algorithm for Enhanced Battery Management Systems",
+      "text": "This research examines the application of machine learning algorithms in predicting the state-of-health of lithium-ion batteries with the goal of improving the Battery Management Systems. Three different kinds of algorithms were tested—AdaBoost, Gaussian Processes, and Convolutional Neural Networks. Performance metrics were assessed across ten iterations. Firstly, AdaBoost demonstrated stable values of accuracy, fluctuating from 0.85 to 0.89. Precision, recall, and F1-score metrics kept in the same measurement filling the range. Secondly, Gaussian Processes indicated that the accuracy was somewhat smaller from 0.80 to 0.86; however, the apparatus of precision, recall, and F1-score remained at a decent level. Finally, Convolutional Neural Network supported stable accuracy from 0.90 to 0.94 and was the best predictor in all core measurements. The main point is that these results confirm the effectiveness of employing machine learning algorithms for estimating battery health with high precision. Moreover, the authors conclude that CNNs can provide better results compared with other alternatives. Overall, through the use of advanced machine learning approaches, BMSs can be developed, which would be capable of enhancing the process of charging and discharging of batteries, prolonging their lifespan, and ensuring the safety of their use in a wide range of applications. In conclusion, this research provides interesting insights into approaches to the optimization of BMS through using machine learning algorithms.",
+      "sha256": "f55ec602d434290739e26d83f0c361d63dcecfec9d98fd7378441cef4f6a1db3",
+      "fetched_at": "2026-11-18T01:47:38.402383Z"
+    }
+  },
+  {
+    "path": "storage/abstract_cache/a2cee8f0373956298eb0cd24b924a4dd0171361f3173194a5bb5a0d14c414f3a-20261118014717619897-82ca1ffd7673.json",
+    "file_sha256": "145a649bd8f4e596e6727f1796a23a9c3d1070b29f5628e1b68005137d155137",
+    "record": {
+      "source": "europe_pmc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41597-026-07857-1%22&format=json&resultType=core&pageSize=1",
+      "method": "exact_doi",
+      "doi": "10.1038/s41597-026-07857-1",
+      "title": "Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules",
+      "text": "This study provides a multi-modal thermal runaway (TR) dataset for pristine and aged lithium-ion battery cells and modules. The novel specialized experimental frameworks, including an airtight canister and force measurement testbench, were designed to capture thermal and mechanical dynamics during TR. Rigorous uncertainty analysis validated the reliability of the experimental setup and dataset. The dataset comprises synchronized temperature, pressure, and force evolution data across nickel-manganese-cobalt (NMC) cylindrical, pouch cells and pouch modules for fresh and aged state of health (SOH). This multi-modal dataset characterizes SOH-dependent TR kinetics by integrating internal peak pressure, venting timing, and intervals from venting to peak expansion force. Consequently, this new dataset enables the systematic parametrization of SOH-informed TR models across scales from cell to modules, facilitating high-fidelity design-enabling solutions for real-world applications by providing critical metrics for the optimization degradation-informed mitigation protocols for lithium-ion battery systems.",
+      "sha256": "82ca1ffd7673b347a7c26de93eb8dad980fb580f94cdf1605ef566e182ce9b63",
+      "fetched_at": "2026-11-18T01:47:17.619897Z"
+    }
+  },
+  {
+    "path": "storage/abstract_cache/cf40cd9c0158921016e5a71df7197cfd051d06132923fa60bbbb952df7be6d9d-20261118014941711180-50341866c595.json",
+    "file_sha256": "8b46982f40baff0efb1406699b7a6fba2798cf8f2eaf708cc6c61768ed9f2ada",
+    "record": {
+      "source": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1049/icp.2024.3572",
+      "method": "exact_doi",
+      "doi": "10.1049/icp.2024.3572",
+      "title": "Lithium-ion battery RUL prediction based on multi-modal historical data",
+      "text": "A comprehensive assessment of satellite lithium-ion batteries is essential for ensuring the operational reliability of in-orbit satellite platforms. The modeling of newly developed satellite lithium-ion battery models often encounters challenges due to limited historical data, which complicates rapid assessment necessary for minimizing battery testing costs and shortening the installation interval before deployment. This paper introduces a novel approach utilizing multi-modal historical data for predicting the remaining useful life (RUL) of new satellite lithium-ion battery models. The proposed method comprises three main stages: Initially, a Transformer network-based model is trained using data from older models to establish a base model that captures the general degradation trajectory. Subsequently, a transfer learning model is developed by fine-tuning the base model with data from the new models and aligning the model parameters with the unique degradation characteristics of the new batteries. Lastly, this transfer learning model is applied to provide accurate RUL predictions for new lithium-ion battery models. Experimental validation on two distinct datasets demonstrates that the proposed method significantly enhances the accuracy of RUL predictions, achieving minimal max percentage error and mean absolute error of 4.63% and 10.7, respectively, with limited historical training data.",
+      "sha256": "50341866c595454d8f71c367ca7f96ec0a80e18aaf1a79c20b2eee5672bf311d",
+      "fetched_at": "2026-11-18T01:49:41.711180Z"
+    }
+  }
+]

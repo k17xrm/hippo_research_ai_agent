@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013509700004619",
+  "method": "exact_doi",
+  "doi": "10.5220/0013509700004619",
+  "title": "Evaluating the Generalizability of Machine Learning Models for Seismic Data Prediction Across Different Regions",
+  "text": "Earthquake prediction is a critical challenge, requiring advanced methods with strong generalization capabilities. This paper investigates the generalization of traditional machine learning models—Linear Regression (LR), Support Vector Regression (SVR), Random Forest (RF), K-Nearest Neighbors (KNN), and Decision Tree (DT)—in predicting earthquake magnitudes across different geographic distributions. Using seismic data from the United States Geological Survey (USGS), the study trains models on data from the Eastern Hemisphere and tests them on the Western Hemisphere, evaluating their performance and ability to migrate across regions. The RF model showed superior generalization with the lowest mean squared error (MSE) and the highest R² value, indicating robust performance across different distributions. In contrast, the KNN model struggled, reflecting its limitations in handling diverse data. The study's findings demonstrate the reliability of RF in generalizing across distributions and the significance of model selection when working with information from various geographic areas. More comprehensive knowledge of model migration and its adaptability to various datasets is facilitated by this work, opening the door for more trustworthy earthquake prediction models.",
+  "sha256": "50dd9ffcda55b9f456c93d1b2a770d22374c848f0d2f78c45aa38539ad701b09",
+  "fetched_at": "2026-12-02T01:34:23.425776Z"
+}

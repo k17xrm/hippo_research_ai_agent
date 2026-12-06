@@ -1,0 +1,220 @@
+{
+  "gold_status": "provisional",
+  "scored_axes": 4,
+  "axes": [
+    {
+      "axis_id": "thermal_imaging",
+      "key_count": 3,
+      "candidate_count": 12,
+      "relevant_count": 3,
+      "max_possible_precision_at_10": 0.3,
+      "candidate_key_hits": 3,
+      "key_missing_before_ranking": [],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 1.0,
+      "precision_at_10": 0.3,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P02",
+        "P08",
+        "P07",
+        "P09",
+        "P03",
+        "P04",
+        "P05",
+        "P11"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "direct",
+        "P02": "direct",
+        "P08": "background",
+        "P07": "background",
+        "P09": "background",
+        "P03": "background",
+        "P04": "background",
+        "P05": "background",
+        "P11": "unassessed",
+        "P13": "unassessed",
+        "P10": "unassessed"
+      },
+      "unassessed": 3,
+      "relevant_direct": [
+        "P01",
+        "P02",
+        "P06"
+      ],
+      "other_direct": [],
+      "call_errors": {
+        "assessment:partial_decision_validation": 2
+      },
+      "relevance_errors": [
+        "thermal_imaging: invalid relevance decision for p0",
+        "thermal_imaging: invalid relevance decision for p1",
+        "thermal_imaging: invalid relevance decision for p0"
+      ]
+    },
+    {
+      "axis_id": "sensor_timeseries",
+      "key_count": 8,
+      "candidate_count": 12,
+      "relevant_count": 10,
+      "max_possible_precision_at_10": 1.0,
+      "candidate_key_hits": 8,
+      "key_missing_before_ranking": [],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 1.0,
+      "precision_at_10": 1.0,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P04",
+        "P07",
+        "P05",
+        "P10",
+        "P02",
+        "P08",
+        "P09",
+        "P03"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "direct",
+        "P04": "direct",
+        "P07": "background",
+        "P05": "background",
+        "P10": "background",
+        "P02": "background",
+        "P08": "unassessed",
+        "P09": "unassessed",
+        "P03": "unassessed",
+        "P11": "unassessed",
+        "P13": "unassessed"
+      },
+      "unassessed": 5,
+      "relevant_direct": [
+        "P01",
+        "P04",
+        "P06"
+      ],
+      "other_direct": [],
+      "call_errors": {
+        "assessment:partial_decision_validation": 1
+      },
+      "relevance_errors": [
+        "sensor_timeseries: invalid relevance decision for p1"
+      ]
+    },
+    {
+      "axis_id": "multimodal_fusion",
+      "key_count": 1,
+      "candidate_count": 12,
+      "relevant_count": 1,
+      "max_possible_precision_at_10": 0.1,
+      "candidate_key_hits": 1,
+      "key_missing_before_ranking": [],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 1.0,
+      "precision_at_10": 0.1,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P10",
+        "P02",
+        "P08",
+        "P07",
+        "P09",
+        "P03",
+        "P11",
+        "P13"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "background",
+        "P10": "background",
+        "P02": "background",
+        "P08": "unassessed",
+        "P07": "unassessed",
+        "P09": "unassessed",
+        "P03": "unassessed",
+        "P11": "unassessed",
+        "P13": "unassessed",
+        "P04": "unassessed",
+        "P05": "unassessed"
+      },
+      "unassessed": 8,
+      "relevant_direct": [
+        "P01"
+      ],
+      "other_direct": [],
+      "call_errors": {},
+      "relevance_errors": []
+    },
+    {
+      "axis_id": "early_prediction",
+      "key_count": 6,
+      "candidate_count": 12,
+      "relevant_count": 7,
+      "max_possible_precision_at_10": 0.7,
+      "candidate_key_hits": 6,
+      "key_missing_before_ranking": [],
+      "key_lost_at_top_10": [],
+      "recall_at_10": 1.0,
+      "precision_at_10": 0.7,
+      "top_ids": [
+        "P01",
+        "P06",
+        "P04",
+        "P02",
+        "P07",
+        "P05",
+        "P10",
+        "P08",
+        "P09",
+        "P03"
+      ],
+      "labels": {
+        "P01": "direct",
+        "P06": "direct",
+        "P04": "direct",
+        "P02": "direct",
+        "P07": "background",
+        "P05": "background",
+        "P10": "background",
+        "P08": "unassessed",
+        "P09": "unassessed",
+        "P03": "unassessed",
+        "P11": "unassessed",
+        "P13": "unassessed"
+      },
+      "unassessed": 5,
+      "relevant_direct": [
+        "P01",
+        "P04",
+        "P06"
+      ],
+      "other_direct": [
+        "P02"
+      ],
+      "call_errors": {
+        "assessment:partial_decision_validation": 1
+      },
+      "relevance_errors": [
+        "early_prediction: invalid relevance decision for p1"
+      ]
+    }
+  ],
+  "macro_recall_at_10": 1.0,
+  "macro_precision_at_10": 0.525,
+  "max_possible_macro_precision_at_10": 0.525,
+  "first_gate": {
+    "evaluated_all_axes": true,
+    "recall_threshold": 0.8,
+    "precision_threshold": 0.7,
+    "recall_met": true,
+    "precision_met": false,
+    "status": "not_evaluable",
+    "reason": "The fixed corpus cannot reach Precision@10 >= 0.7."
+  }
+}

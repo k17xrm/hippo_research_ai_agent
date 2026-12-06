@@ -1,0 +1,20 @@
+{
+  "python": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "model": "qwen3:8b",
+  "timeout": 600.0,
+  "provider": "ollama",
+  "source_hashes": {
+    "agents/analyst.py": "49540ab9432fb728fa3b623d28c1d2071f8003cffb27c76f5a24076fe58450d1",
+    "prompts/analyst.md": "2b54e3dc5f2cd0028f7b19769b5dbc8a13eb7a6e9bf3636bae5c932de1a2293c",
+    "schemas/analysis.py": "90962f41df6b772e854e72bed611cc661a6aafdf275c0d8ae356a9c24152cd48",
+    "tools/paper_reader.py": "0eb18905a46c948387ebc3a98151f4b4649038f55748008888b9117dc8d15e99",
+    "evaluation/analysis_score.py": "501d21c8f6444e48feaff9142e667ebdcacabae530343589c4e37d9cd77502cd"
+  },
+  "options": {
+    "temperature": 0,
+    "num_ctx": 32768,
+    "num_predict": 5000,
+    "think": false
+  },
+  "note": "Development run from dirty working tree; exact requests and responses are saved per paper."
+}

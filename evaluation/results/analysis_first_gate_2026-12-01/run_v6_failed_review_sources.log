@@ -1,0 +1,27 @@
+원문 분석 중 · P05.pdf
+P05.pdf · method · 1개 분석 요청 완료
+P05.pdf · data · 2개 분석 요청 완료
+P05.pdf · evaluation · 3개 분석 요청 완료
+P05.pdf · result · 4개 분석 요청 완료
+P05.pdf · limitation · 5개 분석 요청 완료
+Traceback (most recent call last):
+  File "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/evaluation/results/analysis_first_gate_2026-12-01/run_v6.py", line 49, in <module>
+    asyncio.run(main())
+  File "/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/evaluation/results/analysis_first_gate_2026-12-01/run_v6.py", line 43, in main
+    result=await AnalystAgent(settings,event).run(Path(f'evaluation/data/battery_pilot_v1/inputs/full_text/{pid}.pdf'),paper_id=pid,question=QUESTION)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/agents/analyst.py", line 240, in run
+    sources = review_sources(bank + aligned_table_sources(document, source_text), draft_sections)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiwoo/Downloads/hippo_research_ai_agent/hippo_research_ai_agent/llm/analysis_evidence.py", line 232, in review_sources
+    raise ValueError('Review context cannot preserve all draft citations.')
+ValueError: Review context cannot preserve all draft citations.

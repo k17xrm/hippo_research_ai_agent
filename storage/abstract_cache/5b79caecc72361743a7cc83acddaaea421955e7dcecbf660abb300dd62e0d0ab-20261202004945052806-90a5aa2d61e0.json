@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/radar.2002.1174658",
+  "method": "exact_doi",
+  "doi": "10.1109/radar.2002.1174658",
+  "title": "A survey of bird flight data relevant to radar tracking systems",
+  "text": "Tracks from birds can form a significant component of the picture produced by a track processing system and are generally regarded as a nuisance. A knowledge of the feasible range of bird flight characteristics is a prerequisite to the successful development of discrimination techniques, but the information given in the standard radar references e.g. by Skolnik (1980) and by Barton (1988) has been superseded by other data which is surveyed in this paper.",
+  "sha256": "90a5aa2d61e0872be2248ea9e32a1a92b683d47f45be427d9c35e05646ab6d0c",
+  "fetched_at": "2026-12-02T00:49:45.052806Z"
+}

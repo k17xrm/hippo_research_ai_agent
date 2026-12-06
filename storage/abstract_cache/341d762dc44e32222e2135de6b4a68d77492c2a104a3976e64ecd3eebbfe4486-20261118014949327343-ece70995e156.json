@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/icmtim65484.2025.11040430",
+  "method": "exact_doi",
+  "doi": "10.1109/icmtim65484.2025.11040430",
+  "title": "Multi-Data Fusion Detection for Lithium Battery Thermal Runaway Based on GRU Neural Network",
+  "text": "In current lithium battery thermal runaway detection, traditional neural networks suffer from insufficient temporal feature extraction capability, leading to low accuracy. To address this issue, this paper proposes a multi-data fusion detection method based on Gated Recurrent Unit (GRU) networks, which can effectively extract temporal features for precise detection. First, the thermal runaway process of lithium batteries is simulated using Pyrosim to collect data on five characteristic parameters: CO, H2, VOC, temperature, and smoke. Subsequently, a GRU neural network model is designed on the Matlab platform to perform multi-data fusion detection for the five types of data generated during lithium battery thermal runaway. Experimental results demonstrate that the proposed method achieves an accuracy of 98% in thermal runaway detection by leveraging temporal features, representing an improvement of 4.9019% compared to BP neural networks. This study provides a novel technical approach for accurate lithium battery thermal runaway detection.",
+  "sha256": "ece70995e156613a39e870a98c3372b096b4817822448544fae7aab3c3de3326",
+  "fetched_at": "2026-11-18T01:49:49.327343Z"
+}

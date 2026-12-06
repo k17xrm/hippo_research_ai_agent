@@ -1,0 +1,25 @@
+{
+  "source": "semantic_scholar",
+  "elapsed_ms": 3347.7532080000856,
+  "attempts": [
+    {
+      "query": "battery thermal runaway prediction",
+      "api_query": null,
+      "strategy": "primary",
+      "original_query": "battery thermal runaway prediction",
+      "error": "semantic_scholar HTTP 429",
+      "error_type": "RuntimeError"
+    }
+  ],
+  "http_reads": [
+    {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=battery+thermal+runaway+prediction&limit=2&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CpublicationDate%2Cvenue%2CexternalIds%2Curl%2CcitationCount",
+      "api_key_header_present": false,
+      "error_type": "HTTPError",
+      "http_status": 429,
+      "elapsed_ms": 3345.3586250002445
+    }
+  ],
+  "papers": [],
+  "independent_relevance_review": false
+}

@@ -1,0 +1,67 @@
+{
+  "current_observed_run": {
+    "abstract_rate": 0.6774193548387096,
+    "paper_assessment_rate": 0.06451612903225806,
+    "unassessed_rate": 0.9354838709677419,
+    "automatic_direct_share": 0,
+    "at_least_abstract_available_but_unassessed": 19,
+    "precision": null,
+    "recall": null,
+    "api_success_rate": 0.7878787878787878,
+    "actual_requests": 33,
+    "successes": 26,
+    "failures": 7,
+    "cooldown_skips": 11
+  },
+  "comparison": {
+    "earlier_displayed_completion": "2026-11-18T10:05:21+09:00",
+    "earlier_candidates": 23,
+    "earlier_assessed": 6,
+    "earlier_assessment_rate": 0.2608695652173913,
+    "candidate_count_difference": 8,
+    "assessment_rate_difference_percentage_points": -19.635343618513325,
+    "controlled_comparison": false,
+    "accuracy_change_established": false
+  },
+  "local_diagnostic_only": {
+    "raw_record": "evaluation/results/search_abstract_grounding_update_2026-11-18/diagnostic_before.json",
+    "fixture_count": 2,
+    "wall_ms": 28926.46183299985,
+    "first_pass_labels": [
+      "direct",
+      "direct"
+    ],
+    "final_labels": [
+      "background",
+      "unassessed"
+    ],
+    "call_metrics": [
+      {
+        "stage": "assessment",
+        "error_type": null,
+        "total_ms": 8619.214792,
+        "load_ms": 1817.627209,
+        "prompt_tokens": 1344,
+        "prompt_eval_ms": 2027.517,
+        "generated_tokens": 102,
+        "generation_ms": 4763.183
+      },
+      {
+        "stage": "grounding",
+        "error_type": "grounding_validation",
+        "total_ms": 20206.648209,
+        "load_ms": 0.801417,
+        "prompt_tokens": 1282,
+        "prompt_eval_ms": 2327.167,
+        "generated_tokens": 429,
+        "generation_ms": 17826.476
+      }
+    ],
+    "finding": "The model claimed thermal-image fusion without source support. One audit corrected to background; another failed because generated quotes crossed the selected source evidence boundaries. This reproduces one failure mode, not the causes of all 29 original unassessed papers."
+  },
+  "validation": {
+    "pytest_command": ".venv-mac/bin/python -m pytest -q",
+    "pytest_result": "148 passed in 0.95s",
+    "meaning": "Parser, identity, preservation and evidence-guard regressions; not independent relevance accuracy"
+  }
+}

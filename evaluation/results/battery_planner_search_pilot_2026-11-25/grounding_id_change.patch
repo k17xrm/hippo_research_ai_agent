@@ -1,0 +1,166 @@
+--- a/schemas/relevance.py
++++ b/schemas/relevance.py
+@@ -45,13 +45,21 @@
+     decisions: list[RelevanceDecision] = Field(min_length=1, max_length=2)
+ 
+ 
++class GroundingSelection(BaseModel):
++    """A reference selected by the model from one candidate's supplied evidence."""
++
++    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
++    kind: Literal["input", "target", "method", "support"]
++    evidence_id: str = Field(min_length=1, max_length=10)
++
++
+ class GroundingDecision(BaseModel):
+     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+     candidate_id: str
+     label_supported: bool
+     reason_supported: bool
+     corrected_label: RelevanceLabel
+-    facts: list[GroundedFact] = Field(max_length=4)
++    facts: list[GroundingSelection] = Field(max_length=4)
+ 
+ 
+ class GroundingResponse(BaseModel):
+--- a/llm/relevance_grounding.py
++++ b/llm/relevance_grounding.py
+@@ -9,7 +9,7 @@
+ 
+ from config.settings import Settings
+ from llm.client import LLMCallRecord
+-from schemas.relevance import GroundingDecision, GroundingResponse, PaperRelevance, RelevanceDecision, RelevanceLabel
++from schemas.relevance import GroundedFact, GroundingDecision, GroundingResponse, PaperRelevance, RelevanceDecision, RelevanceLabel
+ 
+ 
+ MODALITIES = {
+@@ -36,18 +36,20 @@
+ 
+ def grounded_review(task, candidate: dict, decision: RelevanceDecision, verdict: GroundingDecision, model_id: str) -> PaperRelevance:
+     options = {option['id']: option['text'] for option in candidate['evidence_options']}
+-    for fact in verdict.facts:
+-        evidence = options.get(fact.evidence_id, '')
+-        if not evidence or ' '.join(fact.quote.split()) not in ' '.join(evidence.split()):
+-            raise ValueError('Extracted fact is not a verbatim span of its source evidence.')
++    facts = []
++    for selection in verdict.facts:
++        evidence = options.get(selection.evidence_id)
++        if evidence is None:
++            raise ValueError('Selected evidence ID is not available for this candidate.')
++        facts.append(GroundedFact(kind=selection.kind, evidence_id=selection.evidence_id, quote=evidence))
+     label = decision.label if verdict.label_supported else verdict.corrected_label
+     if label is RelevanceLabel.DIRECT and not verdict.label_supported:
+         label = RelevanceLabel.UNASSESSED  # a disagreement cannot silently promote a candidate
+-    if label is not RelevanceLabel.UNASSESSED and not verdict.facts:
++    if label is not RelevanceLabel.UNASSESSED and not facts:
+         raise ValueError('An assessed label requires source-grounded facts.')
+     corrected = not verdict.label_supported or not verdict.reason_supported
+     if label is RelevanceLabel.DIRECT:
+-        abstract_facts = [fact for fact in verdict.facts if fact.evidence_id.startswith('a')]
++        abstract_facts = [fact for fact in facts if fact.evidence_id.startswith('a')]
+         if not abstract_facts:
+             raise ValueError('Direct relevance requires abstract evidence, not a title alone.')
+         supported_text = ' '.join(fact.quote for fact in abstract_facts)
+@@ -61,10 +63,10 @@
+         RelevanceLabel.EXCLUDED: '과제와의 불일치로 제외했습니다.',
+         RelevanceLabel.UNASSESSED: '근거로 관련성을 확정하지 못했습니다.',
+     }[label]
+-    quote = next((fact.quote for fact in verdict.facts if fact.kind == 'support'), verdict.facts[0].quote if verdict.facts else '')
++    quote = next((fact.quote for fact in facts if fact.kind == 'support'), facts[0].quote if facts else '')
+     # Publish a fixed explanation and original excerpt, never the first pass's free claims.
+     reason = lead + (f' 확인한 원문: “{quote}”' if quote else '')
+-    return PaperRelevance(task_id=task.id, label=label, reason=reason, evidence=quote, facts=verdict.facts,
++    return PaperRelevance(task_id=task.id, label=label, reason=reason, evidence=quote, facts=facts,
+                           method='model', model_id=model_id, abstract_truncated=candidate['abstract_truncated'],
+                           grounding_status='corrected' if corrected else 'verified')
+ 
+--- a/prompts/search_grounding.md
++++ b/prompts/search_grounding.md
+@@ -10,10 +10,11 @@
+ - corrected_label is your evidence-based label if the proposed label is unsupported.
+   Use background for a useful alternative missing an essential requirement, excluded for
+   an incompatible subject/output, unassessed when evidence is insufficient.
+-- facts has at most four entries, kind input/target/method/support. quote is an EXACT
+-  CONTIGUOUS extract from that candidate's evidence_id text, in its ORIGINAL language.
+-  Select excerpts establishing actual inputs, outputs and methods; never translate them.
+-  Prefer abstract evidence. Required modalities must be supported by these excerpts.
++- facts has at most four entries. For each fact return only kind (input, target,
++  method, or support) and an evidence_id from this candidate's evidence_options.
++  Select blocks that support actual inputs, outputs and methods. The application
++  will attach the original text for each ID. Prefer abstract evidence.
++  Required modalities must be supported by the selected abstract blocks.
+ - A background mention, paper title, or an isolated fusion keyword does not prove that
+   the proposed method used image/sensor fusion. Absence from a truncated abstract is unknown.
+ - Do not affirm evidence the source does not provide. A fully unsupported judgment must
+--- a/tests/test_relevance_grounding.py
++++ b/tests/test_relevance_grounding.py
+@@ -15,16 +15,16 @@
+                  search_query='fixture')
+ 
+ 
+-def verdict(quote, **overrides):
++def verdict(evidence_id='a0'):
+     return GroundingDecision(candidate_id='p0', label_supported=True, reason_supported=True,
+-                             corrected_label='direct', facts=[{'kind':'input', 'evidence_id':'a0', 'quote':quote}], **overrides)
++                             corrected_label='direct', facts=[{'kind':'input', 'evidence_id':evidence_id}])
+ 
+ 
+ def test_valid_evidence_id_cannot_support_invented_thermal_image_claim():
+     paper = sensor_paper()
+     task = ResearchTask(id='fusion', title='열화상 이미지와 센서 융합', objective='배터리 열폭주 예측 모델 조사')
+     decision = RelevanceDecision(candidate_id='p0', label='direct', reason='열화상 이미지와 센서 융합', evidence_id='a0')
+-    review = grounded_review(task, candidate_input(paper, 0), decision, verdict(paper.abstract), 'fixture')
++    review = grounded_review(task, candidate_input(paper, 0), decision, verdict(), 'fixture')
+     assert review.label is RelevanceLabel.BACKGROUND
+     assert review.grounding_status == 'corrected'
+     assert review.reason.startswith('배경 후보입니다.')
+@@ -36,25 +36,33 @@
+     paper = sensor_paper()
+     task = ResearchTask(id='sensor', title='센서 기반 상태 감지', objective='배터리 열폭주 감지 방법 조사')
+     decision = RelevanceDecision(candidate_id='p0', label='direct', reason='센서 기반 감지', evidence_id='a0')
+-    review = grounded_review(task, candidate_input(paper, 0), decision, verdict(paper.abstract), 'fixture')
++    review = grounded_review(task, candidate_input(paper, 0), decision, verdict(), 'fixture')
+     assert review.label is RelevanceLabel.DIRECT
+     assert review.grounding_status == 'verified'
+ 
+ 
+-def test_rewritten_or_cross_block_quote_is_rejected_even_if_words_occur_in_abstract():
++def test_unknown_evidence_id_is_rejected_for_this_candidate():
+     paper = sensor_paper()
+     task = ResearchTask(id='sensor', title='센서 기반 감지', objective='열폭주 감지')
+     decision = RelevanceDecision(candidate_id='p0', label='direct', reason='센서 기반 감지', evidence_id='a0')
+-    with pytest.raises(ValueError, match='verbatim'):
++    with pytest.raises(ValueError, match='evidence ID'):
+         grounded_review(task, candidate_input(paper, 0), decision,
+-                        verdict('The GRU model combines temperature and pressure sensor data.'), 'fixture')
++                        verdict('a99'), 'fixture')
+ 
+ 
++def test_direct_evidence_must_include_an_abstract_block():
++    paper = sensor_paper()
++    task = ResearchTask(id='sensor', title='센서 기반 상태 감지', objective='열폭주 감지')
++    decision = RelevanceDecision(candidate_id='p0', label='direct', reason='센서 기반 감지', evidence_id='a0')
++    with pytest.raises(ValueError, match='abstract evidence'):
++        grounded_review(task, candidate_input(paper, 0), decision, verdict('t0'), 'fixture')
++
++
+ def test_missing_required_evidence_in_truncated_abstract_is_not_a_confirmed_negative():
+     paper = sensor_paper().model_copy(update={'abstract': sensor_paper().abstract + ' More results.' * 200})
+     task = ResearchTask(id='fusion', title='열화상 이미지와 센서 융합', objective='열폭주 감지')
+     decision = RelevanceDecision(candidate_id='p0', label='direct', reason='융합', evidence_id='a0')
+-    review = grounded_review(task, candidate_input(paper, 0), decision, verdict(sensor_paper().abstract), 'fixture')
++    review = grounded_review(task, candidate_input(paper, 0), decision, verdict(), 'fixture')
+     assert review.label is RelevanceLabel.UNASSESSED
+     assert review.abstract_truncated
+ 
+--- a/tests/test_search_relevance.py
++++ b/tests/test_search_relevance.py
+@@ -30,7 +30,7 @@
+     return ChatResponse(message={'role':'assistant','content':json.dumps({'reviews':[
+         {'candidate_id':candidate['candidate_id'], 'label_supported':True, 'reason_supported':True,
+          'corrected_label':proposed[candidate['candidate_id']]['label'],
+-         'facts':[{'kind':'support','evidence_id':'a0','quote':next(option['text'] for option in candidate['evidence_options'] if option['id']=='a0')}]}
++         'facts':[{'kind':'support','evidence_id':'a0'}]}
+         for candidate in payload['candidates']
+     ]})})
+ 

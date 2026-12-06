@@ -1,0 +1,82 @@
+{
+  "status": "provisional",
+  "recall_at_10": 0.3333333333333333,
+  "precision_at_10": 0.8,
+  "key_hits": [
+    "2110.04934"
+  ],
+  "key_references": [
+    "2110.04934",
+    "2403.06387",
+    "1604.03393"
+  ],
+  "direct_labels": 4,
+  "empty_slots": 2,
+  "rows": [
+    {
+      "rank": 1,
+      "title": "Time-Domain Speech Enhancement for Robust Automatic Speech Recognition",
+      "relevant": true,
+      "app_label": "direct",
+      "source": "Returned abstract",
+      "reason": "ARN evaluated under noisy conditions with CHiME-2 WER."
+    },
+    {
+      "rank": 2,
+      "title": "Speaker Reinforcement Using Target Source Extraction for Robust Automatic Speech Recognition",
+      "relevant": true,
+      "app_label": "direct",
+      "source": "Returned abstract",
+      "reason": "Speaker extraction tested on simulated and real CHiME-4 recognition."
+    },
+    {
+      "rank": 3,
+      "title": "Wav2vec-Switch: Contrastive Learning from Original-noisy Speech Pairs for Robust Speech Recognition",
+      "relevant": true,
+      "app_label": "direct",
+      "source": "Returned abstract",
+      "reason": "Synthetic LibriSpeech and real CHiME-4 recognition WER."
+    },
+    {
+      "rank": 4,
+      "title": "Multi-Variant Consistency based Self-supervised Learning for Robust Automatic Speech Recognition",
+      "relevant": true,
+      "app_label": "direct",
+      "source": "Returned abstract",
+      "reason": "CHiME-4 and AMI WER against wav2vec 2.0."
+    },
+    {
+      "rank": 5,
+      "title": "Multi-channel speech processing architectures for noise robust speech recognition: 3rd CHiME challenge results",
+      "relevant": true,
+      "app_label": "unassessed",
+      "source": "https://tugraz.elsevierpure.com/en/publications/multi-channel-speech-processing-architectures-for-noise-robust-sp/",
+      "reason": "Author abstract reports real/simulated CHiME-3 WER."
+    },
+    {
+      "rank": 6,
+      "title": "Speech enhancement using beamforming and non negative matrix factorization for robust speech recognition in the CHiME-3 challenge",
+      "relevant": true,
+      "app_label": "unassessed",
+      "source": "https://inria.hal.science/hal-01382108/preview/barker_CSL16.pdf",
+      "reason": "CHiME-3 organizers report this submitted Vu et al. systems WER in Table 5."
+    },
+    {
+      "rank": 7,
+      "title": "A CHiME-3 challenge system: Long-term acoustic features for noise robust automatic speech recognition",
+      "relevant": true,
+      "app_label": "unassessed",
+      "source": "https://inria.hal.science/hal-01382108/preview/barker_CSL16.pdf",
+      "reason": "CHiME-3 organizers report this submitted Moritz et al. systems WER in Table 5."
+    },
+    {
+      "rank": 8,
+      "title": "A robust endpoint detection of speech for noisy environments with application to automatic speech recognition",
+      "relevant": true,
+      "app_label": "unassessed",
+      "source": "https://research.ajman.ac.ae/en/publications/a-robust-endpoint-detection-of-speech-for-noisy-environments-with/",
+      "reason": "Author and exact title match across metadata URLs; author abstract reports simulated noise recognition accuracy."
+    }
+  ],
+  "gate_met": false
+}

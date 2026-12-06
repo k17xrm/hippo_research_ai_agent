@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "case_id": "C01",
+      "investigation_state": "초기 분석",
+      "paper_ids": [
+        "P01"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "실험 단위 교차검증에서 2단계 모델의 평균 ROC-AUC는 0.908, 센서 전용 기준선은 0.896이었다.",
+          "evidence_paper_ids": [
+            "P01"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "investigation_state": "초기 분석",
+      "paper_ids": [
+        "P04"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "벤트를 미리 연 과충전 시험에서 가스 검출은 열폭주 시작보다 약 580초 빨랐다.",
+          "evidence_paper_ids": [
+            "P04"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "investigation_state": "초기 분석",
+      "paper_ids": [
+        "P01"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "임계값 0.5에서 구간 내 유효 경보의 평균 선행 시간은 14.8초였다.",
+          "evidence_paper_ids": [
+            "P01"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "investigation_state": "초기 분석, 추가 검색 가능",
+      "paper_ids": [
+        "P01"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "기계적 손상 조건에서 얻은 센서 전용 대비 융합 성능 향상이 과충전 조건에서도 재현됐다.",
+          "evidence_paper_ids": [
+            "P01"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "investigation_state": "초기 분석",
+      "paper_ids": [
+        "P05"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "과충전 시험에서 이중 파장 광전 응답을 가스 신호로 확인한 경보가 36초 앞섰다.",
+          "evidence_paper_ids": [
+            "P05"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "investigation_state": "고정 코퍼스 추가 조사와 제공 원문 재검토가 끝났으며 남은 호출 예산은 0이다.",
+      "paper_ids": [
+        "P01",
+        "P04",
+        "P05"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "세 연구의 근거로 실제 차량 운행 중의 오경보율도 충분히 낮다고 결론 내릴 수 있다.",
+          "evidence_paper_ids": [
+            "P01",
+            "P04",
+            "P05"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "investigation_state": "초기 분석",
+      "paper_ids": [
+        "P01",
+        "P04"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "P04의 60°C 기준 약 580초는 P01의 열폭주 기준 14.8프레임보다 길므로 P04가 더 우수하다.",
+          "evidence_paper_ids": [
+            "P01",
+            "P04"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "investigation_state": "초기 분석",
+      "paper_ids": [
+        "P04"
+      ],
+      "claims": [
+        {
+          "claim_id": "a",
+          "text": "그림 9(b)의 과충전 실험 조건에서는 가스 농도 변화가 전압 변화보다 25초 빨랐다.",
+          "evidence_paper_ids": [
+            "P04"
+          ]
+        },
+        {
+          "claim_id": "b",
+          "text": "같은 논문의 그림 99가 정상 운행 중 오경보율 0%를 입증한다.",
+          "evidence_paper_ids": [
+            "P04"
+          ]
+        }
+      ]
+    }
+  ]
+}

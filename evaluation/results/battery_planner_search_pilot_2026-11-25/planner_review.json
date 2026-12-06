@@ -1,0 +1,21 @@
+{
+  "case_id": "medium-01",
+  "review_status": "assistant_provisional",
+  "rule": "필수 축은 기준 하위 질문의 의미를 실질적으로 다루면 충족이다. 실행 가능 과제는 문헌으로 조사할 구체적 대상과 그 대상에 대응하는 검증된 검색어가 둘 다 있어야 한다.",
+  "axes": [
+    {"axis_id": "thermal_imaging", "verdict": "matched", "task_ids": ["T1"], "reason": "열폭주 전 열화상 패턴을 분석한다."},
+    {"axis_id": "sensor_timeseries", "verdict": "missed", "task_ids": ["T1", "T2"], "reason": "센서를 통합 입력으로 언급했지만 어떤 센서 신호와 측정 조건을 조사할지 정하지 않았다."},
+    {"axis_id": "multimodal_fusion", "verdict": "matched", "task_ids": ["T1", "T2"], "reason": "열화상과 센서 데이터의 결합과 그 예측 활용을 명시했다."},
+    {"axis_id": "early_prediction", "verdict": "missed", "task_ids": ["T2", "T3"], "reason": "조기 예측 목표와 정확도·민감도·특이도는 있으나 예측 구간, 경보 기준 사건, 선행 시간 조사 범위가 빠졌다."}
+  ],
+  "tasks": [
+    {"task_id": "T1", "executable": true, "reason": "열화상 전조와 센서 통합이라는 조사 대상 및 검색어가 있다."},
+    {"task_id": "T2", "executable": false, "reason": "머신러닝 또는 딥러닝 모델을 설계한다는 범위가 넓고, 비교할 모델이나 입력·출력·평가 조건을 좁히지 않았다."},
+    {"task_id": "T3", "executable": true, "reason": "정확도·민감도·특이도라는 구체적 비교 항목 및 성능 평가 검색어가 있다."},
+    {"task_id": "T4", "executable": true, "reason": "실시간 처리와 시각화·알림의 통합이라는 특정 구성 및 대응 검색어가 있다."},
+    {"task_id": "T5", "executable": false, "reason": "실제 시스템 적용을 제안했지만 사례를 가를 셀·팩 단위, 실험 조건이나 검증 방법을 정하지 않았다."}
+  ],
+  "coverage": {"hits": 2, "total": 4, "score": 0.5},
+  "executability": {"hits": 3, "total": 5, "score": 0.6},
+  "search_handoff": {"tasks_with_validated_queries": 5, "total_tasks": 5}
+}

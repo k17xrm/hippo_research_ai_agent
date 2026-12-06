@@ -1,0 +1,6 @@
+{
+  "exact_cached_requests": 17,
+  "unexpected_extraction_misses": 0,
+  "live_calls": 1,
+  "note": "One nonmatching consistency-review context was executed locally; the other 17 requests matched archived responses."
+}

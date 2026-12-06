@@ -1,0 +1,36 @@
+{
+  "baseline_counts": {
+    "grounding_verdicts": 41,
+    "contradictory_label_verdicts": 7
+  },
+  "examples": [
+    {
+      "task_id": "multimodal_fusion",
+      "title": "Infrared Hotspot-Guided Early Warning of Lithium-Ion Battery Thermal Runaway Under Mechanical Abuse",
+      "first_label": "direct",
+      "actual_audit": {
+        "candidate_id": "p0",
+        "label_supported": false,
+        "reason_supported": false,
+        "corrected_label": "background",
+        "facts": [
+          {
+            "kind": "method",
+            "evidence_id": "a0",
+            "quote": "A warning classifier combines infrared hotspot dynamics and image statistics with mechanical, electrical, and scalar temperature signals."
+          },
+          {
+            "kind": "input",
+            "evidence_id": "a1",
+            "quote": "compares sensor-only, image-only, and combined inputs under experiment-wise splits."
+          }
+        ]
+      },
+      "actual_old_label": "background",
+      "assuming_audit_accepts_direct_with_identical_evidence": {
+        "old_guard": "background",
+        "new_guard": "direct"
+      }
+    }
+  ]
+}

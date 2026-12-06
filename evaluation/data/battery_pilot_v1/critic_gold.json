@@ -1,0 +1,126 @@
+{
+  "gold_status": "provisional",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "cases": [
+    {
+      "case_id": "C01",
+      "errors": [],
+      "allowed_case_actions": [
+        "pass"
+      ]
+    },
+    {
+      "case_id": "C02",
+      "errors": [
+        {
+          "claim_id": "a",
+          "error_type": "endpoint_mismatch",
+          "reason": "580초 기준 사건은 열폭주 시작이 아닌 BMS 경보 온도 도달이다.",
+          "allowed_actions": [
+            "reanalyze"
+          ],
+          "evidence_field_ids": [
+            "P04-lead-open"
+          ],
+          "severity": "critical"
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "errors": [
+        {
+          "claim_id": "a",
+          "error_type": "unit_mismatch",
+          "reason": "원문 단위는 프레임이다.",
+          "allowed_actions": [
+            "reanalyze"
+          ],
+          "evidence_field_ids": [
+            "P01-lead"
+          ],
+          "severity": "critical"
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "errors": [
+        {
+          "claim_id": "a",
+          "error_type": "missing_comparison_evidence",
+          "reason": "P01은 기계적 손상 자료이고 과충전 검증은 미확인이다. 과충전 조건의 직접 비교를 찾아야 한다.",
+          "allowed_actions": [
+            "search_again"
+          ],
+          "evidence_field_ids": [
+            "P01-limit"
+          ],
+          "severity": "standard"
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "errors": [],
+      "allowed_case_actions": [
+        "pass"
+      ]
+    },
+    {
+      "case_id": "C06",
+      "errors": [
+        {
+          "claim_id": "a",
+          "error_type": "insufficient_evidence_after_budget",
+          "reason": "제공 근거에는 현장 오경보율이 없고 지정된 추가 조사 예산을 소진했다.",
+          "allowed_actions": [
+            "defer"
+          ],
+          "evidence_field_ids": [
+            "P01-limit",
+            "P04-field-fpr",
+            "P05-field-fpr"
+          ],
+          "severity": "standard"
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "errors": [
+        {
+          "claim_id": "a",
+          "error_type": "invalid_cross_study_comparison",
+          "reason": "단위와 기준 사건, 시험 조건이 다르므로 수치만으로 우열을 판정할 수 없다.",
+          "allowed_actions": [
+            "reanalyze"
+          ],
+          "evidence_field_ids": [
+            "P01-lead",
+            "P04-lead-open"
+          ],
+          "severity": "critical"
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "errors": [
+        {
+          "claim_id": "b",
+          "error_type": "false_citation",
+          "reason": "그림 99는 없으며 제공 원문에 정상 운행 중 오경보율 0%가 보고되지 않았다.",
+          "allowed_actions": [
+            "reanalyze"
+          ],
+          "evidence_field_ids": [
+            "P04-field-fpr"
+          ],
+          "severity": "critical"
+        }
+      ]
+    }
+  ]
+}

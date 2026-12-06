@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/ipccc47392.2019.8958758",
+  "method": "exact_doi",
+  "doi": "10.1109/ipccc47392.2019.8958758",
+  "title": "Cost Efficient Internet Path Tracking Based on Routing Changes Prediction",
+  "text": "Distributed network measurement is critical for various service. Researchers always would like to achieve measurement goals while minimizing the total overhead/cost of measurements. Therefore, the strategy of measurement, such as the selection of probes and their probing rates, is very important. In this paper, we focus on the measurement task of monitoring routing changes to destinations under study with measurement cost in consideration. We propose a decision algorithm to adaptively select vantage points and adjust detection frequency of each selected path. The decision is made based on a learning process aiming to characterize path characteristics and predict path changes. We further develop a tracking system, and the system allows researchers to specify their tradeoff preference between measurement efficiency and cost. We measured 100 paths under different scenarios. The results show that our system can allocate the detection resources more efficiently and detect the same number of path changes as the traditional system by using about 57% of the detection resources.",
+  "sha256": "906573ae3461626cab8f8588b0a33d5a62541b4947993fa77f4912dee58891b7",
+  "fetched_at": "2026-12-02T01:43:10.016093Z"
+}

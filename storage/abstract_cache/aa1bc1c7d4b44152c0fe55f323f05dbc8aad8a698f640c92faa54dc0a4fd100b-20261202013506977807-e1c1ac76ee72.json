@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0012800700003885",
+  "method": "exact_doi",
+  "doi": "10.5220/0012800700003885",
+  "title": "Comparative Study on Coronary Heart Disease Prediction Using Five Machine Learning Models",
+  "text": "In recent times, Coronary Heart Disease (CHD) has emerged as a significant global public health concern, not only due to its mortality rate but also because of the substantial financial burden it places on healthcare systems. Traditional statistical methods for predicting the onset of CHD have limitations in handling multidimensional data and often fail to capture complex interactions among different risk factors. This has created a pressing need for a cost-effective cardiac health monitoring system capable of leveraging large-scale, multidimensional data for accurate CHD predictions. In this research, the author employs machine learning (ML) techniques to address this discrepancy. The author designs and perform a comparative analysis of five ML classifiers: Logistic Regression (LR), K-Nearest Neighbor (KNN), Random Forest (RF), Decision Tree (DT), and Gradient Boosting (GB) for robust CHD forecast. These classifiers were rigorously tested on a dataset that includes various risk factors contributing to CHD. Performance metrics were employed to evaluate the effectiveness of each model, including accuracy, specificity, and sensitivity. The results demonstrate that ML classifiers, particularly Random Forest and Gradient Boosting, show high efficacy in predicting CHD, thereby confirming the potential of ML in augmenting cardiac health monitoring systems. This study has far-reaching implications in preventive healthcare, as it offers a pathway to early diagnosis and effective management of CHD.",
+  "sha256": "e1c1ac76ee7201cd2710eace542a7332b206fb4d4728de29d6058d6412b79f31",
+  "fetched_at": "2026-12-02T01:35:06.977807Z"
+}

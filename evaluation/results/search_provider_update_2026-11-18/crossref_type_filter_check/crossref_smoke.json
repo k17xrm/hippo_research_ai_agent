@@ -1,0 +1,81 @@
+{
+  "source": "crossref",
+  "elapsed_ms": 15068.505041999742,
+  "attempts": [
+    {
+      "query": "battery thermal runaway prediction",
+      "api_query": null,
+      "strategy": "primary",
+      "original_query": "battery thermal runaway prediction",
+      "result_count": 2
+    }
+  ],
+  "http_reads": [
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=battery+thermal+runaway+prediction&rows=2&sort=relevance&filter=type%3Ajournal-article%2Ctype%3Aproceedings-article%2Ctype%3Aposted-content",
+      "api_key_header_present": false,
+      "response_file": "crossref_response_0.txt",
+      "response_sha256": "b6d71ff2196c967ee10daa6bf831a9474534f3c64cc194e875d88a8997a0d03c",
+      "elapsed_ms": 15066.365249999762
+    }
+  ],
+  "papers": [
+    {
+      "source": "crossref",
+      "source_id": "10.1109/etfa65518.2025.11205613",
+      "title": "Prediction of Vehicle Battery Thermal Runaway Events",
+      "abstract": null,
+      "authors": [
+        "Andrzej Ruta"
+      ],
+      "year": 2025,
+      "published_date": "2025-09-09",
+      "venue": "2025 IEEE 30th International Conference on Emerging Technologies and Factory Automation (ETFA)",
+      "doi": "10.1109/etfa65518.2025.11205613",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1109/etfa65518.2025.11205613",
+      "citation_count": 1,
+      "search_query": "battery thermal runaway prediction",
+      "provenance": [
+        {
+          "source": "crossref",
+          "source_id": "10.1109/etfa65518.2025.11205613",
+          "url": "https://doi.org/10.1109/etfa65518.2025.11205613",
+          "search_query": "battery thermal runaway prediction"
+        }
+      ],
+      "matched_task_ids": [],
+      "relevance": []
+    },
+    {
+      "source": "crossref",
+      "source_id": "10.3390/en16135172",
+      "title": "Experimental Investigation of the Thermal Runaway Propagation Characteristics and Thermal Failure Prediction Parameters of Six-Cell Lithium-Ion Battery Modules",
+      "abstract": "Efforts to meet regulations ensuring the safety of lithium-ion battery (LIB) modules in electric vehicles are currently limited in their ability to provide sufficient safe escape times in the event of thermal runaway (TR). Thermal runaway occurs when the heat generation of a battery module exceeds its heat removal capacity, leading to a rapid increase in temperature and uncontrolled heat release. To address this issue, this study focuses on evaluating the cascading thermal failure characteristics of six-cell LIB modules under an air environment in an experimental combustion chamber. Sensors are strategically placed at advantageous locations to capture changes in various characteristic parameters, including LIB temperature, module voltage, module mass, and the concentrations of venting gases in the combustion chamber. Analysis of the variations in these characteristic parameters over time aims to identify effective signals that can predict thermal failure conditions with a maximum warning time. The results demonstrate that monitoring LIB temperature provides the shortest advance warning of TR propagation within the module. However, module voltage measurements offer a warning that is approximately 2% earlier on average. On the other hand, measurements of the module mass and concentrations of venting gases in the combustion chamber allow for warnings of thermal failure that are, on average, approximately 2 min earlier than those based solely on LIB temperature. These findings can serve as guidance for improving the safety of LIBs, enhancing the reliability of fault detection systems, and exceeding the safe escape time requirements set by current global regulations.",
+      "authors": [
+        "Hongxu Li",
+        "Qing Gao",
+        "Yan Wang"
+      ],
+      "year": 2023,
+      "published_date": "2023-07-05",
+      "venue": "Energies",
+      "doi": "10.3390/en16135172",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.3390/en16135172",
+      "citation_count": 19,
+      "search_query": "battery thermal runaway prediction",
+      "provenance": [
+        {
+          "source": "crossref",
+          "source_id": "10.3390/en16135172",
+          "url": "https://doi.org/10.3390/en16135172",
+          "search_query": "battery thermal runaway prediction"
+        }
+      ],
+      "matched_task_ids": [],
+      "relevance": []
+    }
+  ],
+  "independent_relevance_review": false
+}

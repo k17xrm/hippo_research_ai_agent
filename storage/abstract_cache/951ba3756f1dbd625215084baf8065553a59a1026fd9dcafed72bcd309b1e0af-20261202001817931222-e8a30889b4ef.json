@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/ecce55643.2024.10861502",
+  "method": "exact_doi",
+  "doi": "10.1109/ecce55643.2024.10861502",
+  "title": "Advanced Battery Aging Prediction through Impedance Spectroscopy Including Thermal Behavior and Degradation Analysis",
+  "text": "Understanding the thermal behaviour of lithiumion batteries (LIBs) with aging and degradation is crucial for developing an effective thermal management system and state-of-temperature estimation technique ensuring higher levels of accuracy over the entire battery cycle. The aging and degradation of LIBs are greatly affected by operating temperatures and battery degradation in turn increases the battery reversible and irreversible heat generation. This study deduces the relationship between aging parameters and temperature rise through cycling under normal operating temperatures using the electrochemical impedance spectroscopy (EIS) method. The critical analysis of the temperature and EIS data shows that the equilibrium temperature has increased by 6°C with cycling due to the associated impedance rise.",
+  "sha256": "e8a30889b4efd3fe79d24bd0a9715257b1cbbb2dcc1b2143a296f0f1c585787e",
+  "fetched_at": "2026-12-02T00:18:17.931222Z"
+}

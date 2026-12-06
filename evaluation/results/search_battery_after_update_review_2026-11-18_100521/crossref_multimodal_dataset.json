@@ -1,0 +1,811 @@
+{
+  "url": "https://api.crossref.org/works/10.1038/s41597-026-07857-1",
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            23
+          ]
+        ],
+        "date-time": "2026-07-23T05:03:12Z",
+        "timestamp": 1784782992832,
+        "version": "3.55.0"
+      },
+      "reference-count": 45,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                15
+              ]
+            ],
+            "date-time": "2026-07-15T00:00:00Z",
+            "timestamp": 1784073600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                23
+              ]
+            ],
+            "date-time": "2026-07-23T00:00:00Z",
+            "timestamp": 1784764800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 8,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Korean government",
+          "award": [
+            "RS-2025-00514361"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2025-00514361"
+              ]
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100017026",
+          "name": "National Fire Agency",
+          "doi-asserted-by": "crossref",
+          "award": [
+            "grant number RS-2024-00408270"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "grant number RS-2024-00408270"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100017026",
+              "id-type": "DOI",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "The Ministry of Climate, Energy and Environment of the Republic of Korea",
+          "award": [
+            "RS-2026-25529252"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2026-25529252"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Sci Data"
+      ],
+      "DOI": "10.1038/s41597-026-07857-1",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            15
+          ]
+        ],
+        "date-time": "2026-07-15T04:26:22Z",
+        "timestamp": 1784089582000
+      },
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules"
+      ],
+      "prefix": "10.1038",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Eunji",
+          "family": "Kwak",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jinho",
+          "family": "Jeong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jun Hyeong",
+          "family": "Kim",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yeongjin",
+          "family": "Shin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Moonwoo",
+          "family": "Park",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ki-Yong",
+          "family": "Oh",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            15
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "7857_CR1",
+          "doi-asserted-by": "publisher",
+          "first-page": "246",
+          "DOI": "10.1016/j.ensm.2017.05.013",
+          "volume": "10",
+          "author": "X Feng",
+          "year": "2018",
+          "unstructured": "Feng, X. et al. Thermal runaway mechanism of lithium ion battery for electric vehicles: A review. Energy Storage Materials 10, 246–267, https://doi.org/10.1016/j.ensm.2017.05.013 (2018).",
+          "journal-title": "Energy Storage Materials"
+        },
+        {
+          "issue": "2",
+          "key": "7857_CR2",
+          "doi-asserted-by": "publisher",
+          "first-page": "021010",
+          "DOI": "10.1115/1.4048936",
+          "volume": "18",
+          "author": "Y Li",
+          "year": "2021",
+          "unstructured": "Li, Y. et al. An experimental study on thermal runaway behavior for high-capacity Li(Ni₀.₈Co₀.₁Mn₀.₁)O₂ pouch cells at different state of charges. Journal of Electrochemical Energy Conversion and Storage 18(2), 021010, https://doi.org/10.1115/1.4048936 (2021).",
+          "journal-title": "Journal of Electrochemical Energy Conversion and Storage"
+        },
+        {
+          "key": "7857_CR3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.est.2023.107768",
+          "volume": "68",
+          "author": "J Zhu",
+          "year": "2023",
+          "unstructured": "Zhu, J. et al. Thermal runaway in commercial lithium-ion cells under overheating condition and the safety assessment method: Effects of SoCs, cathode materials and packaging forms. Journal of Energy Storage 68, 107768, https://doi.org/10.1016/j.est.2023.107768 (2023).",
+          "journal-title": "Journal of Energy Storage"
+        },
+        {
+          "key": "7857_CR4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.firesaf.2023.103904",
+          "volume": "140",
+          "author": "G Gagnon",
+          "year": "2023",
+          "unstructured": "Gagnon, G. et al. Cell-level thermal runaway behavior of large-format Li-ion pouch cells. Fire Safety Journal 140, 103904, https://doi.org/10.1016/j.firesaf.2023.103904 (2023).",
+          "journal-title": "Fire Safety Journal"
+        },
+        {
+          "issue": "2",
+          "key": "7857_CR5",
+          "doi-asserted-by": "publisher",
+          "first-page": "30",
+          "DOI": "10.3390/batteries6020030",
+          "volume": "6",
+          "author": "C Essl",
+          "year": "2020",
+          "unstructured": "Essl, C. et al. Comprehensive hazard analysis of failing automotive lithium-ion batteries in overtemperature experiments. Batteries 6(2), 30, https://doi.org/10.3390/batteries6020030 (2020).",
+          "journal-title": "Batteries"
+        },
+        {
+          "key": "7857_CR6",
+          "doi-asserted-by": "publisher",
+          "first-page": "241",
+          "DOI": "10.1016/j.jechem.2022.04.018",
+          "volume": "72",
+          "author": "T Shan",
+          "year": "2022",
+          "unstructured": "Shan, T. et al. Explosion behavior investigation and safety assessment of large-format lithium-ion pouch cells. Journal of Energy Chemistry 72, 241–257 (2022).",
+          "journal-title": "Journal of Energy Chemistry"
+        },
+        {
+          "key": "7857_CR7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1155/2023/5568642",
+          "volume": "2023",
+          "author": "S Kim",
+          "year": "2023",
+          "unstructured": "Kim, S. et al. Analysis of thermal runaway in pouch‐type lithium‐ion batteries using particle image velocimetry. International Journal of Energy Research 2023, 5568642, https://doi.org/10.1155/2023/5568642 (2023).",
+          "journal-title": "International Journal of Energy Research"
+        },
+        {
+          "issue": "5",
+          "key": "7857_CR8",
+          "doi-asserted-by": "publisher",
+          "first-page": "10667",
+          "DOI": "10.1002/er.6552",
+          "volume": "45",
+          "author": "X Tang",
+          "year": "2021",
+          "unstructured": "Tang, X. et al. Experimental and modeling analysis of thermal runaway for LiNi₀.₅Mn₀.₃Co₀.₂O₂/graphite pouch cell under adiabatic condition. International Journal of Energy Research 45(5), 10667–10681, https://doi.org/10.1002/er.6552 (2021).",
+          "journal-title": "International Journal of Energy Research"
+        },
+        {
+          "key": "7857_CR9",
+          "doi-asserted-by": "publisher",
+          "first-page": "868",
+          "DOI": "10.1016/j.energy.2018.12.041",
+          "volume": "169",
+          "author": "J Zhu",
+          "year": "2019",
+          "unstructured": "Zhu, J. et al. Overcharge investigation of large format lithium-ion pouch cells with Li(Ni₀.₆Co₀.₂Mn₀.₂)O₂ cathode for electric vehicles: Thermal runaway features and safety management method. Energy 169, 868–880 (2019).",
+          "journal-title": "Energy"
+        },
+        {
+          "key": "7857_CR10",
+          "doi-asserted-by": "publisher",
+          "first-page": "196284",
+          "DOI": "10.1109/ACCESS.2024.3447873",
+          "volume": "13",
+          "author": "S Na",
+          "year": "2025",
+          "unstructured": "Na, S. et al. A comparative analysis of thermal runaway trigger methods on lithium-ion pouch batteries for fire investigation. IEEE Access 13, 196284–196298, https://doi.org/10.1109/ACCESS.2024.3447873 (2025).",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "7857_CR11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhazmat.2019.06.007",
+          "volume": "379",
+          "author": "Q Wang",
+          "year": "2019",
+          "unstructured": "Wang, Q. et al. Thermal runaway and fire behaviors of large-scale lithium ion batteries with different heating methods. Journal of Hazardous Materials 379, 120730, https://doi.org/10.1016/j.jhazmat.2019.06.007 (2019).",
+          "journal-title": "Journal of Hazardous Materials"
+        },
+        {
+          "key": "7857_CR12",
+          "doi-asserted-by": "publisher",
+          "first-page": "273",
+          "DOI": "10.1007/s10973-020-10149-4",
+          "volume": "144",
+          "author": "J Xu",
+          "year": "2021",
+          "unstructured": "Xu, J. et al. Study on thermal runaway mechanism of 1000 mAh lithium ion pouch cell during nail penetration. Journal of Thermal Analysis and Calorimetry 144, 273–284 (2021).",
+          "journal-title": "Journal of Thermal Analysis and Calorimetry"
+        },
+        {
+          "key": "7857_CR13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-025-16329-2",
+          "volume": "15",
+          "author": "P Ferreira",
+          "year": "2025",
+          "unstructured": "Ferreira, P. & Tang, S.-X. Investigating thermal dynamics in cylindrical Li-ion batteries across varied temperatures based on electrochemical principles. Scientific Reports 15, 30830 (2025).",
+          "journal-title": "Scientific Reports"
+        },
+        {
+          "key": "7857_CR14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.csite.2025.107082",
+          "volume": "45",
+          "author": "E Kwak",
+          "year": "2025",
+          "unstructured": "Kwak, E. et al. A fast yet accurate multiphysics thermal runaway model for a cylindrical lithium-ion battery module. Case Studies in Thermal Engineering 45, 107082 (2025).",
+          "journal-title": "Case Studies in Thermal Engineering"
+        },
+        {
+          "key": "7857_CR15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.etran.2024.100337",
+          "volume": "21",
+          "author": "J Jeong",
+          "year": "2024",
+          "unstructured": "Jeong, J. et al. Prediction of thermal runaway for a lithium-ion battery through multiphysics-informed DeepONet with virtual data. eTransportation 21, 100337 (2024).",
+          "journal-title": "eTransportation"
+        },
+        {
+          "key": "7857_CR16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.etran.2026.100566",
+          "volume": "26",
+          "author": "E Kwak",
+          "year": "2026",
+          "unstructured": "Kwak, E. et al. A rapid multiphysics framework for predicting thermal runaway propagation in lithium-ion battery packs. eTransportation 26, 100566 (2026).",
+          "journal-title": "eTransportation"
+        },
+        {
+          "key": "7857_CR17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.energy.2024.131560",
+          "volume": "300",
+          "author": "K Li",
+          "year": "2024",
+          "unstructured": "Li, K. et al. A comparative study on multidimensional signal evolution during thermal runaway of lithium-ion batteries with various cathode materials. Energy 300, 131560 (2024).",
+          "journal-title": "Energy"
+        },
+        {
+          "key": "7857_CR18",
+          "doi-asserted-by": "publisher",
+          "first-page": "235147",
+          "DOI": "10.1016/j.jpowsour.2024.235147",
+          "volume": "617",
+          "author": "B Gulsoy",
+          "year": "2024",
+          "unstructured": "Gulsoy, B. et al. Real-time simultaneous monitoring of internal temperature and gas pressure in cylindrical cells during thermal runaway. Journal of Power Sources 617, 235147 (2024).",
+          "journal-title": "Journal of Power Sources"
+        },
+        {
+          "issue": "5",
+          "key": "7857_CR19",
+          "doi-asserted-by": "publisher",
+          "first-page": "41",
+          "DOI": "10.3390/batteries8050041",
+          "volume": "8",
+          "author": "T Amano",
+          "year": "2022",
+          "unstructured": "Amano, T. et al. Investigation of thermal runaway and gas release in lithium-ion pouch cells with NMC cathodes. Batteries 8(5), 41, https://doi.org/10.3390/batteries8050041 (2022).",
+          "journal-title": "Batteries"
+        },
+        {
+          "key": "7857_CR20",
+          "unstructured": "Wang P. et al. Experimental study on thermal runaway venting behaviour of LiNi₀.₈Co₀.₁Mn₀.₁O₂ pouch cell under different sealing edge directions. Journal of Power Sources, 620, 235327 (2024)."
+        },
+        {
+          "key": "7857_CR21",
+          "first-page": "108262",
+          "volume": "187",
+          "author": "X Liu",
+          "year": "2025",
+          "unstructured": "Liu, X. et al. Study on thermal runaway characteristics of lithium-ion cells and modules under the coupled effect of ambient temperature and pressure. Process Safety and Environmental Protection 187, 108262 (2025).",
+          "journal-title": "Process Safety and Environmental Protection"
+        },
+        {
+          "key": "7857_CR22",
+          "doi-asserted-by": "publisher",
+          "first-page": "144448",
+          "DOI": "10.1016/j.electacta.2024.144448",
+          "volume": "495",
+          "author": "Q Chuang",
+          "year": "2024",
+          "unstructured": "Chuang, Q. et al. Study on the characteristics of thermal runaway expansion force of LiNi₀.₅Co₀.₂Mn₀.₃O₂/graphite lithium-ion batteries with different SOCs. Electrochimica Acta 495, 144448 (2024).",
+          "journal-title": "Electrochimica Acta"
+        },
+        {
+          "key": "7857_CR23",
+          "doi-asserted-by": "publisher",
+          "first-page": "910",
+          "DOI": "10.1016/j.psep.2024.03.077",
+          "volume": "185",
+          "author": "L Zhang",
+          "year": "2024",
+          "unstructured": "Zhang, L., Liu, L., Terekhov, A., Warnberg, D. & Zhao, P. Thermal runaway of Li-ion battery with different aging histories. Process Safety and Environmental Protection 185, 910–917 (2024).",
+          "journal-title": "Process Safety and Environmental Protection"
+        },
+        {
+          "key": "7857_CR24",
+          "doi-asserted-by": "publisher",
+          "first-page": "113102",
+          "DOI": "10.1016/j.est.2024.113102",
+          "volume": "98",
+          "author": "D Meng",
+          "year": "2024",
+          "unstructured": "Meng, D., Wang, X., Hu, W., Zhao, C. & Wang, J. Experimental investigation of aging effects on thermal behavior of lithium-ion batteries during charging process. Journal of Energy Storage 98, 113102 (2024).",
+          "journal-title": "Journal of Energy Storage"
+        },
+        {
+          "key": "7857_CR25",
+          "doi-asserted-by": "publisher",
+          "first-page": "107",
+          "DOI": "10.1016/j.jpowsour.2018.02.063",
+          "volume": "384",
+          "author": "T Waldmann",
+          "year": "2018",
+          "unstructured": "Waldmann, T., Hogg, B.-I. & Wohlfahrt-Mehrens, M. Li plating as unwanted side reaction in commercial Li-ion cells – A review. Journal of Power Sources 384, 107–124, https://doi.org/10.1016/j.jpowsour.2018.02.063 (2018).",
+          "journal-title": "Journal of Power Sources"
+        },
+        {
+          "key": "7857_CR26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.est.2025.118171",
+          "volume": "134",
+          "author": "B Nie",
+          "year": "2025",
+          "unstructured": "Nie, B. et al. Experimental investigation of cycling aging effects on degradation and thermal runaway characteristics of 18650 lithium-ion batteries. Journal of Energy Storage 134, 118171 (2025).",
+          "journal-title": "Journal of Energy Storage"
+        },
+        {
+          "key": "7857_CR27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.psep.2025.107566",
+          "volume": "189",
+          "author": "Y Shao",
+          "year": "2025",
+          "unstructured": "Shao, Y. et al. Characterization of thermal runaway properties and gas production characteristics of aging batteries. Process Safety and Environmental Protection 189, 107566 (2025).",
+          "journal-title": "Process Safety and Environmental Protection"
+        },
+        {
+          "issue": "6",
+          "key": "7857_CR28",
+          "doi-asserted-by": "publisher",
+          "first-page": "060503",
+          "DOI": "10.1149/1945-7111/ad9356",
+          "volume": "171",
+          "author": "M Feinauer",
+          "year": "2024",
+          "unstructured": "Feinauer, M. et al. Effects of main aging mechanism and state of charge on the safety of 21700 Li-ion battery cells with Ni-rich NMC cathode. Journal of The Electrochemical Society 171(6), 060503, https://doi.org/10.1149/1945-7111/ad9356 (2024).",
+          "journal-title": "Journal of The Electrochemical Society"
+        },
+        {
+          "key": "7857_CR29",
+          "doi-asserted-by": "publisher",
+          "first-page": "910",
+          "DOI": "10.1016/j.psep.2024.03.077",
+          "volume": "185",
+          "author": "L Zhang",
+          "year": "2024",
+          "unstructured": "Zhang, L. et al. Thermal runaway of Li-ion battery with different aging histories. Process Safety and Environmental Protection 185, 910–917, https://doi.org/10.1016/j.psep.2024.03.077 (2024).",
+          "journal-title": "Process Safety and Environmental Protection"
+        },
+        {
+          "key": "7857_CR30",
+          "doi-asserted-by": "publisher",
+          "first-page": "112",
+          "DOI": "10.20964/2019.01.14",
+          "volume": "14",
+          "author": "X Feng",
+          "year": "2019",
+          "unstructured": "Feng, X. Influence of aging paths on the thermal runaway features of lithium-ion batteries in accelerating rate calorimetry tests. International Journal of Electrochemical Science 14, 112–128, https://doi.org/10.20964/2019.01.14 (2019).",
+          "journal-title": "International Journal of Electrochemical Science"
+        },
+        {
+          "key": "7857_CR31",
+          "doi-asserted-by": "publisher",
+          "first-page": "127793",
+          "DOI": "10.1016/j.applthermaleng.2025.127793",
+          "volume": "234",
+          "author": "J Zhang",
+          "year": "2025",
+          "unstructured": "Zhang, J., Li, Y. & Ma, L. Study on the effect of aging on thermal runaway behavior of lithium-ion batteries under different heating positions. Applied Thermal Engineering 234, 127793 (2025).",
+          "journal-title": "Applied Thermal Engineering"
+        },
+        {
+          "key": "7857_CR32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.est.2023.107451",
+          "volume": "66",
+          "author": "S Wu",
+          "year": "2023",
+          "unstructured": "Wu, S. et al. Thermal runaway behaviors of Li-ion batteries after low temperature aging: Experimental study and predictive modeling. Journal of Energy Storage 66, 107451 (2023).",
+          "journal-title": "Journal of Energy Storage"
+        },
+        {
+          "key": "7857_CR33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.applthermaleng.2022.118565",
+          "volume": "212",
+          "author": "J Liu",
+          "year": "2022",
+          "unstructured": "Liu, J. et al. Heat generation and thermal runaway mechanisms induced by overcharging of aged lithium-ion battery. Applied Thermal Engineering 212, 118565 (2022).",
+          "journal-title": "Applied Thermal Engineering"
+        },
+        {
+          "key": "7857_CR34",
+          "doi-asserted-by": "publisher",
+          "first-page": "592",
+          "DOI": "10.1016/j.renene.2022.12.092",
+          "volume": "203",
+          "author": "T Gao",
+          "year": "2023",
+          "unstructured": "Gao, T. et al. Effect of aging temperature on thermal stability of lithium-ion batteries: Part A – High-temperature aging. Renewable Energy 203, 592–600 (2023).",
+          "journal-title": "Renewable Energy"
+        },
+        {
+          "key": "7857_CR35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.etran.2019.100034",
+          "volume": "1",
+          "author": "D Ren",
+          "year": "2019",
+          "unstructured": "Ren, D. et al. A comparative investigation of aging effects on thermal runaway behavior of lithium-ion batteries. eTransportation 1, 100034 (2019).",
+          "journal-title": "eTransportation"
+        },
+        {
+          "key": "7857_CR36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.pecs.2025.101209",
+          "volume": "99",
+          "author": "D Ouyang",
+          "year": "2025",
+          "unstructured": "Ouyang, D. et al. Characteristics and mechanisms of as well as evaluation methods and countermeasures for thermal runaway propagation in lithium-ion batteries. Progress in Energy and Combustion Science 99, 101209, https://doi.org/10.1016/j.pecs.2025.101209 (2025).",
+          "journal-title": "Progress in Energy and Combustion Science"
+        },
+        {
+          "key": "7857_CR37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.energy.2024.133685",
+          "volume": "312",
+          "author": "C Jin",
+          "year": "2024",
+          "unstructured": "Jin, C. et al. Expansion force signal based rapid detection of early thermal runaway for pouch batteries. Energy 312, 133685 (2024).",
+          "journal-title": "Energy"
+        },
+        {
+          "key": "7857_CR38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.est.2026.120514",
+          "volume": "152",
+          "author": "T Wang",
+          "year": "2026",
+          "unstructured": "Wang, T. et al. Expansion force distribution characteristics of prismatic LiFePO₄ batteries during thermal runaway caused by overheating. Journal of Energy Storage 152, 120514, https://doi.org/10.1016/j.est.2026.120514 (2026).",
+          "journal-title": "Journal of Energy Storage"
+        },
+        {
+          "key": "7857_CR39",
+          "doi-asserted-by": "publisher",
+          "first-page": "121117",
+          "DOI": "10.1016/j.est.2026.121117",
+          "volume": "154",
+          "author": "T Jang",
+          "year": "2026",
+          "unstructured": "Jang, T. et al. Accelerated degradation framework of lithium-ion batteries with physics-informed domain shift learning. Journal of Energy Storage 154, 121117 (2026).",
+          "journal-title": "Journal of Energy Storage"
+        },
+        {
+          "issue": "2",
+          "key": "7857_CR40",
+          "first-page": "49",
+          "volume": "33",
+          "author": "I Farrance",
+          "year": "2012",
+          "unstructured": "Farrance, I. & Frenkel, R. Uncertainty of measurement: A review of the rules for calculating uncertainty components through functional relationships. Clinical Biochemist Reviews 33(2), 49–75 (2012).",
+          "journal-title": "Clinical Biochemist Reviews"
+        },
+        {
+          "key": "7857_CR41",
+          "unstructured": "ANSI/UL 9540A. Standard for evaluation of thermal runaway fire propagation in battery energy storage systems. Standards Council of Canada (2019)."
+        },
+        {
+          "key": "7857_CR42",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Kwak, E. et al. Multi-modal thermal runaway dataset of fresh and aged lithium-ion battery cells and modules. https://doi.org/10.17605/OSF.IO/C2HNQ (2026).",
+          "DOI": "10.17605/OSF.IO/C2HNQ"
+        },
+        {
+          "key": "7857_CR43",
+          "doi-asserted-by": "publisher",
+          "first-page": "207",
+          "DOI": "10.1016/j.jpowsour.2018.10.099",
+          "volume": "415",
+          "author": "WQ Walker",
+          "year": "2019",
+          "unstructured": "Walker, W. Q. et al. Decoupling of heat generated from ejected and non-ejected contents of 18650-format lithium-ion cells using statistical methods. Journal of Power Sources 415, 207–218, https://doi.org/10.1016/j.jpowsour.2018.10.099 (2019).",
+          "journal-title": "Journal of Power Sources"
+        },
+        {
+          "key": "7857_CR44",
+          "unstructured": "U.S. Department of Energy (DOE). Environmental Procedures Catalog (Doc. No. S04325-4.0)."
+        },
+        {
+          "key": "7857_CR45",
+          "doi-asserted-by": "publisher",
+          "first-page": "101269",
+          "DOI": "10.1016/j.est.2020.101269",
+          "volume": "28",
+          "author": "Eunji Kwak",
+          "year": "2020",
+          "unstructured": "Kwak, E. et. al. Characterization of the mechanical responses of a LiFePO4 battery under different operating conditions. Journal of Energy Storage 28101269, https://doi.org/10.1016/j.est.2020.101269 (2020).",
+          "journal-title": "Journal of Energy Storage"
+        }
+      ],
+      "container-title": [
+        "Scientific Data"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s41597-026-07857-1",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41597-026-07857-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41597-026-07857-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            23
+          ]
+        ],
+        "date-time": "2026-07-23T04:28:58Z",
+        "timestamp": 1784780938000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/s41597-026-07857-1"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            15
+          ]
+        ]
+      },
+      "references-count": 45,
+      "journal-issue": {
+        "issue": "1",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              12
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "7857"
+      ],
+      "URL": "https://doi.org/10.1038/s41597-026-07857-1",
+      "relation": {},
+      "ISSN": [
+        "2052-4463"
+      ],
+      "issn-type": [
+        {
+          "value": "2052-4463",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            15
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "28 January 2026",
+          "order": 1,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "6 July 2026",
+          "order": 2,
+          "name": "accepted",
+          "label": "Accepted",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "15 July 2026",
+          "order": 3,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "The authors declare no competing interests.",
+          "order": 1,
+          "name": "Ethics",
+          "label": "Competing interests",
+          "group": {
+            "name": "EthicsHeading",
+            "label": "Ethics"
+          }
+        }
+      ],
+      "article-number": "1084"
+    }
+  }
+}

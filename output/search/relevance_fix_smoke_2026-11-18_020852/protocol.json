@@ -1,0 +1,37 @@
+{
+  "registered_at": "2026-11-18T02:08:52.774778+09:00",
+  "purpose": "Development smoke of actual local query generation and task relevance reranking on 23 previously inspected candidates; not a held-out performance evaluation.",
+  "source": "evaluation/results/search_quality_2026-11-18_004130/full_run_2026-11-18_012747/session.json",
+  "source_sha256": "bfddb54a339d7b6a6f9cfcc4b1183429bad8610eb91bf627c869a1b55726aca7",
+  "network": "localhost Ollama only; no arXiv/Semantic Scholar requests",
+  "settings": {
+    "model": "qwen3:8b",
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_gpu": -1,
+    "think": false
+  },
+  "candidate_count": 23,
+  "reference_labels": "evaluation/results/search_quality_2026-11-18_004130/full_run_2026-11-18_012747/paper_reviews.jsonl",
+  "reference_status": "Existing assistant abstract judgments, not independent human gold",
+  "checks": [
+    "all task IDs and subject anchors in generated queries",
+    "explicit dates resolved without changing Planner",
+    "no paper metadata changed or deleted",
+    "invalid model judgments remain unassessed",
+    "relevance-first ordering",
+    "historical API availability unchanged"
+  ],
+  "source_hashes": {
+    "agents/search.py": "81e21e5ce58912fb1f76c0df7ee4f069b3c15017d4792e48f86dcac9e1b06755",
+    "llm/search.py": "11b45a260c20fb7807849ce5361de0efc4a52394716475bdc09e11ba3c31e055",
+    "llm/search_relevance.py": "69090a71aaefd5e687fae4ee471bfcade69eb97e3e57f0dd028fd482921d2cf3",
+    "schemas/search.py": "d347f8ea15d0b597911aad7c39cbb206b17045800e53f5b7fbb3c1c0cf73df41",
+    "schemas/paper.py": "2fc26f41f246a9f1d534f15c206c35789ec21ace45fd91b5ad5b39203385ac5a",
+    "schemas/relevance.py": "46f8d34f3bd0f96bd7151966f90eb459910283a02d2d664010b17cd3895b5dad",
+    "tools/search_constraints.py": "03500ea211c26d483cff1573cda75098c94f34307918ee3137ac21d1608922d9",
+    "tools/search_availability.py": "1439c5117a4434283b2bc70e9989cc64fcdf29f2c3072befc2eeaba0edad1268",
+    "prompts/search.md": "68c55f77d12d257d615bf6edc1e8762368fa1f62f6b8eaeae4dacb0dc9b2baab",
+    "prompts/search_relevance.md": "d0ae7923a13c86a31d72987273b347059ab3e805acfc3b08b5726928638524a1"
+  }
+}

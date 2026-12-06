@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "task_id": "task1",
+      "queries": [
+        "Vision Transformer medical image classification recent research trends",
+        "Application of Vision Transformer in medical image classification studies"
+      ]
+    },
+    {
+      "task_id": "task2",
+      "queries": [
+        "Characteristics and limitations of medical image datasets",
+        "Impact of dataset bias and noise on medical image classification"
+      ]
+    },
+    {
+      "task_id": "task3",
+      "queries": [
+        "Performance comparison of Vision Transformer and ResNet in medical image classification",
+        "Efficiency and accuracy of Vision Transformer vs. EfficientNet in medical imaging"
+      ]
+    },
+    {
+      "task_id": "task4",
+      "queries": [
+        "Optimization strategies for Vision Transformer in medical image classification",
+        "Structural modifications and preprocessing for Vision Transformer in healthcare"
+      ]
+    },
+    {
+      "task_id": "task5",
+      "queries": [
+        "Clinical application potential of Vision Transformer in medical imaging",
+        "Ethical considerations and collaboration in Vision Transformer-based medical diagnosis"
+      ]
+    }
+  ]
+}

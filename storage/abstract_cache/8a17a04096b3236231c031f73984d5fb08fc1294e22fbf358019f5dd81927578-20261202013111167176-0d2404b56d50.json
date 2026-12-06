@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063659209477109",
+  "method": "exact_doi",
+  "doi": "10.1080/00063659209477109",
+  "title": "Comparing two methods of data collection in waterfowl habitat use studies",
+  "text": "The reliability of the simple point count method of data collection for waterfowl habitat use was studied by comparing results obtained from it with those obtained from the more time-consuming round count method. The results revealed similar habitat use patterns for breeding individuals and broods of the 4 duck species studied using both techniques. However, in a few cases the difference between point counts and round counts increased with the complexity of the shore vegetation. Between-species differences in habitat use obtained from point counts and round counts were similar. As the point count saves a lot of time it is a method worth considering in studies in which aspects other than the absolute number of birds are of primary interest.",
+  "sha256": "0d2404b56d50469ee680408180d645621fa77162db1f29d0c1abd39cf9be26e0",
+  "fetched_at": "2026-12-02T01:31:11.167176Z"
+}

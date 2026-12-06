@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/icip.2007.4379827",
+  "method": "exact_doi",
+  "doi": "10.1109/icip.2007.4379827",
+  "title": "Improved Rate Control and Motion Estimation for H.264 Encoder",
+  "text": "In this paper, we describe rate control and motion estimation in x264, an open source H.264/AVC encoder. We compare the rate control methods of x264 with the JM reference encoder and show that our approach performs well in both PSNR and bitrate. In motion estimation, we describe our implementation of initialization and show that it improves PSNR. We also propose an early termination for simplified uneven cross multi hexagon grid search (UMH) in x264 and show that it improves the speed by a factor of 1.5. Finally, we show that x264 performs 50 times faster and provides bitrates within 5% of the JM reference encoder for the same PSNR.",
+  "sha256": "fb91460d66d6f71db2c270baabe0145fe13782738b8c633bd8a3e09fb3ff7b99",
+  "fetched_at": "2026-12-02T00:19:01.298258Z"
+}

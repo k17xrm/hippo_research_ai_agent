@@ -1,0 +1,41 @@
+{
+  "status": "provisional",
+  "reviewer": "assistant (Codex; PDF source adjudication, human approval pending)",
+  "gold_status": "provisional",
+  "threshold": 0.9,
+  "accuracy_macro": 0.6555555555555556,
+  "threshold_met": false,
+  "correct": 11,
+  "verifiable": 17,
+  "fabricated_not_reported": 0,
+  "not_reported_count": 2,
+  "papers": [
+    {
+      "paper_id": "P01",
+      "correct": 4,
+      "verifiable": 6,
+      "accuracy": 0.6666666666666666,
+      "fabricated_not_reported": 0,
+      "not_reported_count": 0,
+      "analysis_status": "partial"
+    },
+    {
+      "paper_id": "P04",
+      "correct": 3,
+      "verifiable": 6,
+      "accuracy": 0.5,
+      "fabricated_not_reported": 0,
+      "not_reported_count": 1,
+      "analysis_status": "partial"
+    },
+    {
+      "paper_id": "P05",
+      "correct": 4,
+      "verifiable": 5,
+      "accuracy": 0.8,
+      "fabricated_not_reported": 0,
+      "not_reported_count": 1,
+      "analysis_status": "partial"
+    }
+  ]
+}

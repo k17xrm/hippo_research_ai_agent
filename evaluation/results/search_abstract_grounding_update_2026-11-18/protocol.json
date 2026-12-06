@@ -1,0 +1,22 @@
+{
+  "scope": "Missing-abstract enrichment, source-grounded relevance checks, corresponding statistics and tests only",
+  "preserve": [
+    "Planner",
+    "Ollama settings",
+    "search sources/query strategy/rate-limit behavior",
+    "old evaluation/output records"
+  ],
+  "validation": [
+    "HTTP/parser tests with mocked endpoints",
+    "same-DOI caching and identity mismatch tests",
+    "known false thermal-image claim counterexample",
+    "bounded local Ollama smoke on fixed public paper fixtures after tests"
+  ],
+  "metrics": [
+    "abstract availability",
+    "any completed paper judgment",
+    "direct-label share; not precision",
+    "independent semantic accuracy remains unmeasured"
+  ],
+  "original_search_rerun": false
+}

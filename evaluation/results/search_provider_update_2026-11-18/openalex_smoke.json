@@ -1,0 +1,25 @@
+{
+  "source": "openalex",
+  "elapsed_ms": 4548.747290999927,
+  "attempts": [
+    {
+      "query": "battery thermal runaway prediction",
+      "api_query": null,
+      "strategy": "primary",
+      "original_query": "battery thermal runaway prediction",
+      "error": "openalex HTTP 429",
+      "error_type": "RuntimeError"
+    }
+  ],
+  "http_reads": [
+    {
+      "url": "https://api.openalex.org/works?search=battery+thermal+runaway+prediction&per_page=2",
+      "api_key_header_present": false,
+      "error_type": "HTTPError",
+      "http_status": 429,
+      "elapsed_ms": 4546.699625000201
+    }
+  ],
+  "papers": [],
+  "independent_relevance_review": false
+}

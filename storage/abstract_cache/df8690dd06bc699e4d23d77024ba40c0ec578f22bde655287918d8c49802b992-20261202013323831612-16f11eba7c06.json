@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/smc58881.2025.11342877",
+  "method": "exact_doi",
+  "doi": "10.1109/smc58881.2025.11342877",
+  "title": "A Spatiotemporal Machine Learning Framework for Ecologically-informed Bird Sighting Prediction",
+  "text": "Fine-grained bird sighting prediction is crucial for advancing ecological research, informing conservation planning, and enhancing the birdwatching experience while fostering public awareness of biodiversity. The rapid expansion of citizen-based bird observation networks has led to an exponential accumulation of bird sighting records, which can be leveraged to train machine learning models for more precise predictions. However, general-purpose machine learning models often fail to incorporate ecological factors that influence bird activity, resulting in less accurate predictions. In this paper, we present an ecologically informed machine learning framework based on LightGBM that integrates spatiotemporal correlations, ecological context, and dynamic environmental variables to improve bird sighting predictions. The framework captures temporal trends using rolling windows, applies spatial smoothing to account for observation proximity, and models ecological dependencies—such as temperature-food interactions—through interaction terms. Key environmental factors, including habitat classifications, weather conditions, and seasonally adjusted food availability proxies, are dynamically incorporated to enhance ecological relevance. Evaluation results demonstrate significant improvements in predictive accuracy, with increased F1-scores compared to baseline methods. By embedding ecological principles into machine learning models, this framework enables data-driven insights that reflect real-world environmental complexities, providing a powerful tool for biodiversity monitoring and conservation strategies.",
+  "sha256": "16f11eba7c06d600c9d87e7e13c3ef6f00d4aac39a8b8a70daa3a5d390743fa5",
+  "fetched_at": "2026-12-02T01:33:23.831612Z"
+}

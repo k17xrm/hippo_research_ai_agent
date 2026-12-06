@@ -1,0 +1,150 @@
+{
+  "fixed_candidates_and_first_assessment": true,
+  "before": {
+    "axes": 4,
+    "candidate_pairs": 43,
+    "key_candidates": 17,
+    "key_labels": {
+      "background": 8,
+      "unassessed": 9
+    },
+    "macro_recall_at_10": 0.9375,
+    "macro_precision_at_10": 0.47500000000000003,
+    "relevant_direct": 0,
+    "other_direct": {},
+    "unassessed": 30,
+    "grounding_calls": 23,
+    "grounding_call_errors": {
+      "grounding_validation": 1
+    },
+    "fusion_control_labels": {
+      "P01": "background",
+      "P06": "background"
+    },
+    "topic_distractors": {
+      "P11": {
+        "thermal_imaging": "unassessed",
+        "sensor_timeseries": "unassessed",
+        "multimodal_fusion": "unassessed",
+        "early_prediction": "unassessed"
+      },
+      "P12": {},
+      "P13": {
+        "sensor_timeseries": "unassessed",
+        "early_prediction": "unassessed"
+      }
+    }
+  },
+  "prompt_trial": {
+    "axes": 4,
+    "candidate_pairs": 43,
+    "key_candidates": 17,
+    "key_labels": {
+      "unassessed": 10,
+      "background": 5,
+      "direct": 2
+    },
+    "macro_recall_at_10": 0.9375,
+    "macro_precision_at_10": 0.47500000000000003,
+    "relevant_direct": 2,
+    "other_direct": {},
+    "unassessed": 26,
+    "grounding_calls": 23,
+    "grounding_call_errors": {
+      "grounding_validation": 2
+    },
+    "fusion_control_labels": {
+      "P01": "unassessed",
+      "P06": "unassessed"
+    },
+    "topic_distractors": {
+      "P11": {
+        "thermal_imaging": "excluded",
+        "sensor_timeseries": "unassessed",
+        "multimodal_fusion": "unassessed",
+        "early_prediction": "unassessed"
+      },
+      "P12": {},
+      "P13": {
+        "sensor_timeseries": "unassessed",
+        "early_prediction": "unassessed"
+      }
+    }
+  },
+  "single_grounding_label": {
+    "axes": 4,
+    "candidate_pairs": 43,
+    "key_candidates": 17,
+    "key_labels": {
+      "unassessed": 8,
+      "direct": 6,
+      "background": 3
+    },
+    "macro_recall_at_10": 0.96875,
+    "macro_precision_at_10": 0.5,
+    "relevant_direct": 7,
+    "other_direct": {
+      "thermal_imaging": [
+        "P08"
+      ]
+    },
+    "unassessed": 25,
+    "grounding_calls": 23,
+    "grounding_call_errors": {
+      "grounding_validation": 3
+    },
+    "fusion_control_labels": {
+      "P01": "direct",
+      "P06": "background"
+    },
+    "topic_distractors": {
+      "P11": {
+        "thermal_imaging": "background",
+        "sensor_timeseries": "unassessed",
+        "multimodal_fusion": "unassessed",
+        "early_prediction": "unassessed"
+      },
+      "P12": {},
+      "P13": {
+        "sensor_timeseries": "unassessed",
+        "early_prediction": "unassessed"
+      }
+    }
+  },
+  "applied": {
+    "axes": 4,
+    "candidate_pairs": 43,
+    "key_candidates": 17,
+    "key_labels": {
+      "unassessed": 8,
+      "direct": 6,
+      "background": 3
+    },
+    "macro_recall_at_10": 0.96875,
+    "macro_precision_at_10": 0.5,
+    "relevant_direct": 7,
+    "other_direct": {},
+    "unassessed": 25,
+    "grounding_calls": 23,
+    "grounding_call_errors": {
+      "grounding_validation": 3
+    },
+    "fusion_control_labels": {
+      "P01": "direct",
+      "P06": "background"
+    },
+    "topic_distractors": {
+      "P11": {
+        "thermal_imaging": "background",
+        "sensor_timeseries": "unassessed",
+        "multimodal_fusion": "unassessed",
+        "early_prediction": "unassessed"
+      },
+      "P12": {},
+      "P13": {
+        "sensor_timeseries": "unassessed",
+        "early_prediction": "unassessed"
+      }
+    }
+  }
+}

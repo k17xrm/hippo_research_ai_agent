@@ -1,0 +1,104 @@
+{
+  "gold_status": "provisional",
+  "reviewer": "assistant",
+  "proposal_threshold": 0.9,
+  "question_count": 4,
+  "macro": {
+    "coverage": 0.7916666666666666,
+    "executability": 0.7
+  },
+  "cases": [
+    {
+      "case_id": "medium-01",
+      "title": "배터리 열폭주",
+      "coverage": [
+        4,
+        4
+      ],
+      "executability": [
+        5,
+        5
+      ],
+      "note": "센서, 열화상, 융합, 선행 시간이 모두 있고 5개 과제 모두 검증된 검색어가 있다.",
+      "source": "evaluation/results/battery_planner_search_axes_2026-11-25/planner_review.json"
+    },
+    {
+      "case_id": "simple-01",
+      "title": "의료 영상 분류",
+      "coverage": [
+        3,
+        3
+      ],
+      "executability": [
+        0,
+        5
+      ],
+      "covered": {
+        "vit_architecture": [
+          "T1"
+        ],
+        "medical_imaging": [
+          "T3",
+          "T4"
+        ],
+        "evaluation": [
+          "T2",
+          "T4"
+        ]
+      },
+      "note": "세 가지 조사 축이 있다. 검색어 후처리 및 한 번의 보정 후에도 중복이 남아 5개 과제가 검색으로 전달되지 않았다."
+    },
+    {
+      "case_id": "simple-02",
+      "title": "AI 환각 완화",
+      "coverage": [
+        2,
+        3
+      ],
+      "executability": [
+        5,
+        5
+      ],
+      "covered": {
+        "hallucination_definition": [
+          "T1",
+          "T3"
+        ],
+        "mitigation_methods": [
+          "T2",
+          "T5"
+        ]
+      },
+      "missed": {
+        "retrieval": "외부 지식 통합은 언급했으나 문서 검색과 생성 근거 연결을 구체적으로 조사하지 않았다."
+      },
+      "note": "5개 과제에 각 목적에 맞는 검색어가 하나 이상 생성됐다."
+    },
+    {
+      "case_id": "medium-05",
+      "title": "위성 영상 기반 수확량 예측",
+      "coverage": [
+        2,
+        4
+      ],
+      "executability": [
+        4,
+        5
+      ],
+      "covered": {
+        "remote_sensing": [
+          "T1"
+        ],
+        "spatiotemporal_models": [
+          "T1",
+          "T2"
+        ]
+      },
+      "missed": {
+        "crop_yield": "실제 수확량과 비교는 제안했으나 예측 대상을 정의하는 공간 단위와 예측 시점은 빠졌다.",
+        "agricultural_validation": "일반화는 언급했지만 지역·연도 분할과 검증 방법을 구체화하지 않았다."
+      },
+      "note": "T1–T4는 조사 목적과 대응 검색어가 있다. T5는 요청 범위를 수확량 감소 경보 시스템으로 넓혔다."
+    }
+  ]
+}

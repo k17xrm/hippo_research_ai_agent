@@ -1,0 +1,5 @@
+axis,key_hits,key_total,relevant_hits,precision_denominator,recall_before,recall_after,precision_before,precision_after,top_ids
+thermal_imaging,7,7,8,10,0.8571428571428571,1.0,0.7,0.8,"P01,P06,P27,P28,P23,P24,P02,P22,P25,P20"
+sensor_timeseries,5,10,10,10,0.3,0.5,0.9,1.0,"P03,P16,P19,P25,P01,P06,P17,P07,P04,P05"
+multimodal_fusion,2,2,2,10,1.0,1.0,0.2,0.2,"P01,P23,P15,P06,P17,P28,P16,P20,P25,P19"
+early_prediction,6,8,9,10,0.625,0.75,1.0,0.9,"P28,P02,P04,P25,P03,P17,P06,P09,P01,P19"

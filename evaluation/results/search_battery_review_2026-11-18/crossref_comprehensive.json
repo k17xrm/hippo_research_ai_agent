@@ -1,0 +1,307 @@
+{
+  "requested_url": "https://api.crossref.org/works/10.1149/MA2025-01271514mtgabs",
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            22
+          ]
+        ],
+        "date-time": "2026-09-22T20:24:04Z",
+        "timestamp": 1790108644947,
+        "version": "4.0.1"
+      },
+      "reference-count": 0,
+      "publisher": "The Electrochemical Society",
+      "issue": "27",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                11
+              ]
+            ],
+            "date-time": "2025-07-11T00:00:00Z",
+            "timestamp": 1752192000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/page/copyright"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                11
+              ]
+            ],
+            "date-time": "2025-07-11T00:00:00Z",
+            "timestamp": 1752192000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "iopscience.iop.org"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Meet. Abstr."
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            11
+          ]
+        ]
+      },
+      "abstract": "<jats:p>  \tSimulation and modeling have significantly advanced the development and operation of lithium-ion (Li-ion) batteries. Various modeling approaches offer unique insights into the behavior and degradation mechanisms within Li-ion batteries, ranging from physics-based methods [1, 2] providing detailed analyses to data-driven models relying on measured data to estimate battery state. While data-driven approaches [3] require extensive datasets, physics-based models require precise battery material specification and computational complexity.</jats:p>\n               <jats:p>The concept of a digital twin combines these modeling approaches, enabling the creation of a virtual replica of a physical system capable of real-time monitoring and analysis. This is particularly valuable as Li-ion batteries utilized second-life applications, where capacity typically declines by 20 - 30% from its nominal value, making them unsuitable for high-performance purposes. Digital twins address this challenge by continuously monitoring key parameters such as voltage, current, and temperature, enabling the prediction of degradation trends and the prevention of critical failures. [4]</jats:p>\n               <jats:p>This research focuses on the development of a digital twin for nickel-manganese-cobalt (NMC) based Li-ion pouch cell. The approach combines a thermal physics-based representation to simulate temperature behavior with a data-driven methodology derived from hybrid pulse power characterization (HPPC) measurements. These measurements form the basis for a semi-empirical equivalent circuit configuration (ECM), capturing the battery’s electrical properties. To enable real-time applications, both the ECM and the thermal representation are simplified into a computationally efficient reduced order model (ROM), ensuring accurate and dynamic analysis while reducing complexity.</jats:p>\n               <jats:p>The digital twin system also includes a hardware interface that enables direct interaction between the virtual model and the physical battery system. This technology monitors critical parameters and incorporates safety mechanisms, such as the capability to disconnect the battery system from the grid or activate protective measures to prevent thermal runaway.</jats:p>\n               <jats:p>In second-life applications, the digital twin enhances the reliability of Li-ion batteries by detecting anomalies in real-time measurements and identifying potential risks before failures occur. Furthermore, it supports predictive maintenance and triggering protective actions to mitigate critical conditions. Through this approach, the digital twin not only ensures safe and efficient operation but also extends the lifespan of degraded batteries.</jats:p>\n               <jats:p>\n                  <jats:bold>Acknowledgement</jats:bold>\n               </jats:p>\n               <jats:p>This publication was supported by the project \"The Energy Conversion and Storage\", funded as project No. CZ.02.01.01/00/22_008/0004617 by Programme Johannes Amos Comenius, call Excellent Research.</jats:p>\n               <jats:p>\n                  <jats:bold>References</jats:bold>\n               </jats:p>\n               <jats:p>[1] S. M. Jordan, C. O. Schreiber, M. Parhizi, and K. Shah, “A new multiphysics modeling framework to simulate coupled electrochemical-thermal-electrical phenomena in Li-ion battery packs”, <jats:italic>Applied Energy</jats:italic>, vol. 360, 2024.</jats:p>\n               <jats:p>[2] M. Mama, E. Solai, T. Capurso, A. Danlos, and S. Khelladi, “Comprehensive review of multi-scale Lithium-ion batteries modeling: From electro-chemical dynamics up to heat transfer in battery thermal management system”, <jats:italic>Energy Conversion and Management</jats:italic>, vol. 325, 2025.</jats:p>\n               <jats:p>[3] R. Gao, Y. Zhang, and Z. Lyu, “A SOH estimation method of lithium-ion batteries based on partial charging data”, <jats:italic>Journal of Energy Storage</jats:italic>, vol. 103, 2024.</jats:p>\n               <jats:p>[4] B. Wu, W. D. Widanage, S. Yang, and X. Liu, “Battery digital twins: Perspectives on the fusion of models, data and artificial intelligence for smart battery management systems”, <jats:italic>Energy and AI</jats:italic>, vol. 1, 2020.    </jats:p>",
+      "DOI": "10.1149/ma2025-01271514mtgabs",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            21
+          ]
+        ],
+        "date-time": "2025-07-21T07:35:48Z",
+        "timestamp": 1753083348000
+      },
+      "page": "1514-1514",
+      "update-policy": "https://doi.org/10.1088/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 1,
+      "title": [
+        "Comprehensive Digital Twin for Lithium-Ion Battery Cell Behavior Modeling"
+      ],
+      "prefix": "10.1149",
+      "volume": "MA2025-01",
+      "author": [
+        {
+          "given": "Marek",
+          "family": "Sedlařík",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4160-8031",
+          "authenticated-orcid": false,
+          "given": "Petr",
+          "family": "Vyroubal",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dominika",
+          "family": "Capkova",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2944-9499",
+          "authenticated-orcid": false,
+          "given": "Martin",
+          "family": "Šedina",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1973-0292",
+          "authenticated-orcid": false,
+          "given": "Tomáš",
+          "family": "Kazda",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "77",
+      "container-title": [
+        "ECS Meeting Abstracts"
+      ],
+      "original-title": [],
+      "link": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-01271514mtgabs",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-01271514mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-01271514mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-01271514mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            21
+          ]
+        ],
+        "date-time": "2025-07-21T07:35:48Z",
+        "timestamp": 1753083348000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2025-01271514mtgabs"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            11
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "27",
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              11
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1149/ma2025-01271514mtgabs",
+      "relation": {},
+      "ISSN": [
+        "2151-2043"
+      ],
+      "issn-type": [
+        {
+          "value": "2151-2043",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            11
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Comprehensive Digital Twin for Lithium-Ion Battery Cell Behavior Modeling",
+          "name": "article_title",
+          "label": "Article Title"
+        },
+        {
+          "value": "ECS Meeting Abstracts",
+          "name": "journal_title",
+          "label": "Journal Title"
+        },
+        {
+          "value": "paper",
+          "name": "article_type",
+          "label": "Article Type"
+        },
+        {
+          "value": "© 2025 ECS - The Electrochemical Society",
+          "name": "copyright_information",
+          "label": "Copyright Information"
+        },
+        {
+          "name": "date_received",
+          "label": "Date Received",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "name": "date_accepted",
+          "label": "Date Accepted",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "name": "date_epub",
+          "label": "Online publication date",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        }
+      ]
+    }
+  }
+}

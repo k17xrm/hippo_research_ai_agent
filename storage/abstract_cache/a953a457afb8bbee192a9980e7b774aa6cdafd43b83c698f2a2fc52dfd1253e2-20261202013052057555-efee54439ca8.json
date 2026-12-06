@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063650209461275",
+  "method": "exact_doi",
+  "doi": "10.1080/00063650209461275",
+  "title": "The phenology of spring bird migration to north Norway",
+  "text": "Capsule There was no evidence of a long-term trend in arrival dates of spring migrants over the last 20 years in north Norway. Aims To investigate the effect of climate on the timing of spring arrival of many species at their northern limit of breeding distribution and to seek evidence of any long-term trend. Methods Observations of spring arrivals of 71 species into Troms, north Norway (69–70°N) between 1970 and 2000 by members of the local branch of the Norwegian Ornithological Society were analysed and related to available weather parameters. Results The first migrants arrive in mid-March when air temperatures are still below 0°C and c. 1 m of snow is on the ground, with the main influx in late April and throughout May. By then much of the snow has melted and temperatures are c. 5°C. There was no evidence of a long-term trend in the median dates of arrival across 31 species in Troms between 1980 and 2000. However among 14 species for which detailed data exist in a limited area around Tromsø, the Golden Plover Pluvialis apricaria showed a significant trend towards an earlier arrival and the Willow Warbler Phylloscopus trochilus showed the opposite. Spring migration tended to be advanced during warm springs, and seven of the above subsets of 14 species showed significant negative correlations between their arrival dates and temperature. One showed a positive correlation. Conclusion The data collected to date are a good baseline for future studies of the effects of climate change on migration phenology.",
+  "sha256": "efee54439ca8e9642986c6ed549b6fda8ecc161f1da035289d7d6a628ed6b359",
+  "fetched_at": "2026-12-02T01:30:52.057555Z"
+}

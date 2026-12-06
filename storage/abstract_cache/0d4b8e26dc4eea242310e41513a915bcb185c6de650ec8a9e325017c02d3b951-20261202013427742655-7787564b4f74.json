@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013007100004601",
+  "method": "exact_doi",
+  "doi": "10.5220/0013007100004601",
+  "title": "Stock Prediction Based on Traditional Statistical Models, Machine Learning Models and Fusion Models",
+  "text": "This study aims to evaluate how well machine learning (ML) algorithms and classic time series analysis methods can forecast stock market trends. Accurate forecasts of stock prices can greatly aid professionals and investors in making strategic decisions owing to the unpredictable nature of the stock market. This research aims to create a composite model that combines the accuracy of traditional statistical models, which are good at making short-term predictions, with the capabilities of machine learning models that can handle large amounts of complex and nonlinear data. The goal is to enhance the precision of long-term stock price forecasts. This research aims to assess the strengths and weaknesses of four distinct models: Autoregressive Integrated Moving Average(ARIMA), Generalized Autoregressive Conditional Heteroskedasticity(GARCH), Long Short-Term Memory (LSTM), and Random Forest(RF) through training and evaluation with historical stock market data. Additionally, a comparison between these distinct models and an integrated model will be conducted as part of the investigation to develop a more reliable tool for informing investment decisions.",
+  "sha256": "7787564b4f7495ad059c406eadf6250f15577eb110376cedec5514ff1a385461",
+  "fetched_at": "2026-12-02T01:34:27.742655Z"
+}

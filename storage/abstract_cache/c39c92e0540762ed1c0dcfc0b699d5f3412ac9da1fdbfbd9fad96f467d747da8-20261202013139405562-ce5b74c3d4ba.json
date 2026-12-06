@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/00063656509476093",
+  "method": "exact_doi",
+  "doi": "10.1080/00063656509476093",
+  "title": "Aspects of Passerine Migration at the Bird Observatories, Autumn 1964",
+  "text": "(1965). Aspects of Passerine Migration at the Bird Observatories, Autumn 1964. Bird Study: Vol. 12, No. 2, pp. 108-127.",
+  "sha256": "ce5b74c3d4ba57512e39eae7a07399a225b09f95bbb9943362ef730ae5b5e906",
+  "fetched_at": "2026-12-02T01:31:39.405562Z"
+}

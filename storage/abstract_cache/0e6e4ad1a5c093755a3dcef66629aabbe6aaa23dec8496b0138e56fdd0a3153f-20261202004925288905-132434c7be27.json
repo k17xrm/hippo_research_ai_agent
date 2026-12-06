@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.2514/6.2006-5832",
+  "method": "exact_doi",
+  "doi": "10.2514/6.2006-5832",
+  "title": "Experience from Ground Tracking of Huygens Radio Signal",
+  "text": "The Huygens probe was released by the Cassini spacecraft and landed onto the surface of Saturn’s moon Titan. During the descent on 14 January 2005, radio signals were transmitted from the probe to the Cassini orbiter. One radio link, referenced to an ultra-stable oscillator was the prime link to conduct a Doppler experiment for the purpose of deriving the wind speeds in the atmosphere of Titan. The link to the Cassini orbiter failed but the signal was received and recorded at ground-based radio telescopes. This paper will discuss the experience and lessons learned from this activity, considered outside the usual tracking support of a deep space probe and performed in collaboration and coordination with Very Long Baseline Interferometry activity. Discussion will include the options and decisions on the recorded frequencies, polarizations, types of receivers transported to the Green Bank Telescope, Parkes radio telescopes and several VLBA stations for this purpose. It will also show the resulting science product of the ground-based Doppler Wind Experiment.",
+  "sha256": "132434c7be27f781e9442f249531085c75350f1237a319ef3caa2162d9df59c4",
+  "fetched_at": "2026-12-02T00:49:25.288905Z"
+}

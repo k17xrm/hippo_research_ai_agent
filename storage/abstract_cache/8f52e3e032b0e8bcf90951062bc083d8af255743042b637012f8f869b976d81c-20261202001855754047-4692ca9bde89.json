@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1109/icip.2019.8803006",
+  "method": "exact_doi",
+  "doi": "10.1109/icip.2019.8803006",
+  "title": "AUTODEPTH: Single Image Depth Map Estimation via Residual CNN Encoder-Decoder and Stacked Hourglass",
+  "text": "We address the task of estimating depth from a single intensity image via a novel convolutional neural network (CNN) encoder-decoder architecture, which learns the depth information using example pairs of color images and their corresponding depth maps. The proposed model integrates residual connections within pooling and up-sampling layers, and hourglass networks which operate on the encoded features, thus processing these at various scales. Furthermore, the model is optimized under the constraints of perceptual as well as the mean squared error loss. The perceptual loss considers the high-level features, thus operating at a different scale of abstraction, which is complementary to the mean squared error loss. The improvements in qualitative and quantitative comparisons with state-of-the-art approaches demonstrate the effectiveness of our approach, even in presence of noise.",
+  "sha256": "4692ca9bde894319ffd6ee569ed65dd3746dc6bfdfccafac1383ba0b71eab03d",
+  "fetched_at": "2026-12-02T00:18:55.754047Z"
+}

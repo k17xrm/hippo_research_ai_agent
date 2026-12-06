@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-11-17T23:11:34.406294+09:00",
+  "authorization": "User explicitly approved sending search queries derived from the Vision Transformer medical-image classification example to arXiv and Semantic Scholar.",
+  "query_generation_source": "output/search/local_query_2026-11-17_231008",
+  "task": {
+    "id": "task1",
+    "title": "Vision Transformer의 의료 영상 분류 적용 현황 분석",
+    "objective": "최근 5년간 Vision Transformer를 의료 영상 분류에 적용한 연구를 조사하여 현재의 연구 동향과 주요 기법을 파악"
+  },
+  "queries": [
+    "Vision Transformer medical image classification recent research trends",
+    "Application of Vision Transformer in medical image classification studies"
+  ],
+  "limit_per_source_per_query": 2
+}

@@ -1,0 +1,41 @@
+{
+  "status": "provisional",
+  "reviewer": "assistant (Claude)",
+  "gold_status": "provisional",
+  "threshold": 0.9,
+  "accuracy_macro": 0.5777777777777778,
+  "threshold_met": false,
+  "correct": 10,
+  "verifiable": 17,
+  "fabricated_not_reported": 0,
+  "not_reported_count": 2,
+  "papers": [
+    {
+      "paper_id": "P01",
+      "correct": 4,
+      "verifiable": 6,
+      "accuracy": 0.6666666666666666,
+      "fabricated_not_reported": 0,
+      "not_reported_count": 0,
+      "analysis_status": "complete"
+    },
+    {
+      "paper_id": "P04",
+      "correct": 4,
+      "verifiable": 6,
+      "accuracy": 0.6666666666666666,
+      "fabricated_not_reported": 0,
+      "not_reported_count": 1,
+      "analysis_status": "partial"
+    },
+    {
+      "paper_id": "P05",
+      "correct": 2,
+      "verifiable": 5,
+      "accuracy": 0.4,
+      "fabricated_not_reported": 0,
+      "not_reported_count": 1,
+      "analysis_status": "partial"
+    }
+  ]
+}

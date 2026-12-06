@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ibmed.2026.100422",
+  "method": "exact_doi",
+  "doi": "10.1016/j.ibmed.2026.100422",
+  "title": "Meta-analysis of machine-learning prediction models: a dataset-structured approach to evidence synthesis",
+  "text": "Systematic reviews of machine-learning prediction models are increasingly common, but many still pool estimates by paper or algorithm label. This target is often unclear because prediction performance depends on the validation dataset, population, outcome definition, prediction horizon, measurement process, model development pipeline, validation design, and the reuse of benchmark data. This Commentary argues for a dataset-structured approach in which the validation exercise - a model or pipeline evaluated on a defined dataset for a defined clinical task - is treated as the central evidential unit. The approach extends existing guidance: TRIPOD-SRMA identifies essential reporting items, and PROBAST + AI supports risk-of-bias and applicability assessment, whereas dataset-structured synthesis uses those items to define the estimand, reconstruct dependence, decide whether pooling is defensible, and qualify clinical interpretation. Practical recommendations are provided for extraction, missing or unclear dataset information, partial participant overlap, within-dataset algorithm comparison, dependent estimates, and calibration underreporting. Pooled discrimination can be useful, but without calibration and decision-relevant evidence, it should be interpreted as ranking performance, not as proof of clinical usefulness.",
+  "sha256": "03042c0364f285fa4fcf9e04d619132ca5dc80eab1b480f51901d3c72af97fb5",
+  "fetched_at": "2026-12-02T01:28:53.580446Z"
+}

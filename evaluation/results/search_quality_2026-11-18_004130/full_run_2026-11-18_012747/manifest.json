@@ -1,0 +1,95 @@
+{
+  "registered_at": "2026-11-18T01:27:47.313852+09:00",
+  "authorization": "User explicitly approved actual searches for all five tasks, including the eight queries for datasets, model comparison, ViT optimization and clinical use, to arXiv and Semantic Scholar.",
+  "protocol": "evaluation/results/search_quality_2026-11-18_004130/protocol.json",
+  "protocol_sha256": "98ef68271839b141fb5a8cee9fae46b2463bf7175145096327a8fc806f9e1e75",
+  "topic": "Vision Transformer의 의료 영상 분류 적용 연구 동향",
+  "plan": {
+    "original_query": "Vision Transformer의 의료 영상 분류 적용 연구 동향",
+    "research_goal": "의료 영상 분류에 Vision Transformer(ViT)를 적용한 연구의 최근 동향과 발전 방향을 파악하고, 이를 기반으로 효과적인 연구 전략을 수립하는 것",
+    "tasks": [
+      {
+        "id": "task1",
+        "title": "Vision Transformer의 의료 영상 분류 적용 현황 분석",
+        "objective": "최근 5년간 Vision Transformer를 의료 영상 분류에 적용한 연구를 조사하여 현재의 연구 동향과 주요 기법을 파악"
+      },
+      {
+        "id": "task2",
+        "title": "의료 영상 데이터셋의 특성과 제한성 조사",
+        "objective": "의료 영상 데이터셋의 특성, 데이터 크기, 편향성, 노이즈 등이 분류 성능에 미치는 영향을 분석하여 Vision Transformer의 적용 가능성 평가"
+      },
+      {
+        "id": "task3",
+        "title": "Vision Transformer의 성능 비교 분석",
+        "objective": "의료 영상 분류에서 Vision Transformer를 다른 딥러닝 모델(예: ResNet, EfficientNet 등)과 비교하여 성능, 정확도, 계산 효율성 등을 평가"
+      },
+      {
+        "id": "task4",
+        "title": "의료 영상 분류에서의 Vision Transformer 최적화 전략 조사",
+        "objective": "의료 영상 분류에 적합한 Vision Transformer의 구조적 수정, 전처리 방법, 학습 전략 등을 조사하여 최적화 방향을 도출"
+      },
+      {
+        "id": "task5",
+        "title": "의료 영상 분류의 임상적 적용 가능성 평가",
+        "objective": "Vision Transformer 기반의 의료 영상 분류 모델이 임상 환경에서의 적용 가능성, 윤리적 문제, 의료 인력과의 협업 방식 등을 평가"
+      }
+    ]
+  },
+  "query_plan": {
+    "tasks": [
+      {
+        "task_id": "task1",
+        "queries": [
+          "Vision Transformer medical image classification recent research trends",
+          "Application of Vision Transformer in medical image classification studies"
+        ]
+      },
+      {
+        "task_id": "task2",
+        "queries": [
+          "Characteristics and limitations of medical image datasets",
+          "Impact of dataset bias and noise on medical image classification"
+        ]
+      },
+      {
+        "task_id": "task3",
+        "queries": [
+          "Performance comparison of Vision Transformer and ResNet in medical image classification",
+          "Efficiency and accuracy of Vision Transformer vs. EfficientNet in medical imaging"
+        ]
+      },
+      {
+        "task_id": "task4",
+        "queries": [
+          "Optimization strategies for Vision Transformer in medical image classification",
+          "Structural modifications and preprocessing for Vision Transformer in healthcare"
+        ]
+      },
+      {
+        "task_id": "task5",
+        "queries": [
+          "Clinical application potential of Vision Transformer in medical imaging",
+          "Ethical considerations and collaboration in Vision Transformer-based medical diagnosis"
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "tasks": 5,
+    "queries": 10,
+    "sources": [
+      "arxiv",
+      "semantic_scholar"
+    ],
+    "source_query_calls": 20,
+    "limit_per_source_per_query": 5,
+    "maximum_raw_papers": 100,
+    "task_concurrency": 2,
+    "http_timeout_seconds": 20,
+    "retry_limit": 1
+  },
+  "llm_calls": 0,
+  "frozen_planner_and_queries": true,
+  "latency_definition": "Client wall time for frozen-plan retrieval, including query/source pacing and retries; excludes prior Planner and search-query LLM generation.",
+  "semantic_scholar_key_present": false
+}

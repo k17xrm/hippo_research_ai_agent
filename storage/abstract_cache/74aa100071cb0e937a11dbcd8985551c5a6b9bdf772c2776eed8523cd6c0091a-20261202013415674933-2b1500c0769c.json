@@ -1,0 +1,10 @@
+{
+  "source": "openalex",
+  "url": "https://api.openalex.org/works/https://doi.org/10.5220/0013296800004558",
+  "method": "exact_doi",
+  "doi": "10.5220/0013296800004558",
+  "title": "Comparative Analysis of Machine Learning Models for Heart Disease Prediction",
+  "text": "In recent years, heart disease has become one of the major public health problems worldwide. According to the World Health Organization, cardiovascular disease is one of the leading causes of death, especially among middle-aged and elderly people. Lifestyle changes, such as an unhealthy diet, lack of exercise, and high stress levels, dramatically increase the incidence of heart disease. This paper will compare three models, including decision trees, random forests, and Limit Gradient Lift (XGBoost), by analyzing heart disease data sets. Through the comparison and analysis of these three machine learning models, the final conclusion is that XGBoost model has the highest accuracy. Machine learning has significant advantages in the medical field, especially in the detection of heart disease. First, machine learning algorithms can efficiently process large amounts of data. Second, machine learning is able to identify complex patterns and small differences that are difficult to detect with traditional methods, thus improving the accuracy of diagnosis. In addition, machine learning is highly adaptive, with the ability to continuously optimize and improve models based on new data.",
+  "sha256": "2b1500c0769c051cbbaef9d6e04c26f898df31b06fccdbbe773548aaeb31d0a6",
+  "fetched_at": "2026-12-02T01:34:15.674933Z"
+}
